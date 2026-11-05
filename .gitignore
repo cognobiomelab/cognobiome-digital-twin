@@ -1,0 +1,12 @@
+*
+!.gitignore
+!README.md
+!cognobiome_ai.py
+!twin_server.py
+!index.html
+!model_benchmark.html
+!gut_brain_axis.png
+!methodology_chart.png
+!cognobiome_ai_outputs/
+cognobiome_ai_outputs/*
+!cognobiome_ai_outputs/model_benchmark_results.json

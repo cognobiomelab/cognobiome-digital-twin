@@ -1,0 +1,2532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="CognoBiome — AI-Integrated Gut-Brain Axis Digital Twin for Neurocognitive Resilience Modeling in C57BL/6 Mice">
+<title>CognoBiome — Gut-Brain Axis Digital Twin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',system-ui,-apple-system,sans-serif;background:linear-gradient(135deg,#060d1f 0%,#0B1120 40%,#0d1529 100%);color:#e5e7eb;padding:1.5rem;font-size:15px;height:100vh;display:flex;flex-direction:column;overflow:hidden}
+h1{font-size:30px;font-weight:800;margin-bottom:6px;color:#fff;letter-spacing:-0.03em;background:linear-gradient(135deg,#e0eaff 0%,#60a5fa 50%,#a78bfa 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.sub{font-size:14px;color:#64748b;margin-bottom:1.2rem;font-weight:400;letter-spacing:0.01em}
+
+.dashboard-layout { display: flex; flex: 1; gap: 1.5rem; overflow: hidden; padding-bottom: 0.5rem; }
+.sidebar { flex: 1; min-width: 300px; max-width: 420px; display: flex; flex-direction: column; gap: 12px; overflow-y: auto; padding-right: 6px; }
+.sidebar::-webkit-scrollbar { width: 4px; }
+.sidebar::-webkit-scrollbar-track { background: transparent; }
+.sidebar::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #334155, #1e293b); border-radius: 4px; }
+.main-visual { flex: 2; min-width: 450px; background: radial-gradient(ellipse at 50% 30%, #0f2d2d 0%, #0a1e1e 50%, #060d1f 100%); border: 1px solid rgba(148, 163, 184, 0.12); box-shadow: 0 10px 40px rgba(0,0,0,0.6), inset 0 0 80px rgba(16,185,129,0.02); border-radius: 16px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; transition: border-color 1s ease, box-shadow 1s ease; }
+
+.card{background:rgba(15,23,42,0.65); backdrop-filter: blur(16px);border:1px solid rgba(148, 163, 184, 0.08);border-radius:14px;padding:16px 18px;transition:border-color 0.6s ease, box-shadow 0.6s ease, transform 0.3s ease}
+.card:hover{border-color:rgba(148,163,184,0.18);transform:translateY(-1px);box-shadow:0 8px 24px rgba(0,0,0,0.3)}
+.card.card-glow-green{border-color:#10b981;box-shadow:0 0 18px rgba(16,185,129,0.15)}
+.card.card-glow-red{border-color:#ef4444;box-shadow:0 0 18px rgba(239,68,68,0.15)}
+.section-label{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#64748b;margin-bottom:12px;border-bottom:1px solid rgba(51,65,85,0.5);padding-bottom:6px}
+.ctrl-label{font-size:14px;color:#94a3b8;display:flex;justify-content:space-between;margin-bottom:6px;font-weight:500}
+.ctrl-val{font-weight:700;color:#60a5fa;font-family:'JetBrains Mono',monospace;font-size:13px;transition:color 0.3s ease}
+input[type=range]{width:100%;margin-bottom:16px;-webkit-appearance:none;appearance:none;height:5px;border-radius:3px;outline:none;background:linear-gradient(90deg,#1e293b,#334155)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:16px;height:16px;border-radius:50%;background:linear-gradient(135deg,#3b82f6,#6366f1);border:2px solid #1e293b;cursor:pointer;box-shadow:0 0 8px rgba(59,130,246,0.4);transition:box-shadow 0.2s}
+input[type=range]::-webkit-slider-thumb:hover{box-shadow:0 0 14px rgba(59,130,246,0.6)}
+select{width:100%;font-size:14px;font-family:'Inter',sans-serif;padding:8px 12px;border:1px solid rgba(71,85,105,0.5);border-radius:10px;background:rgba(15, 23, 42, 0.7); backdrop-filter: blur(8px);color:#e5e7eb;margin-bottom:16px;outline:none;transition:all 0.3s ease;cursor:pointer}
+select:focus{border-color:#60a5fa;box-shadow:0 0 0 2px rgba(96,165,250,0.15)}
+.timeline{display:flex;gap:4px;margin-bottom:12px;background:rgba(15,23,42,0.4);border-radius:10px;padding:4px}
+.tl-step{flex:1;text-align:center;font-size:12px;font-weight:600;color:#64748b;padding:8px 4px;border-radius:8px;border:none;cursor:pointer;background:transparent;transition:all .25s ease}
+.tl-step.active{background:linear-gradient(135deg,#1e3a8a,#312e81);color:#93c5fd;font-weight:700;box-shadow:0 4px 12px rgba(59,130,246,0.25)}
+.run-btn{width:100%;padding:10px;font-size:14px;font-weight:700;border:none;border-radius:10px;background:linear-gradient(135deg,#2563eb,#4f46e5);color:#fff;cursor:pointer;transition:all .2s;letter-spacing:0.02em}
+.run-btn:hover{background:linear-gradient(135deg,#1d4ed8,#4338ca);box-shadow:0 4px 16px rgba(37,99,235,0.35);transform:translateY(-1px)}
+
+/* Visual Anatomy Styles */
+.anatomy-container { position: relative; height: 100%; max-width: 100%; aspect-ratio: 16/9; display:flex; align-items:center; justify-content:center; transform: scale(1.05); transform-origin: center center; }
+.base-body { width: 100%; height: 100%; object-fit: contain; z-index: 1; filter: contrast(1.1) brightness(0.9); position: absolute; top: 0; left: 0; transition: opacity 0.8s cubic-bezier(0.4,0,0.2,1); }
+.overlay-body { opacity: 0; }
+
+/* Pulsing overlay system */
+.overlay { position: absolute; z-index: 2; pointer-events: none; mix-blend-mode: color; transition: background 0.8s ease, opacity 0.8s ease, box-shadow 0.8s ease, transform 0.8s ease, filter 0.8s ease; filter: blur(20px); border-radius: 50%; opacity: 0.8; }
+.overlay.pulse-danger { animation: overlayPulseDanger var(--pulse-speed, 2s) ease-in-out infinite; }
+.overlay.pulse-healthy { animation: overlayPulseHealthy 3s ease-in-out infinite; }
+.overlay-gut { top: 41%; left: 40%; width: 22%; height: 12%; }
+.overlay-l-arm { top: 32%; left: 24%; width: 8%; height: 18%; }
+.overlay-r-arm { top: 32%; right: 23%; width: 8%; height: 18%; }
+.overlay-l-leg { top: 62%; left: 32%; width: 12%; height: 26%; }
+.overlay-r-leg { top: 62%; right: 31%; width: 12%; height: 26%; }
+
+@keyframes overlayPulseDanger {
+  0%, 100% { transform: scale(1); filter: blur(20px); }
+  50% { transform: scale(0.9); filter: blur(25px); }
+}
+@keyframes overlayPulseHealthy {
+  0%, 100% { transform: scale(1); filter: blur(18px); }
+  50% { transform: scale(1.05); filter: blur(22px); }
+}
+
+.callout { position: absolute; z-index: 3; background: rgba(8, 15, 30, 0.92); backdrop-filter: blur(12px); border: 1px solid rgba(71,85,105,0.3); padding: 12px 14px; border-radius: 12px; width: 230px; font-size: 13px; box-shadow: 0 8px 32px -4px rgba(0,0,0,0.6); opacity: 1; pointer-events: auto; transition: transform 0.3s ease, box-shadow 0.6s ease, border-color 0.6s ease;}
+.callout-gut { top: 60%; left: 2%; border-left: 3px solid #10b981; transition: border-left-color 0.4s; }
+.callout-neuro { top: 18%; right: 2%; border-right: 3px solid #3b82f6; transition: border-right-color 0.4s; }
+.co-title { font-weight: 700; font-size: 13px; color: #e2e8f0; margin-bottom: 8px; border-bottom: 1px solid rgba(51,65,85,0.5); padding-bottom: 5px; text-transform: uppercase; letter-spacing: 0.05em; }
+.co-row { display: flex; justify-content: space-between; margin-bottom: 3px; font-size: 12px; gap: 6px; }
+.co-val { font-weight: 700; transition: color 0.5s ease, text-shadow 0.5s ease; font-family: 'JetBrains Mono', monospace; font-size: 11px; white-space: nowrap; text-align: right; }
+.co-val.red { color: #ef4444; text-shadow: 0 0 8px rgba(239,68,68,0.4); }
+.co-val.green { color: #10b981; text-shadow: 0 0 8px rgba(16,185,129,0.3); }
+.co-val.yellow { color: #f59e0b; text-shadow: 0 0 8px rgba(245,158,11,0.3); }
+
+/* Value flash animation on change */
+@keyframes valueFlash {
+  0% { transform: scale(1); }
+  30% { transform: scale(0.9); filter: brightness(1.5); }
+  100% { transform: scale(1); filter: brightness(1); }
+}
+.val-flash { animation: valueFlash 0.4s ease-out; }
+
+.metric-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}
+.metric-card{background:rgba(15, 23, 42, 0.5); backdrop-filter: blur(8px);border-radius:10px;padding:12px;border:1px solid rgba(148, 163, 184, 0.06);transition:border-color 0.5s ease, box-shadow 0.5s ease, transform 0.3s ease}
+.metric-card:hover{transform:translateY(-2px);box-shadow:0 4px 16px rgba(0,0,0,0.3)}
+.metric-card.metric-critical{border-color:rgba(239,68,68,0.4);box-shadow:0 0 16px rgba(239,68,68,0.12);}
+.metric-card.metric-warn{border-color:rgba(245,158,11,0.4);box-shadow:0 0 12px rgba(245,158,11,0.1);}
+.metric-card.metric-ok{border-color:rgba(16,185,129,0.3);box-shadow:0 0 12px rgba(16,185,129,0.08);}
+.metric-label{font-size:12px;color:#64748b;margin-bottom:4px;font-weight:500;text-transform:uppercase;letter-spacing:0.05em}
+.metric-val{font-size:22px;font-weight:700;color:#f3f4f6;transition:color 0.4s ease;font-family:'JetBrains Mono',monospace}
+.metric-unit{font-size:12px;color:#6b7280}
+.alert-box{margin-top:12px;padding:12px 16px;border-radius:10px;font-size:13px;font-weight:500;line-height:1.5;transition:all 0.5s ease;backdrop-filter:blur(8px)}
+.alert-ok{background:rgba(16,185,129,0.08);border:1px solid rgba(5,150,105,0.4);color:#34d399}
+.alert-warn{background:rgba(239,68,68,0.08);border:1px solid rgba(220,38,38,0.4);color:#f87171}
+
+/* Rescue pulse — flashes green on intervention improvement */
+@keyframes rescuePulse {
+  0% { box-shadow: 0 0 0 0 rgba(16,185,129,0.5); }
+  50% { box-shadow: 0 0 30px 8px rgba(16,185,129,0.3); }
+  100% { box-shadow: 0 0 0 0 rgba(16,185,129,0); }
+}
+@keyframes warnPulse {
+  0% { box-shadow: 0 0 0 0 rgba(239,68,68,0.5); }
+  50% { box-shadow: 0 0 30px 8px rgba(239,68,68,0.3); }
+  100% { box-shadow: 0 0 0 0 rgba(239,68,68,0); }
+}
+.rescue-flash { animation: rescuePulse 1s ease-out; }
+.warn-flash { animation: warnPulse 1s ease-out; }
+
+.microbe-card{background:rgba(15, 23, 42, 0.45); backdrop-filter: blur(8px);border-radius:10px;padding:10px 14px;border:1px solid rgba(148, 163, 184, 0.06);margin-bottom:6px;display:flex;justify-content:space-between;align-items:center;transition:all 0.3s ease}
+.microbe-card:hover{transform:translateX(4px);border-color:rgba(148,163,184,0.15);background:rgba(15,23,42,0.6)}
+.microbe-name{font-size:13px;font-weight:600;color:#cbd5e1;font-style:italic}
+.pill{padding:4px 10px;border-radius:20px;font-size:11px;font-weight:700;transition:all 0.4s ease;letter-spacing:0.02em}
+.pill-low{background:rgba(239,68,68,0.12);color:#fca5a5;border:1px solid rgba(239,68,68,0.2)}
+.pill-normal{background:rgba(16,185,129,0.12);color:#6ee7b7;border:1px solid rgba(16,185,129,0.2)}
+.pill-high{background:rgba(245,158,11,0.12);color:#fcd34d;border:1px solid rgba(245,158,11,0.2)}
+
+.bar-wrap{margin-bottom:10px}
+.bar-label{display:flex;justify-content:space-between;font-size:12px;color:#94a3b8;margin-bottom:5px;font-weight:500}
+.bar-label span:last-child{font-family:'JetBrains Mono',monospace;font-weight:700;font-size:12px}
+.bar-track{height:6px;background:rgba(30,41,59,0.6);border-radius:4px;overflow:hidden;position:relative}
+.bar-fill{height:100%;border-radius:4px;transition:width .6s cubic-bezier(0.4,0,0.2,1), background-color 0.6s ease;box-shadow:0 0 8px rgba(0,0,0,0.3)}
+
+/* ===== VIEW TOGGLE ===== */
+.view-toggle { position: absolute; top: 16px; right: 16px; z-index: 10; display: flex; background: #111827; border: 1px solid #4b5563; border-radius: 8px; overflow: hidden; }
+.view-toggle button { padding: 8px 18px; font-size: 12px; font-weight: 600; border: none; cursor: pointer; color: #64748b; background: transparent; transition: all 0.25s ease; font-family: 'Inter', sans-serif; letter-spacing: 0.02em; }
+.view-toggle button.active { background: linear-gradient(135deg, #2563eb, #4f46e5); color: #fff; box-shadow: 0 2px 10px rgba(37,99,235,0.35); }
+.view-toggle button:hover:not(.active) { color: #e2e8f0; background: rgba(30,41,59,0.8); }
+
+/* ===== CELLULAR VIEW ===== */
+.cellular-container { display: none; width: 100%; height: 100%; padding: 30px; position: relative; }
+.cellular-container.active { display: flex; align-items: center; justify-content: center; }
+
+/* ===== METHODOLOGY VIEW ===== */
+.methodology-container { display: none; width: 100%; height: 100%; overflow-y: auto; padding: 20px 40px; position: relative; }
+.methodology-container.active { display: block; }
+.meth-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 24px; }
+.meth-card { background: rgba(17, 24, 39, 0.85); backdrop-filter: blur(8px); border-radius: 12px; padding: 20px; border: 1px solid #374151; box-shadow: 0 10px 25px rgba(0,0,0,0.3); }
+.meth-card h3 { font-size: 18px; color: #fff; margin-bottom: 16px; display: flex; align-items: center; gap: 8px; border-bottom: 1px solid #374151; padding-bottom: 8px; }
+.meth-card h3 span { color: #3b82f6; }
+.meth-content { color: #d1d5db; font-size: 14px; line-height: 1.6; }
+.layer-box { background: rgba(30, 41, 59, 0.6); padding: 12px; border-radius: 8px; margin-bottom: 12px; border-left: 3px solid #6366f1; }
+.layer-title { font-weight: 600; color: #e0e7ff; margin-bottom: 4px; }
+.math-formula { display: block; background: rgba(0,0,0,0.3); padding: 12px; border-radius: 6px; font-family: 'Courier New', Courier, monospace; color: #34d399; text-align: center; font-size: 16px; letter-spacing: 1px; margin: 12px 0; border: 1px dashed #374151; }
+.sim-chart-placeholder { height: 180px; width: 100%; background: linear-gradient(180deg, rgba(30,41,59,0.2) 0%, rgba(30,41,59,0.8) 100%); border-radius: 8px; border: 1px solid #4b5563; position: relative; overflow: hidden; margin-top: 12px; display: flex; align-items: flex-end; justify-content: space-around; padding: 10px; }
+.chart-bar { width: 15%; background: #3b82f6; border-radius: 4px 4px 0 0; transition: height 1s ease; }
+.chart-line { position: absolute; top: 50%; left: 0; width: 100%; height: 2px; background: rgba(239, 68, 68, 0.5); border-top: 1px dashed #ef4444; }
+
+.anatomy-container.hidden { display: none; }
+
+.cell-svg-wrap { width: 100%; height: 100%; max-width: 1200px; max-height: 750px; position: relative; }
+.cell-svg-wrap svg { width: 100%; height: 100%; }
+
+/* Pathway info cards around the cell */
+.pathway-card { position: absolute; background: rgba(8, 15, 30, 0.92); backdrop-filter: blur(10px); border: 1px solid rgba(71,85,105,0.25); padding: 10px 12px; border-radius: 12px; width: 175px; font-size: 10px; box-shadow: 0 8px 32px rgba(0,0,0,0.4); z-index: 5; transition: all 0.6s ease; }
+.pathway-card:hover{transform:translateY(-2px);box-shadow:0 12px 36px rgba(0,0,0,0.5)}
+.pathway-card .pw-title { font-size: 11px; font-weight: 700; margin-bottom: 6px; padding-bottom: 4px; border-bottom: 1px solid rgba(51,65,85,0.4); display: flex; align-items: center; gap: 6px; text-transform: uppercase; letter-spacing: 0.04em; }
+.pathway-card .pw-title .pw-dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; transition: box-shadow 0.5s ease; }
+.pathway-card .pw-row { display: flex; justify-content: space-between; margin-bottom: 4px; color: #d1d5db; }
+.pathway-card .pw-row .pw-val { font-weight: 700; transition: color 0.4s ease; font-family: 'JetBrains Mono', monospace; font-size: 10px; }
+
+.pc-anabolic { top: 2%; left: 2%; border-left: 4px solid #10b981; }
+.pc-catabolic { top: 2%; right: 2%; border-right: 4px solid #f59e0b; }
+.pc-inflammatory { bottom: 2%; left: 2%; border-left: 4px solid #06b6d4; }
+.pc-phenotype { bottom: 2%; right: 2%; border-right: 4px solid #8b5cf6; }
+/* Animated pathway pulses */
+@keyframes pulseGreen { 0%,100% { opacity: 0.5; } 50% { opacity: 1; } }
+@keyframes pulseOrange { 0%,100% { opacity: 0.5; } 50% { opacity: 1; } }
+@keyframes pulseCyan { 0%,100% { opacity: 0.5; } 50% { opacity: 1; } }
+@keyframes flowRight { 0% { stroke-dashoffset: 20; } 100% { stroke-dashoffset: 0; } }
+@keyframes flowLeft { 0% { stroke-dashoffset: -20; } 100% { stroke-dashoffset: 0; } }
+@keyframes inhibitFlow { 0% { stroke-dashoffset: 8; } 100% { stroke-dashoffset: 0; } }
+
+.pw-anim-green { animation: pulseGreen var(--pw-speed, 2s) ease-in-out infinite; transition: opacity 0.6s ease; }
+.pw-anim-orange { animation: pulseOrange var(--pw-speed, 2s) ease-in-out infinite; transition: opacity 0.6s ease; }
+.pw-anim-cyan { animation: pulseCyan var(--pw-speed, 2s) ease-in-out infinite; transition: opacity 0.6s ease; }
+.flow-line { stroke-dasharray: 8 4; animation: flowRight var(--pw-flow-speed, 0.8s) linear infinite; }
+.flow-line-rev { stroke-dasharray: 8 4; animation: flowLeft var(--pw-flow-speed, 0.8s) linear infinite; }
+.inhibition-line { stroke-dasharray: 4 4; animation: inhibitFlow var(--pw-flow-speed, 1s) linear infinite; }
+
+/* Vagus Nerve pathway */
+@keyframes vagusFlow { 0% { stroke-dashoffset: 40; } 100% { stroke-dashoffset: 0; } }
+.vagus-line { stroke-dasharray: 12 6; animation: vagusFlow var(--vagus-speed, 1.5s) linear infinite; }
+@keyframes vagusPulse { 0%,100% { opacity: 0.5; } 50% { opacity: 1; } }
+.pw-anim-vagus { animation: vagusPulse var(--vagus-speed, 2s) ease-in-out infinite; transition: opacity 0.6s ease; }
+
+/* Tryptophan fork */
+@keyframes trpFlowGreen { 0% { stroke-dashoffset: 16; } 100% { stroke-dashoffset: 0; } }
+@keyframes trpFlowRed { 0% { stroke-dashoffset: -16; } 100% { stroke-dashoffset: 0; } }
+.trp-flow-serotonin { stroke-dasharray: 6 3; animation: trpFlowGreen var(--trp-speed, 1s) linear infinite; }
+.trp-flow-kynurenine { stroke-dasharray: 6 3; animation: trpFlowRed var(--trp-speed, 1s) linear infinite; }
+
+/* HPA Axis loop */
+@keyframes hpaLoop { 0% { stroke-dashoffset: 30; } 100% { stroke-dashoffset: 0; } }
+.hpa-loop-line { stroke-dasharray: 8 4; animation: hpaLoop var(--hpa-speed, 1.8s) linear infinite; }
+
+/* Fiber striation lines */
+.fiber-band { fill: none; stroke: #4b5563; stroke-width: 0.5; opacity: 0.6; }
+
+/* ===== HEALTH SCORE INDICATOR ===== */
+.health-indicator { position: absolute; bottom: 16px; left: 50%; transform: translateX(-50%); z-index: 10; display: flex; align-items: center; gap: 10px; background: rgba(8,15,30,0.92); backdrop-filter: blur(12px); padding: 8px 20px; border-radius: 20px; border: 1px solid rgba(71,85,105,0.3); transition: all 0.8s ease; }
+.health-dot { width: 10px; height: 10px; border-radius: 50%; transition: background 0.6s ease, box-shadow 0.6s ease; }
+.health-label { font-size: 12px; font-weight: 700; color: #e2e8f0; transition: color 0.5s ease; font-family: 'JetBrains Mono', monospace; letter-spacing: 0.02em; }
+
+/* ===== SYSTEMIC PATHWAYS OVERLAY ===== */
+@keyframes sysFlowUp { 0% { stroke-dashoffset: 60; } 100% { stroke-dashoffset: 0; } }
+.sys-anim-path { stroke-dasharray: 15 15; animation: sysFlowUp var(--sys-speed, 1.5s) linear infinite; }
+.sys-overlay-svg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 5; transform: scale(1.05); }
+
+/* ===== COMPARTMENTS VIEW ===== */
+.comp-container { display: none; width: 100%; height: 100%; overflow-y: auto; padding: 60px 20px 20px 20px; position: relative; background: radial-gradient(ellipse at center, #0a1020 0%, #060d1f 100%); }
+.comp-container.active { display: block; }
+.comp-header { font-size: 24px; color: #fff; margin-bottom: 20px; text-align: center; font-weight: 800; letter-spacing: -0.02em; }
+.comp-legend { display: flex; justify-content: center; gap: 16px; margin-bottom: 30px; }
+.comp-legend-item { display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; color: #94a3b8; text-transform: uppercase; }
+.comp-legend-color { width: 12px; height: 12px; border-radius: 4px; }
+.comp-flow { display: flex; flex-direction: column; align-items: center; gap: 30px; position: relative; padding-bottom: 40px; }
+
+.comp-card { background: rgba(15, 23, 42, 0.7); backdrop-filter: blur(12px); border-radius: 16px; width: 450px; max-width: 90%; border: 1px solid rgba(148, 163, 184, 0.1); padding: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.4); position: relative; z-index: 2; transition: transform 0.3s ease, box-shadow 0.3s ease; }
+.comp-card:hover { transform: translateY(-3px); box-shadow: 0 15px 35px rgba(0,0,0,0.5); }
+.comp-card.class-exposure { border-top: 4px solid #f59e0b; }
+.comp-card.class-peripheral { border-top: 4px solid #10b981; }
+.comp-card.class-transmission { border-top: 4px solid #06b6d4; }
+.comp-card.class-central { border-top: 4px solid #8b5cf6; }
+
+.comp-id { position: absolute; top: -12px; left: 16px; font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 12px; color: #fff; letter-spacing: 0.05em; font-family: 'JetBrains Mono', monospace; }
+.comp-id.class-exposure { background: #f59e0b; box-shadow: 0 0 10px rgba(245, 158, 11, 0.5); }
+.comp-id.class-peripheral { background: #10b981; box-shadow: 0 0 10px rgba(16, 185, 129, 0.5); }
+.comp-id.class-transmission { background: #06b6d4; box-shadow: 0 0 10px rgba(6, 182, 212, 0.5); }
+.comp-id.class-central { background: #8b5cf6; box-shadow: 0 0 10px rgba(139, 92, 246, 0.5); }
+
+.comp-title { font-size: 16px; font-weight: 700; color: #f8fafc; margin-top: 8px; margin-bottom: 6px; }
+.comp-def { font-size: 12px; color: #94a3b8; font-style: italic; margin-bottom: 12px; line-height: 1.4; border-bottom: 1px solid rgba(148,163,184,0.1); padding-bottom: 8px;}
+.comp-role { font-size: 12px; font-weight: 600; color: #cbd5e1; margin-bottom: 12px; display:flex; align-items:center; gap: 6px;}
+
+.comp-table { width: 100%; border-collapse: collapse; margin-bottom: 12px; font-size: 11px; }
+.comp-table th { text-align: left; padding: 4px; color: #64748b; font-weight: 600; border-bottom: 1px solid rgba(148,163,184,0.1); text-transform: uppercase; }
+.comp-table td { padding: 4px; color: #cbd5e1; border-bottom: 1px dashed rgba(148,163,184,0.05); }
+
+.comp-metrics { display: flex; gap: 8px; flex-wrap: wrap; background: rgba(0,0,0,0.2); padding: 8px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.05); }
+.comp-metric { flex: 1; min-width: 45%; display: flex; justify-content: space-between; align-items: center; font-size: 11px; }
+.comp-metric-label { color: #94a3b8; }
+.comp-metric-val { font-family: 'JetBrains Mono', monospace; font-weight: 700; color: #38bdf8; transition: color 0.3s; }
+
+.comp-arrow { width: 20px; height: 35px; margin: -8px 0; position: relative; z-index: 1; display: flex; justify-content: center; gap: 8px; }
+.comp-arrow-line { width: 3px; height: 100%; background: linear-gradient(180deg, rgba(148,163,184,0.1) 0%, rgba(148,163,184,0.4) 50%, rgba(148,163,184,0.1) 100%); position: relative; border-radius: 2px; }
+.comp-particle { position: absolute; width: 5px; height: 5px; border-radius: 50%; }
+.comp-particle-down { left: -1px; top: 0; animation: dropParticle var(--comp-speed-down, 1.5s) linear infinite; }
+.comp-particle-up { left: -1px; bottom: 0; animation: riseParticle var(--comp-speed-up, 1.8s) linear infinite; }
+.comp-arrow-label { position: absolute; left: 24px; top: 50%; transform: translateY(-50%); font-size: 8px; color: rgba(148,163,184,0.5); white-space: nowrap; font-weight: 600; letter-spacing: 0.05em; }
+
+@keyframes dropParticle { 0% { top: 0; opacity: 0; } 10% { opacity: 1; } 90% { opacity: 1; } 100% { top: 100%; opacity: 0; } }
+@keyframes riseParticle { 0% { bottom: 0; opacity: 0; } 10% { opacity: 0.7; } 90% { opacity: 0.7; } 100% { bottom: 100%; opacity: 0; } }
+
+.comp-feedback-svg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; }
+.comp-feedback-line { fill: none; stroke: #f43f5e; stroke-width: 2; stroke-dasharray: 6 4; opacity: 0.6; }
+@keyframes feedbackFlow { 0% { stroke-dashoffset: 20; } 100% { stroke-dashoffset: 0; } }
+.comp-feedback-anim { animation: feedbackFlow var(--comp-speed-feedback, 1s) linear infinite; }
+
+/* ===== TRAINING FEEDS VIEW ===== */
+.training-container { display: none; width: 100%; height: 100%; overflow-y: auto; padding: 24px; position: relative; background: radial-gradient(ellipse at center, #0a1020 0%, #060d1f 100%); }
+.training-container.active { display: block; }
+.tf-header { font-size: 22px; color: #fff; font-weight: 800; margin-bottom: 4px; letter-spacing: -0.02em; }
+.tf-sub { font-size: 13px; color: #64748b; margin-bottom: 20px; }
+.tf-section { margin-bottom: 24px; }
+.tf-section-title { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #818cf8; margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+.tf-section-title::before { content: ''; display: inline-block; width: 4px; height: 16px; background: linear-gradient(180deg, #818cf8, #6366f1); border-radius: 2px; }
+
+.tf-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
+.tf-input-group { background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(148, 163, 184, 0.08); border-radius: 10px; padding: 10px 12px; transition: border-color 0.3s; }
+.tf-input-group:focus-within { border-color: rgba(99, 102, 241, 0.4); box-shadow: 0 0 12px rgba(99, 102, 241, 0.1); }
+.tf-input-label { font-size: 10px; color: #64748b; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 600; margin-bottom: 4px; }
+.tf-input { width: 100%; background: transparent; border: none; color: #e2e8f0; font-size: 14px; font-family: 'JetBrains Mono', monospace; font-weight: 600; outline: none; padding: 2px 0; }
+.tf-input::placeholder { color: #334155; }
+.tf-unit { font-size: 10px; color: #475569; margin-top: 2px; }
+
+.tf-drop-zone { border: 2px dashed rgba(99, 102, 241, 0.3); border-radius: 14px; padding: 28px; text-align: center; cursor: pointer; transition: all 0.3s; background: rgba(99, 102, 241, 0.03); }
+.tf-drop-zone:hover, .tf-drop-zone.drag-over { border-color: rgba(99, 102, 241, 0.6); background: rgba(99, 102, 241, 0.08); box-shadow: 0 0 30px rgba(99, 102, 241, 0.1); }
+.tf-drop-icon { font-size: 32px; margin-bottom: 8px; }
+.tf-drop-title { font-size: 14px; font-weight: 600; color: #c7d2fe; margin-bottom: 4px; }
+.tf-drop-hint { font-size: 11px; color: #475569; }
+
+.tf-file-list { margin-top: 12px; display: flex; flex-direction: column; gap: 6px; }
+.tf-file-item { display: flex; align-items: center; justify-content: space-between; background: rgba(16, 185, 129, 0.06); border: 1px solid rgba(16, 185, 129, 0.2); border-radius: 8px; padding: 8px 12px; font-size: 12px; }
+.tf-file-name { color: #34d399; font-weight: 600; font-family: 'JetBrains Mono', monospace; }
+.tf-file-remove { background: none; border: none; color: #ef4444; cursor: pointer; font-size: 14px; padding: 2px 6px; border-radius: 4px; }
+.tf-file-remove:hover { background: rgba(239, 68, 68, 0.15); }
+
+.tf-btn-row { display: flex; gap: 10px; margin-top: 16px; }
+.tf-btn { padding: 10px 20px; font-size: 13px; font-weight: 700; border: none; border-radius: 10px; cursor: pointer; transition: all 0.25s; font-family: 'Inter', sans-serif; letter-spacing: 0.02em; display: flex; align-items: center; gap: 8px; }
+.tf-btn-train { background: linear-gradient(135deg, #6366f1, #8b5cf6); color: #fff; }
+.tf-btn-train:hover { box-shadow: 0 4px 16px rgba(99, 102, 241, 0.4); transform: translateY(-1px); }
+.tf-btn-simulate { background: linear-gradient(135deg, #10b981, #059669); color: #fff; }
+.tf-btn-simulate:hover { box-shadow: 0 4px 16px rgba(16, 185, 129, 0.4); transform: translateY(-1px); }
+.tf-btn-clear { background: rgba(239, 68, 68, 0.1); border: 1px solid rgba(239, 68, 68, 0.3); color: #f87171; }
+.tf-btn-clear:hover { background: rgba(239, 68, 68, 0.2); }
+
+.tf-status { margin-top: 16px; padding: 14px 18px; border-radius: 12px; font-size: 12px; display: none; }
+.tf-status.active { display: block; }
+.tf-status-training { background: rgba(99, 102, 241, 0.08); border: 1px solid rgba(99, 102, 241, 0.3); color: #a5b4fc; }
+.tf-status-success { background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.3); color: #34d399; }
+.tf-status-error { background: rgba(239, 68, 68, 0.08); border: 1px solid rgba(239, 68, 68, 0.3); color: #f87171; }
+
+.tf-progress { width: 100%; height: 4px; background: #1e293b; border-radius: 2px; overflow: hidden; margin-top: 8px; }
+.tf-progress-bar { height: 100%; background: linear-gradient(90deg, #6366f1, #8b5cf6); border-radius: 2px; transition: width 0.5s ease; width: 0%; }
+
+.tf-results { margin-top: 20px; background: rgba(15, 23, 42, 0.5); border: 1px solid rgba(148, 163, 184, 0.08); border-radius: 14px; padding: 18px; display: none; }
+.tf-results.active { display: block; }
+.tf-results-title { font-size: 14px; font-weight: 700; color: #e2e8f0; margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+.tf-calibration-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+.tf-cal-item { background: rgba(0,0,0,0.2); border-radius: 8px; padding: 8px 10px; border: 1px solid rgba(255,255,255,0.05); }
+.tf-cal-label { font-size: 10px; color: #64748b; text-transform: uppercase; letter-spacing: 0.05em; }
+.tf-cal-val { font-size: 16px; font-weight: 700; font-family: 'JetBrains Mono', monospace; margin-top: 2px; }
+.tf-cal-delta { font-size: 10px; margin-top: 2px; font-weight: 600; }
+</style>
+<script src="report_engine.js"></script>
+</head>
+<body>
+
+<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:4px">
+  <div>
+    <div style="display:flex;align-items:center;gap:12px;margin-bottom:2px">
+      <h1>CognoBiome Digital Twin</h1>
+      <span style="font-size:10px;font-weight:700;color:#818cf8;background:rgba(99,102,241,0.12);border:1px solid rgba(99,102,241,0.25);padding:3px 8px;border-radius:6px;letter-spacing:0.08em;font-family:'JetBrains Mono',monospace">v2.0</span>
+    </div>
+    <p class="sub" id="engine-note">17-state delay-equation model (cognobiome_ai.py) · C57BL/6 · RK4 · geometric CPI</p>
+  </div>
+  <div style="display:flex;gap:8px;align-items:center">
+    <a href="/model_benchmark.html" style="text-decoration:none;display:inline-flex;align-items:center;gap:6px;font-size:12px;padding:6px 12px;border-radius:8px;background:linear-gradient(135deg,#2563eb,#4f46e5);color:#fff;font-weight:700;box-shadow:0 2px 10px rgba(37,99,235,0.3);transition:all 0.2s ease;">
+      <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 3v18h18M9 9l3 3 6-6"/></svg>
+      Model Benchmark
+    </a>
+    <select id="scenario-preset" style="width:auto;min-width:180px;font-size:12px;padding:6px 10px;margin-bottom:0;border-radius:8px;background:rgba(15,23,42,0.8);border:1px solid rgba(99,102,241,0.3);color:#c7d2fe;font-weight:600">
+      <option value="">Scenario Presets</option>
+      <option value="siachen">CUMS (Chronic Stress)</option>
+      <option value="recovery">Baseline Recovery</option>
+      <option value="standard">Control Group</option>
+      <option value="sleep_deprived">Sleep Deprivation (14d)</option>
+    </select>
+  </div>
+</div>
+
+<div class="dashboard-layout">
+  <!-- LEFT SIDEBAR: CONTROLS -->
+  <div class="sidebar">
+    <div class="card" style="border-left: 3px solid #10b981; background: rgba(16, 185, 129, 0.04);">
+      <div style="display:flex; align-items:center; gap:10px;">
+        <button onclick="exportReport()" class="run-btn" style="flex:1; background: linear-gradient(135deg, #10b981, #059669); font-size:13px; padding:10px 16px; border-radius:10px; display:flex; align-items:center; justify-content:center; gap:8px;">Export Full Report</button>
+      </div>
+    </div>
+
+    <div class="card" style="border-left: 3px solid #6366f1;">
+      <div class="section-label">Phenotypic Stratification</div>
+      <div style="display:flex;align-items:center;justify-content:space-between;">
+        <span style="font-size:13px; color:#64748b; font-weight:500;">Current Profile:</span>
+        <span id="phenotype-badge" class="pill" style="font-size:14px; padding:5px 14px;">Initializing...</span>
+      </div>
+      <div style="margin-top:8px; font-size:11px; color:#475569; font-family:'JetBrains Mono',monospace;">Cognitive Performance Index: <span id="resilience-score" style="color:#818cf8; font-weight:bold;">0.0</span></div>
+    </div>
+
+    <div class="card">
+      <div class="section-label">Timeline / Stabilization</div>
+      <div class="timeline">
+        <div class="tl-step" id="t0" onclick="setTime(0)">Base</div>
+        <div class="tl-step" id="t1" onclick="setTime(1)">Wk1</div>
+        <div class="tl-step" id="t2" onclick="setTime(2)">Wk2</div>
+        <div class="tl-step active" id="t3" onclick="setTime(3)">Wk4</div>
+        <div class="tl-step" id="t4" onclick="setTime(4)">Wk8</div>
+        <div class="tl-step" id="t5" onclick="setTime(5)">Wk12</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="section-label">Subject Details</div>
+      <div class="ctrl-label"><span>Age (Weeks)</span><span class="ctrl-val" id="age-val">12</span></div>
+      <input type="range" id="age" min="8" max="52" step="1" value="12" style="margin-bottom:8px">
+      
+      <div class="ctrl-label" style="margin-bottom:2px">Sex</div>
+      <select id="gender" style="margin-bottom:16px;">
+        <option value="male" selected>Male</option>
+        <option value="female">Female</option>
+      </select>
+
+      <div class="ctrl-label" style="margin-bottom:16px"><span>Strain</span><span class="ctrl-val">C57BL/6</span></div>
+      <input type="hidden" id="region" value="north">
+    </div>
+
+    <div class="card">
+      <div class="section-label">Environment</div>
+      <div class="ctrl-label"><span>Sensory Overload</span><span class="ctrl-val" id="sensory-val">50%</span></div>
+      <input type="range" id="sensory" min="0" max="100" step="1" value="50">
+      
+      <div class="ctrl-label"><span>Ambient O2</span><span class="ctrl-val" id="o2-val">13.5%</span></div>
+      <input type="range" id="o2_percent" min="8" max="21" step="0.5" value="13.5">
+      
+      <div class="ctrl-label"><span>Ambient temp</span><span class="ctrl-val" id="temp-val">5 °C</span></div>
+      <input type="range" id="temperature" min="-20" max="35" step="1" value="5">
+      
+      <div class="ctrl-label"><span>Psych stress</span><span class="ctrl-val" id="stress-val">Moderate</span></div>
+      <input type="range" id="stress" min="0" max="3" step="1" value="2" style="margin-bottom:16px">
+
+      <div class="ctrl-label"><span>Sleep Quality</span><span class="ctrl-val" id="sleep-val">7.0 hrs</span></div>
+      <input type="range" id="sleep" min="4" max="10" step="0.5" value="7">
+
+      <div class="ctrl-label"><span>Antibiotic (drinking water)</span><span class="ctrl-val" id="abx-val">0%</span></div>
+      <input type="range" id="abx" min="0" max="100" step="5" value="0" style="margin-bottom:16px">
+    </div>
+
+    <div class="card">
+      <div class="section-label">Nutrition & Interventions</div>
+      <div class="ctrl-label"><span>Calories</span><span class="ctrl-val" id="cal-val">80% RDA</span></div>
+      <input type="range" id="calories" min="40" max="130" step="5" value="80">
+      
+      <div class="ctrl-label"><span>Amino Acids (TRP/TYR)</span><span class="ctrl-val" id="amino-val">Adequate</span></div>
+      <input type="range" id="amino" min="1" max="5" step="1" value="3">
+      
+      <div class="ctrl-label"><span>Dietary fibre</span><span class="ctrl-val" id="fibre-val">Moderate</span></div>
+      <input type="range" id="fibre" min="0" max="3" step="1" value="1">
+      
+      <div class="ctrl-label" style="margin-bottom:2px; margin-top:8px">Omega-3 FA</div>
+      <select id="omega3">
+        <option value="low" selected>Low</option>
+        <option value="adequate">Adequate</option>
+        <option value="high">High (Supplemented)</option>
+      </select>
+
+      <div class="ctrl-label" style="margin-bottom:2px">Vitamin D</div>
+      <select id="vitd">
+        <option value="deficient">Deficient</option>
+        <option value="adequate" selected>Adequate</option>
+        <option value="optimal">Optimal</option>
+      </select>
+
+      <div class="ctrl-label" style="margin-bottom:2px">Dietary Polyphenols</div>
+      <select id="polyphenol" style="margin-bottom:16px;">
+        <option value="low">Low (Standard Diet)</option>
+        <option value="adequate" selected>Adequate (Berries, Teas)</option>
+        <option value="high">High (Optimized Intake)</option>
+      </select>
+
+      <div class="ctrl-label" style="margin-bottom:2px">Micronutrients (Mg/Zn)</div>
+      <select id="micronutrients">
+        <option value="deficient">Deficient</option>
+        <option value="adequate" selected>Adequate</option>
+        <option value="optimal">Optimal</option>
+      </select>
+
+      <div class="ctrl-label" style="margin-bottom:2px; margin-top:8px">Probiotic Protocol</div>
+      <select id="probiotic">
+        <option value="none">None</option>
+        <option value="standard">Standard (L. rhamnosus)</option>
+        <option value="psychobiotic" selected>Psychobiotic (L.helveticus/B.longum)</option>
+        <option value="consortium">Full Consortium</option>
+      </select>
+
+      <div class="ctrl-label" style="margin-bottom:2px">Activity Level</div>
+      <select id="activity">
+        <option value="rest">Bed rest</option>
+        <option value="low">Light (patrol)</option>
+        <option value="mod" selected>Moderate (field ops)</option>
+        <option value="high">High intensity</option>
+      </select>
+    </div>
+
+    <div class="card" id="shap-panel">
+      <div class="section-label">CPI domain contributions</div>
+      <div id="ai-insights-list" style="display:flex; flex-direction:column; gap:8px;"></div>
+      <button type="button" class="run-btn" style="margin-top:10px;font-size:12px;padding:8px" onclick="runDriverShap()">Attribute drivers (SHAP)</button>
+    </div>
+
+    <div id="system-alerts" class="alert-box"></div>
+  </div>
+
+
+  <!-- CENTER: ANATOMICAL VISUAL -->
+  <div class="main-visual" id="main-visual-panel">
+    <!-- View Toggle -->
+    <div class="view-toggle">
+      <button id="btn-system" class="active" onclick="switchView('system')">System View</button>
+      <button id="btn-cellular" onclick="switchView('cellular')">Neuronal View</button>
+      <button id="btn-methodology" onclick="switchView('methodology')">Methodology</button>
+      <button id="btn-training" onclick="switchView('training')">Training Feeds</button>
+    </div>
+
+    <!-- Health Score Indicator -->
+    <div class="health-indicator" id="health-indicator">
+      <div class="health-dot" id="health-dot"></div>
+      <span class="health-label" id="health-label">Initializing...</span>
+    </div>
+
+    <!-- SYSTEM VIEW (generalized gut-brain axis) -->
+    <div class="anatomy-container" id="system-view">
+      <img src="gut_brain_axis.png" class="base-body" id="img-main" alt="Gut-Brain Axis Digital Twin" style="opacity:1 !important; transform: scale(1.0); filter: contrast(1.05) brightness(0.95); object-fit: contain;"/>
+      
+      <!-- Systemic Animated Pathways Overlay: Gut → Vagus → Brain -->
+      <svg class="sys-overlay-svg" id="system-overlay-svg" viewBox="0 0 1024 1024" preserveAspectRatio="xMidYMid meet">
+        <defs>
+          <filter id="sysGlow" x="-30%" y="-30%" width="160%" height="160%">
+            <feGaussianBlur stdDeviation="5" result="blur" />
+            <feMerge>
+              <feMergeNode in="blur"/>
+              <feMergeNode in="blur"/>
+              <feMergeNode in="SourceGraphic"/>
+            </feMerge>
+          </filter>
+          <filter id="sysGlowStrong" x="-40%" y="-40%" width="180%" height="180%">
+            <feGaussianBlur stdDeviation="8" result="blur" />
+            <feMerge>
+              <feMergeNode in="blur"/>
+              <feMergeNode in="blur"/>
+              <feMergeNode in="blur"/>
+              <feMergeNode in="SourceGraphic"/>
+            </feMerge>
+          </filter>
+          <marker id="sysArrowCyan" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M0,0 L10,4 L0,8 L2,4 Z" fill="#06b6d4" />
+          </marker>
+          <marker id="sysArrowPurple" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M0,0 L10,4 L0,8 L2,4 Z" fill="#a78bfa" />
+          </marker>
+          <linearGradient id="gutBrainGrad" x1="0" y1="1" x2="0" y2="0">
+            <stop offset="0%" stop-color="#10b981" />
+            <stop offset="35%" stop-color="#06b6d4" />
+            <stop offset="65%" stop-color="#8b5cf6" />
+            <stop offset="100%" stop-color="#3b82f6" />
+          </linearGradient>
+          <filter id="textShadow" x="-20%" y="-20%" width="140%" height="140%">
+            <feDropShadow dx="0" dy="0" stdDeviation="3" flood-color="#000000" flood-opacity="0.9" />
+          </filter>
+        </defs>
+
+        <!-- === MAIN GUT → VAGUS NERVE → BRAIN PATHWAY (vertical layout) === -->
+        <g id="sys-vagus-path" style="opacity: 0; --sys-speed: 2s;">
+
+          <!-- Background glow trail -->
+          <path d="M512,780 C512,700 490,620 480,540 C470,460 500,380 512,300 C520,240 512,180 512,130"
+                fill="none" stroke="url(#gutBrainGrad)" stroke-width="18" stroke-linecap="round"
+                filter="url(#sysGlowStrong)" opacity="0.12" />
+
+          <!-- Main animated pathway line (Gut → Vagus → Brain) -->
+          <path class="sys-anim-path" id="sys-main-path"
+                d="M512,780 C512,700 490,620 480,540 C470,460 500,380 512,300 C520,240 512,180 512,130"
+                fill="none" stroke="url(#gutBrainGrad)" stroke-width="4" stroke-linecap="round"
+                filter="url(#sysGlow)" marker-end="url(#sysArrowCyan)" />
+
+          <!-- Secondary parallel signal line -->
+          <path class="sys-anim-path" id="sys-secondary-path"
+                d="M520,775 C520,695 498,615 488,535 C478,455 508,375 520,295 C528,235 520,175 520,125"
+                fill="none" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round"
+                filter="url(#sysGlow)" opacity="0.35" stroke-dasharray="6 8"
+                style="animation: sysFlowUp var(--sys-speed, 1.5s) linear infinite;" />
+
+          <!-- GUT origin node (bottom center — intestinal region) -->
+          <circle cx="512" cy="780" r="14" fill="#0a2d1c" stroke="#10b981" stroke-width="2.5" filter="url(#sysGlow)" />
+          <circle cx="512" cy="780" r="6" fill="#10b981" opacity="0.8">
+            <animate attributeName="r" values="4;7;4" dur="2s" repeatCount="indefinite" />
+            <animate attributeName="opacity" values="0.8;0.4;0.8" dur="2s" repeatCount="indefinite" />
+          </circle>
+          <text x="545" y="775" fill="#ffffff" font-size="22" font-weight="800" font-family="system-ui" letter-spacing="0.1em" filter="url(#textShadow)">GUT</text>
+          <text x="545" y="798" fill="#a7f3d0" font-size="14" font-weight="600" font-family="system-ui" filter="url(#textShadow)">(Intestinal Microbiome)</text>
+
+          <!-- VAGUS NERVE waypoint node (mid-center) -->
+          <circle cx="490" cy="480" r="12" fill="#0d1a35" stroke="#8b5cf6" stroke-width="2.5" filter="url(#sysGlow)" />
+          <circle cx="490" cy="480" r="5" fill="#8b5cf6" opacity="0.8">
+            <animate attributeName="r" values="3;6;3" dur="1.8s" repeatCount="indefinite" />
+            <animate attributeName="opacity" values="0.9;0.4;0.9" dur="1.8s" repeatCount="indefinite" />
+          </circle>
+          <text x="520" y="472" fill="#ffffff" font-size="20" font-weight="800" font-family="system-ui" letter-spacing="0.08em" filter="url(#textShadow)">VAGUS</text>
+          <text x="520" y="495" fill="#ffffff" font-size="20" font-weight="800" font-family="system-ui" letter-spacing="0.08em" filter="url(#textShadow)">NERVE</text>
+          <text x="520" y="514" fill="#ddd6fe" font-size="13" font-weight="600" font-family="system-ui" filter="url(#textShadow)">(Afferent Signaling)</text>
+
+          <!-- BRAIN destination node (top center) -->
+          <circle cx="512" cy="130" r="14" fill="#0d1a35" stroke="#3b82f6" stroke-width="2.5" filter="url(#sysGlow)" />
+          <circle cx="512" cy="130" r="6" fill="#3b82f6" opacity="0.8">
+            <animate attributeName="r" values="4;7;4" dur="2s" repeatCount="indefinite" />
+            <animate attributeName="opacity" values="0.8;0.4;0.8" dur="2s" repeatCount="indefinite" />
+          </circle>
+          <text x="540" y="125" fill="#ffffff" font-size="22" font-weight="800" font-family="system-ui" letter-spacing="0.1em" filter="url(#textShadow)">BRAIN</text>
+          <text x="540" y="148" fill="#bfdbfe" font-size="14" font-weight="600" font-family="system-ui" filter="url(#textShadow)">(CNS / Hippocampus)</text>
+
+          <!-- Directional chevron arrows along the path -->
+          <path d="M505,680 L512,665 L519,680 Z" fill="#10b981" opacity="0.7">
+            <animate attributeName="opacity" values="0.3;0.9;0.3" dur="1.5s" repeatCount="indefinite" />
+          </path>
+          <path d="M485,440 L492,425 L499,440 Z" fill="#06b6d4" opacity="0.7">
+            <animate attributeName="opacity" values="0.3;0.9;0.3" dur="1.5s" begin="0.5s" repeatCount="indefinite" />
+          </path>
+          <path d="M508,240 L515,225 L522,240 Z" fill="#8b5cf6" opacity="0.7">
+            <animate attributeName="opacity" values="0.3;0.9;0.3" dur="1.5s" begin="1.0s" repeatCount="indefinite" />
+          </path>
+
+          <!-- Travelling particles -->
+          <circle r="3.5" fill="#10b981" filter="url(#sysGlow)">
+            <animateMotion dur="3s" repeatCount="indefinite" rotate="auto"
+              path="M512,780 C512,700 490,620 480,540 C470,460 500,380 512,300 C520,240 512,180 512,130" />
+            <animate attributeName="opacity" values="0;1;1;0" dur="3s" repeatCount="indefinite" />
+          </circle>
+          <circle r="3" fill="#06b6d4" filter="url(#sysGlow)">
+            <animateMotion dur="3s" repeatCount="indefinite" rotate="auto" begin="1s"
+              path="M512,780 C512,700 490,620 480,540 C470,460 500,380 512,300 C520,240 512,180 512,130" />
+            <animate attributeName="opacity" values="0;1;1;0" dur="3s" begin="1s" repeatCount="indefinite" />
+          </circle>
+          <circle r="3" fill="#8b5cf6" filter="url(#sysGlow)">
+            <animateMotion dur="3s" repeatCount="indefinite" rotate="auto" begin="2s"
+              path="M512,780 C512,700 490,620 480,540 C470,460 500,380 512,300 C520,240 512,180 512,130" />
+            <animate attributeName="opacity" values="0;1;1;0" dur="3s" begin="2s" repeatCount="indefinite" />
+          </circle>
+
+          <!-- Direction label -->
+          <text x="455" y="350" fill="#ffffff" font-size="15" font-weight="700" font-family="system-ui" opacity="0.8" transform="rotate(-90,455,350)" filter="url(#textShadow)">Signal Flow</text>
+        </g>
+      </svg>
+      
+      <!-- Visual status overlays (repositioned for vertical anatomy) -->
+      <div class="overlay overlay-gut" id="vis-gut" style="top: 62%; left: 38%; width: 24%; height: 22%; border-radius: 50%;"></div>
+      <div class="overlay overlay-brain" id="vis-brain" style="top: 4%; left: 35%; width: 30%; height: 22%; border-radius: 50%;"></div>
+      
+
+      <!-- Hover Data Callouts -->
+      <div class="callout callout-gut">
+        <div class="co-title">MGB Axis: Gut Signatures</div>
+        <div class="co-row"><span>Pathobiont fraction</span><span id="co-dysbio" class="co-val"></span></div>
+        <div class="co-row"><span>Quinolinic acid</span><span id="co-il1b" class="co-val"></span></div>
+        <div class="co-row"><span>IL-6 (6h peak)</span><span id="co-il6" class="co-val"></span></div>
+        <div class="co-row"><span>SCFA (Butyrate)</span><span id="co-butyrate" class="co-val"></span></div>
+      </div>
+
+      <div class="callout callout-neuro">
+        <div class="co-title">Neuro-Cognitive Status</div>
+        <div class="co-row"><span>Executive Func.</span><span id="co-mass" class="co-val"></span></div>
+        <div class="co-row"><span>Damage Index</span><span id="co-dmg" class="co-val"></span></div>
+        <div class="co-row"><span>BDNF</span><span id="co-myo" class="co-val"></span></div>
+        <div class="co-row"><span>Neuroplasticity</span><span id="co-anabolic" class="co-val"></span></div>
+      </div>
+    </div>
+
+    <!-- CELLULAR VIEW (neuronal cross-section) -->
+    <div class="cellular-container" id="cellular-view">
+      <div class="cell-svg-wrap">
+        <svg viewBox="0 0 900 520" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="cellGrad" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#1a2e3a"/>
+              <stop offset="50%" stop-color="#1e3a4a"/>
+              <stop offset="100%" stop-color="#1a2e3a"/>
+            </linearGradient>
+            <linearGradient id="sarcoGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#2a4a5a" stop-opacity="0.8"/>
+              <stop offset="100%" stop-color="#1a3040" stop-opacity="0.6"/>
+            </linearGradient>
+            <filter id="glow"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            <filter id="glowStrong"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            <marker id="arrowGreen" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#10b981"/></marker>
+            <marker id="arrowOrange" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#f59e0b"/></marker>
+            <marker id="arrowCyan" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#06b6d4"/></marker>
+            <marker id="arrowRed" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#ef4444"/></marker>
+            <marker id="arrowPurple" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#8b5cf6"/></marker>
+            <marker id="arrowPink" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#ec4899"/></marker>
+          </defs>
+
+          <!-- Background -->
+          <rect x="0" y="0" width="900" height="520" fill="#080d1a" rx="12"/>
+
+          <!-- Background image removed for clean view -->
+
+          <!-- Membrane label -->
+          <text x="450" y="88" text-anchor="middle" fill="#94a3b8" font-size="14" font-weight="700" letter-spacing="0.15em">BLOOD-BRAIN BARRIER & NEURON</text>
+
+          <!-- Inner organelles (Mitochondria/Nucleus) removed for pathway clarity -->
+
+          <!-- ===== RECEPTOR COMPLEXES ON MEMBRANE ===== -->
+          <!-- TrkB / mTORC1 receptor (top-left of membrane) -->
+          <g id="receptor-igf1r" filter="url(#glow)">
+            <rect x="293" y="91" width="60" height="20" rx="6" fill="#0d3d2c" stroke="#10b981" stroke-width="1.5" id="igf1r-box"/>
+            <text x="323" y="105" text-anchor="middle" fill="#10b981" font-size="11" font-weight="700">TrkB</text>
+            <line x1="323" y1="111" x2="323" y2="135" stroke="#10b981" stroke-width="1.5" class="flow-line" id="igf1r-signal"/>
+          </g>
+
+          <!-- TGF-β / Oxidative ROS Stress receptor (top-right of membrane) -->
+          <g id="receptor-tgfb" filter="url(#glow)">
+            <rect x="518" y="91" width="60" height="20" rx="6" fill="#3d2d0d" stroke="#f59e0b" stroke-width="1.5" id="tgfb-box"/>
+            <text x="548" y="105" text-anchor="middle" fill="#f59e0b" font-size="11" font-weight="700">GR</text>
+            <line x1="548" y1="111" x2="548" y2="135" stroke="#f59e0b" stroke-width="1.5" class="flow-line" id="tgfb-signal"/>
+          </g>
+
+          <!-- IL-6R / IL-6R receptor (bottom of membrane) -->
+          <g id="receptor-tnfr" filter="url(#glow)">
+            <rect x="340" y="413" width="70" height="20" rx="6" fill="#0d2d3d" stroke="#06b6d4" stroke-width="1.5" id="tnfr-box"/>
+            <text x="375" y="427" text-anchor="middle" fill="#06b6d4" font-size="11" font-weight="700">TNF-R</text>
+            <line x1="375" y1="413" x2="375" y2="390" stroke="#06b6d4" stroke-width="1.5" class="flow-line-rev" id="tnfr-signal"/>
+          </g>
+
+          <!-- ===== SIGNALLING PATHWAY NODES (inside cell) ===== -->
+
+          <!-- mTORC1 / Akt NEUROPLASTICITY pathway (green) -->
+          <g id="pw-anabolic" class="pw-anim-green">
+            <circle cx="323" cy="150" r="18" fill="#0a3d2c" stroke="#10b981" stroke-width="2" filter="url(#glow)" id="node-akt"/>
+            <text x="323" y="154" text-anchor="middle" fill="#34d399" font-size="12" font-weight="700">CREB</text>
+
+            <line x1="323" y1="168" x2="323" y2="190" stroke="#10b981" stroke-width="2.5" marker-end="url(#arrowGreen)" stroke-linecap="round" class="flow-line" id="line-akt-mtorc1"/>
+
+            <circle cx="323" cy="215" r="22" fill="#0a3d2c" stroke="#10b981" stroke-width="2" filter="url(#glow)" id="node-mtorc1"/>
+            <text x="323" y="213" text-anchor="middle" fill="#34d399" font-size="14" font-weight="700">Synapsin</text>
+            <text x="323" y="224" text-anchor="middle" fill="#6ee7b7" font-size="11">Arc</text>
+
+            <line x1="323" y1="237" x2="323" y2="258" stroke="#10b981" stroke-width="2.5" marker-end="url(#arrowGreen)" stroke-linecap="round" class="flow-line" id="line-mtorc1-mps"/>
+
+            <rect x="290" y="262" width="66" height="20" rx="6" fill="#052e20" stroke="#10b981" stroke-width="1.5" id="node-mps"/>
+            <text x="323" y="276" text-anchor="middle" fill="#6ee7b7" font-size="11" font-weight="600">↑ Plasticity</text>
+          </g>
+
+          <!-- UPS / MuRF1 / Atrogin NEURODEGENERATION pathway (orange) -->
+          <g id="pw-catabolic" class="pw-anim-orange">
+            <circle cx="548" cy="150" r="20" fill="#3d2d0a" stroke="#f59e0b" stroke-width="2" filter="url(#glow)" id="node-smad"/>
+            <text x="548" y="148" text-anchor="middle" fill="#fcd34d" font-size="11" font-weight="700">ROS</text>
+            <text x="548" y="159" text-anchor="middle" fill="#fde68a" font-size="9">Ox</text>
+
+            <line x1="548" y1="170" x2="548" y2="194" stroke="#f59e0b" stroke-width="2.5" marker-end="url(#arrowOrange)" stroke-linecap="round" class="flow-line" id="line-smad-foxo"/>
+
+            <circle cx="548" cy="216" r="18" fill="#3d2d0a" stroke="#f59e0b" stroke-width="2" filter="url(#glow)" id="node-foxo"/>
+            <text x="548" y="220" text-anchor="middle" fill="#fcd34d" font-size="14" font-weight="700">APOE4</text>
+
+            <line x1="538" y1="230" x2="515" y2="258" stroke="#f59e0b" stroke-width="2.5" marker-end="url(#arrowOrange)" stroke-linecap="round" class="flow-line"/>
+            <line x1="558" y1="230" x2="580" y2="258" stroke="#f59e0b" stroke-width="2.5" marker-end="url(#arrowOrange)" stroke-linecap="round" class="flow-line"/>
+
+            <rect x="470" y="262" width="60" height="20" rx="6" fill="#3d2a08" stroke="#f59e0b" stroke-width="1.5" id="node-murf1"/>
+            <text x="500" y="276" text-anchor="middle" fill="#fde68a" font-size="14" font-weight="600">Tau</text>
+
+            <rect x="560" y="262" width="66" height="20" rx="6" fill="#3d2a08" stroke="#f59e0b" stroke-width="1.5" id="node-atrogin"/>
+            <text x="593" y="276" text-anchor="middle" fill="#fde68a" font-size="14" font-weight="600">Aβ</text>
+
+            <line x1="533" y1="282" x2="533" y2="302" stroke="#ef4444" stroke-width="2.5" marker-end="url(#arrowRed)" stroke-linecap="round" class="flow-line" id="line-ups-degrade"/>
+            <rect x="500" y="307" width="66" height="20" rx="6" fill="#3d1010" stroke="#ef4444" stroke-width="1.5"/>
+            <text x="533" y="321" text-anchor="middle" fill="#fca5a5" font-size="11" font-weight="600">↑ Degenerate</text>
+          </g>
+
+          <!-- NF-kB / Inflammatory pathway (cyan) -->
+          <g id="pw-inflammatory" class="pw-anim-cyan">
+            <circle cx="375" cy="375" r="18" fill="#0a2d3d" stroke="#06b6d4" stroke-width="2" filter="url(#glow)" id="node-nfkb"/>
+            <text x="375" y="372" text-anchor="middle" fill="#22d3ee" font-size="11" font-weight="700">NF-κB</text>
+            <text x="375" y="383" text-anchor="middle" fill="#67e8f9" font-size="9">p65</text>
+
+            <line x1="357" y1="363" x2="335" y2="340" stroke="#06b6d4" stroke-width="2.5" marker-end="url(#arrowCyan)" class="flow-line-rev"/>
+            <rect x="295" y="330" width="56" height="20" rx="5" fill="#0a2535" stroke="#06b6d4" stroke-width="1.2"/>
+            <text x="323" y="344" text-anchor="middle" fill="#67e8f9" font-size="12" font-weight="600">↑ IL-6</text>
+
+            <line x1="393" y1="366" x2="430" y2="345" stroke="#06b6d4" stroke-width="2.5" marker-end="url(#arrowCyan)" class="flow-line-rev"/>
+            <rect x="425" y="333" width="62" height="20" rx="5" fill="#0a2535" stroke="#06b6d4" stroke-width="1.2"/>
+            <text x="456" y="347" text-anchor="middle" fill="#67e8f9" font-size="10" font-weight="600">↑ TNF-α</text>
+          </g>
+
+          <!-- Cross-talk: Akt ⊣ FOXO (inhibitory green) -->
+          <g id="crosstalk-akt-foxo-group">
+            <line x1="340" y1="210" x2="525" y2="210" stroke="#10b981" stroke-width="1.5" class="inhibition-line"/>
+            <line x1="525" y1="205" x2="525" y2="215" stroke="#10b981" stroke-width="2.5"/>
+            <text x="430" y="206" text-anchor="middle" fill="#34d399" font-size="9">⊣ inhibits</text>
+          </g>
+
+          <!-- Cross-talk: NF-κB ⊣ Akt (anabolic resistance) -->
+          <g id="crosstalk-nfkb-akt-group">
+            <path d="M373,360 Q380,260 330,160" fill="none" stroke="#06b6d4" stroke-width="1.5" class="inhibition-line"/>
+            <line x1="322" y1="155" x2="336" y2="162" stroke="#06b6d4" stroke-width="2.5"/>
+            <text x="360" y="250" text-anchor="middle" fill="#67e8f9" font-size="9">⊣ resistance</text>
+          </g>
+
+          <!-- Labels outside cell -->
+          <text x="42" y="140" fill="#cbd5e1" font-size="13" font-weight="700">ANABOLIC</text>
+          <text x="42" y="155" fill="#34d399" font-size="12" font-weight="500">BDNF / TrkB / CREB</text>
+          <line x1="165" y1="148" x2="220" y2="148" stroke="#10b981" stroke-width="1" stroke-dasharray="4 2" marker-end="url(#arrowGreen)"/>
+
+          <text x="735" y="140" fill="#cbd5e1" font-size="13" font-weight="700">CATABOLIC</text>
+          <text x="735" y="155" fill="#fbbf24" font-size="12" font-weight="500">Cortisol / Oxidative Stress</text>
+          <line x1="735" y1="148" x2="682" y2="148" stroke="#f59e0b" stroke-width="1" stroke-dasharray="4 2" marker-end="url(#arrowOrange)"/>
+
+          <text x="42" y="400" fill="#cbd5e1" font-size="13" font-weight="700">NEUROINFLAMMATION</text>
+          <text x="42" y="415" fill="#22d3ee" font-size="12" font-weight="500">LPS / Cytokines / Glia</text>
+          <line x1="185" y1="409" x2="220" y2="409" stroke="#06b6d4" stroke-width="1" stroke-dasharray="4 2" marker-end="url(#arrowCyan)"/>
+
+          <!-- Satellite cell (purple dot at bottom-right) -->
+          <g id="satellite-cell">
+            <circle cx="640" cy="400" r="14" fill="#1a1035" stroke="#8b5cf6" stroke-width="1.5" opacity="0.8" id="node-satcell"/>
+            <text x="640" y="404" text-anchor="middle" fill="#a78bfa" font-size="9" font-weight="600">Neural Progenitor</text>
+            <text x="700" y="400" fill="#9ca3af" font-size="10">Neural Progenitor</text>
+            <text x="700" y="412" fill="#8b5cf6" font-size="9" id="sat-cell-label">Activation: —</text>
+          </g>
+
+
+
+          <!-- ===== VAGUS NERVE CONDUIT (Gut→Brain Highway) ===== -->
+          <g id="pw-vagus" class="pw-anim-vagus">
+            <!-- Vagus nerve trunk - runs along left side -->
+            <text x="15" y="260" fill="#a78bfa" font-size="11" font-weight="700" letter-spacing="0.1em" transform="rotate(-90,15,290)">VAGUS NERVE</text>
+            <path d="M45,440 C45,400 50,350 55,300 C60,250 58,200 55,155 C53,130 50,110 48,88" fill="none" stroke="#8b5cf6" stroke-width="4" class="vagus-line" id="vagus-trunk" opacity="0.8" marker-end="url(#arrowPurple)"/>
+            <!-- Vagal afferent signals (gut→brain, upward) -->
+            <line x1="55" y1="380" x2="55" y2="340" stroke="#a78bfa" stroke-width="1.5" marker-end="url(#arrowPurple)" class="vagus-line" opacity="0.6"/>
+            <line x1="55" y1="290" x2="55" y2="250" stroke="#a78bfa" stroke-width="1.5" marker-end="url(#arrowPurple)" class="vagus-line" opacity="0.6"/>
+            <line x1="55" y1="210" x2="55" y2="170" stroke="#a78bfa" stroke-width="1.5" marker-end="url(#arrowPurple)" class="vagus-line" opacity="0.6"/>
+            <!-- Connection to cell -->
+            <line x1="55" y1="155" x2="220" y2="180" stroke="#8b5cf6" stroke-width="1" stroke-dasharray="3 2" opacity="0.4"/>
+            <!-- GUT label at bottom -->
+            <rect x="20" y="445" width="65" height="22" rx="6" fill="#1a1035" stroke="#8b5cf6" stroke-width="1.2" opacity="0.9"/>
+            <text x="52" y="460" text-anchor="middle" fill="#c4b5fd" font-size="10" font-weight="700">GUT ↑</text>
+            <!-- Brain label at top -->
+            <rect x="20" y="72" width="65" height="22" rx="6" fill="#1a1035" stroke="#8b5cf6" stroke-width="1.2" opacity="0.9"/>
+            <text x="52" y="87" text-anchor="middle" fill="#c4b5fd" font-size="10" font-weight="700">↓ BRAIN</text>
+            <!-- Vagal tone indicator -->
+            <text x="75" y="305" fill="#c4b5fd" font-size="9" id="vagal-tone-label">Tone: —</text>
+          </g>
+
+          <!-- ===== TRYPTOPHAN METABOLISM FORK ===== -->
+          <g id="pw-trp-fork">
+            <!-- TRP source node -->
+            <circle cx="420" cy="170" r="14" fill="#1a2535" stroke="#d946ef" stroke-width="1.5" opacity="0.9" id="node-trp"/>
+            <text x="420" y="174" text-anchor="middle" fill="#e879f9" font-size="9" font-weight="700">TRP</text>
+            
+            <!-- Fork: Left branch → 5-HT (Serotonin) - GREEN -->
+            <path d="M408,178 L375,208" fill="none" stroke="#10b981" stroke-width="2.2" marker-end="url(#arrowGreen)" stroke-linecap="round" class="trp-flow-serotonin" id="trp-serotonin-line"/>
+            <circle cx="360" cy="220" r="12" fill="#0a2d1c" stroke="#10b981" stroke-width="1.5" id="node-5ht"/>
+            <text x="360" y="224" text-anchor="middle" fill="#34d399" font-size="11" font-weight="600">5-HT</text>
+            
+            <!-- Fork: Right branch → KYN (Kynurenine) - RED -->
+            <path d="M432,178 L465,208" fill="none" stroke="#ef4444" stroke-width="2.2" marker-end="url(#arrowRed)" stroke-linecap="round" class="trp-flow-kynurenine" id="trp-kyn-line"/>
+            <circle cx="480" cy="220" r="12" fill="#3d1010" stroke="#ef4444" stroke-width="1.5" id="node-kyn"/>
+            <text x="480" y="224" text-anchor="middle" fill="#fca5a5" font-size="11" font-weight="600">KYN</text>
+            
+            <!-- Quinolinic acid (neurotoxic end product) -->
+            <line x1="488" y1="230" x2="495" y2="250" stroke="#ef4444" stroke-width="1.2" stroke-linecap="round" class="trp-flow-kynurenine" opacity="0.6"/>
+            <text x="505" y="258" fill="#fca5a5" font-size="9" opacity="0.7">QUIN ☠</text>
+            
+            <!-- Fork balance indicator -->
+            <text x="420" y="155" text-anchor="middle" fill="#e5e7eb" font-size="9" font-weight="600" id="trp-balance-label">TRP Balance</text>
+          </g>
+
+          <!-- ===== HPA AXIS FEEDBACK LOOP ===== -->
+          <g id="pw-hpa">
+            <!-- HPA loop arc from GR receptor back through stress -->
+            <path d="M580,107 Q720,80 780,180 Q810,260 760,340 Q715,400 660,422" fill="none" stroke="#ec4899" stroke-width="2.5" class="hpa-loop-line" id="hpa-loop-path" marker-end="url(#arrowPink)" stroke-linecap="round" stroke-dasharray="6 4"/>
+            <!-- Label on the loop -->
+            <text x="790" y="255" fill="#f472b6" font-size="10" font-weight="600" transform="rotate(85,790,255)">HPA AXIS</text>
+            <!-- Feedback nodes -->
+            <circle cx="780" cy="180" r="8" fill="#2d1025" stroke="#ec4899" stroke-width="1" opacity="0.8"/>
+            <text x="780" y="183" text-anchor="middle" fill="#f9a8d4" font-size="9" font-weight="600">CRH</text>
+            <circle cx="760" cy="340" r="8" fill="#2d1025" stroke="#ec4899" stroke-width="1" opacity="0.8"/>
+            <text x="760" y="343" text-anchor="middle" fill="#f9a8d4" font-size="9" font-weight="600">ACTH</text>
+            <!-- HPA status -->
+            <text x="740" y="435" fill="#f472b6" font-size="9" font-weight="600" id="hpa-status-label">HPA: —</text>
+          </g>
+
+          <!-- Overall status banner -->
+          <rect x="210" y="465" width="480" height="38" rx="12" fill="#111827" stroke="#374151" stroke-width="1.5" id="status-banner-bg"/>
+          <text x="450" y="489" text-anchor="middle" fill="#e5e7eb" font-size="13" font-weight="600" id="cell-status-text">Initializing...</text>
+        </svg>
+
+        <!-- Pathway Data Cards (positioned over SVG) -->
+        <div class="pathway-card pc-anabolic" id="pc-anabolic">
+          <div class="pw-title"><span class="pw-dot" style="background:#10b981"></span>TrkB/BDNF Activation</div>
+          <div class="pw-row"><span>BDNF/CREB Signal</span><span class="pw-val" id="pw-akt-val" style="color:#10b981">—</span></div>
+          <div class="pw-row"><span>Synaptic Density</span><span class="pw-val" id="pw-anab-val" style="color:#10b981">—</span></div>
+          <div class="pw-row"><span>Synaptic Pruning</span><span class="pw-val" id="pw-prot-val" style="color:#10b981">—</span></div>
+          <div class="pw-row"><span>Plasticity Rate</span><span class="pw-val" id="pw-mps-val" style="color:#10b981">—</span></div>
+        </div>
+
+        <div class="pathway-card pc-catabolic" id="pc-catabolic">
+          <div class="pw-title"><span class="pw-dot" style="background:#f59e0b"></span>Neurodegeneration</div>
+          <div class="pw-row"><span>Cortisol Load</span><span class="pw-val" id="pw-myo-val" style="color:#f59e0b">—</span></div>
+          <div class="pw-row"><span>Cortisol</span><span class="pw-val" id="pw-cort-val" style="color:#f59e0b">—</span></div>
+          <div class="pw-row"><span>Amyloid/Tau</span><span class="pw-val" id="pw-murf-val" style="color:#f59e0b">—</span></div>
+          <div class="pw-row"><span>Damage Index</span><span class="pw-val" id="pw-dmg-val" style="color:#f59e0b">—</span></div>
+        </div>
+
+        <div class="pathway-card pc-inflammatory" id="pc-inflammatory">
+          <div class="pw-title"><span class="pw-dot" style="background:#06b6d4"></span>Glial Activation</div>
+          <div class="pw-row"><span>NF-κB Activity</span><span class="pw-val" id="pw-nfkb-val" style="color:#06b6d4">—</span></div>
+          <div class="pw-row"><span>Astrocytes</span><span class="pw-val" id="pw-il6-val" style="color:#06b6d4">—</span></div>
+          <div class="pw-row"><span>Neural Progenitor</span><span class="pw-val" id="pw-tnfa-val" style="color:#06b6d4">—</span></div>
+          <div class="pw-row"><span>CRP</span><span class="pw-val" id="pw-crp-val" style="color:#06b6d4">—</span></div>
+        </div>
+
+        <div class="pathway-card pc-phenotype" id="pc-phenotype">
+          <div class="pw-title"><span class="pw-dot" style="background:#8b5cf6"></span>Gut-Brain Synergies</div>
+          <div class="pw-row"><span>Executive Func.</span><span class="pw-val" id="pw-mass-val" style="color:#8b5cf6">—</span></div>
+          <div class="pw-row"><span>Memory Score</span><span class="pw-val" id="pw-grip-val" style="color:#8b5cf6">—</span></div>
+          <div class="pw-row"><span>Vagal Tone</span><span class="pw-val" id="pw-vagal-val" style="color:#8b5cf6">—</span></div>
+          <div class="pw-row"><span>Gut-Brain Sync</span><span class="pw-val" id="pw-trp-val" style="color:#8b5cf6">—</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- METHODOLOGY VIEW -->
+    <div class="methodology-container" id="methodology-view">
+      <h2 style="font-size: 24px; color: #fff; margin-bottom: 24px; border-bottom: 2px solid #374151; padding-bottom: 12px;">Methodology & Results Hub</h2>
+      
+      <div class="meth-grid">
+        <!-- Architecture Card -->
+        <div class="meth-card" style="grid-row: span 2;">
+          <h3>Digital Twin Architecture</h3>
+          <div class="meth-content">
+            <div class="layer-box">
+              <div class="layer-title">Layer 1: Data Inputs</div>
+              <ul style="margin-left: 20px; list-style-type: square;">
+                <li><strong>Microbiome:</strong> 16S rRNA / Metagenomics profiles.</li>
+                <li><strong>Hormones:</strong> Cortisol, Serotonin, BDNF levels.</li>
+                <li><strong>Behavioral:</strong> Stress indices, sleep quality, dietary tracking.</li>
+              </ul>
+            </div>
+            
+            <div class="layer-box" style="border-left-color: #06b6d4;">
+              <div class="layer-title">Layer 2: Mechanistic engine</div>
+              <ul style="margin-left: 20px; list-style-type: square;">
+                <li><strong>Model:</strong> 17-state delay-differential equations in cognobiome_ai.py.</li>
+                <li><strong>Solver:</strong> Fixed-step RK4 with a delay history for gut, HPA and blood–brain lags.</li>
+                <li><strong>Readout:</strong> Memory, executive function and neuroplasticity, combined as a geometric CPI.</li>
+              </ul>
+            </div>
+
+            <div class="layer-box" style="border-left-color: #8b5cf6;">
+              <div class="layer-title">Layer 3: Twin Model Construction</div>
+              <p>Generation of a real-time, deterministic virtual state mirroring gut-brain axis physiological dynamics under acute operational stress (hypoxia & sleep deprivation).</p>
+            </div>
+
+            <div class="layer-box" style="border-left-color: #10b981;">
+              <div class="layer-title">Layer 4: Predictive Analytics</div>
+              <p>Dynamic forecasting of cognitive performance, vagal tone, and neuroplasticity resilience based on simulated interventions.</p>
+            </div>
+
+            <div class="layer-box" style="border-left-color: #f59e0b;">
+              <div class="layer-title">Layer 5: Calibration and attribution</div>
+              <ul style="margin-left: 20px; list-style-type: square;">
+                <li><strong>Calibration:</strong> Bounded least squares of eight parameter multipliers.</li>
+                <li><strong>Anchors:</strong> Published mouse fold-changes (Arslanova 2021, Tian 2024).</li>
+                <li><strong>Attribution:</strong> Optional gradient-boosted surrogate and TreeSHAP on the nine drivers.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Model Design Card -->
+        <div class="meth-card">
+          <h3>Model Design & Mathematics</h3>
+          <div class="meth-content">
+            <p>The live page integrates the mouse gut–brain equations. Cognitive performance is the geometric mean of the three domain scores, each scaled so a healthy baseline is 100:</p>
+            <span class="math-formula">
+              CPI = 100 · (Memory/100)^0.40 · (Executive/100)^0.35 · (Neuroplasticity/100)^0.25
+            </span>
+            <p style="text-align: center; margin-top: 12px; font-size: 12px; color: #9ca3af;">Memory tracks hippocampal synapses and BDNF. Executive function tracks prefrontal synapses and the corticosterone inverted-U. Neuroplasticity tracks BDNF and the KYNA / quinolinic balance.</p>
+          </div>
+        </div>
+
+        <!-- Results Card -->
+        <div class="meth-card">
+          <h3>Predictive Results (Simulated)</h3>
+          <div class="meth-content">
+            <p>Simulated tracking of Executive Function across 12-week intervention protocols vs. control.</p>
+            <div style="width: 100%; border-radius: 8px; overflow: hidden; border: 1px solid rgba(148, 163, 184, 0.15); box-shadow: 0 4px 20px rgba(0,0,0,0.5);">
+              <img src="methodology_chart.png" alt="Cognitive Preservation Trajectory" style="width: 100%; height: auto; display: block;" />
+            </div>
+            <p style="margin-top: 10px; font-size: 12px; text-align: center;"><b>Fig 1.</b> Cognitive Preservation Trajectory (Intervention vs Control).</p>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+    <!-- TRAINING FEEDS VIEW -->
+    <div class="training-container" id="training-view">
+      <div class="tf-header">Training Feeds — Clinical Data Integration</div>
+      <div class="tf-sub">Upload clinical reports, fMRI imaging data, and lab biomarkers to calibrate the CognoBiome algorithm against real patient data.</div>
+
+      <!-- FILE UPLOAD -->
+      <div class="tf-section">
+        <div class="tf-section-title">Report Upload (fMRI, Blood Panel, 16S rRNA, Stool Analysis)</div>
+        <div class="tf-drop-zone" id="tf-drop-zone">
+          <div class="tf-drop-icon"></div>
+          <div class="tf-drop-title">Drop CSV / JSON / TXT reports here</div>
+          <div class="tf-drop-hint">Or click to browse. Accepts clinical lab exports, fMRI ROI data, 16S microbiome profiling, and metabolomic panels.</div>
+          <input type="file" id="tf-file-input" multiple accept=".csv,.json,.txt,.xlsx" style="display:none">
+        </div>
+        <div class="tf-file-list" id="tf-file-list"></div>
+      </div>
+
+      <!-- NEUROIMAGING DATA -->
+      <div class="tf-section">
+        <div class="tf-section-title">Neuroimaging Biomarkers (fMRI / MRI / PET)</div>
+        <div class="tf-grid">
+          <div class="tf-input-group">
+            <div class="tf-input-label">Hippocampal Volume</div>
+            <input class="tf-input" id="tf-hippo-vol" type="number" step="0.01" placeholder="e.g. 3.45">
+            <div class="tf-unit">cm³</div>
+          </div>
+          <div class="tf-input-group">
+            <div class="tf-input-label">Prefrontal Cortex Activation</div>
+            <input class="tf-input" id="tf-pfc-activation" type="number" step="0.01" placeholder="e.g. 0.72">
+            <div class="tf-unit">BOLD signal (z-score)</div>
+          </div>
+          <div class="tf-input-group">
+            <div class="tf-input-label">Default Mode Network</div>
+            <input class="tf-input" id="tf-dmn-connectivity" type="number" step="0.01" placeholder="e.g. 0.65">
+            <div class="tf-unit">FC index (0-1)</div>
+          </div>
+          <div class="tf-input-group">
+            <div class="tf-input-label">Amygdala Reactivity</div>
+            <input class="tf-input" id="tf-amygdala" type="number" step="0.01" placeholder="e.g. 1.20">
+            <div class="tf-unit">BOLD z-score</div>
+          </div>
+          <div class="tf-input-group">
+            <div class="tf-input-label">White Matter Integrity</div>
+            <input class="tf-input" id="tf-fa-dti" type="number" step="0.01" placeholder="e.g. 0.55">
+            <div class="tf-unit">FA (DTI)</div>
+          </div>
+          <div class="tf-input-group">
+            <div class="tf-input-label">Cortical Thickness</div>
+            <input class="tf-input" id="tf-cortical-thick" type="number" step="0.01" placeholder="e.g. 2.8">
+            <div class="tf-unit">mm</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BLOOD BIOMARKERS -->
+      <div class="tf-section">
+        <div class="tf-section-title">Blood Panel / Serum Biomarkers</div>
+        <div class="tf-grid">
+          <div class="tf-input-group">
+            <div class="tf-input-label">IL-6</div>
+            <input class="tf-input" id="tf-il6" type="number" step="0.1" placeholder="e.g. 3.5">
+            <div class="tf-unit">pg/mL</div>
+          </div>
+          <div class="tf-input-group">
+            <div class="tf-input-label">TNF-α</div>
+            <input class="tf-input" id="tf-tnfa" type="number" step="0.1" placeholder="e.g. 8.2">
+            <div class="tf-unit">pg/mL</div>
+          </div>
+          <div class="tf-input-group">
+            <div class="tf-input-label">IL-10</div>
+            <input class="tf-input" id="tf-il10" type="number" step="0.1" placeholder="e.g. 18.5">
+            <div class="tf-unit">pg/mL</div>
+          </div>
+          <div class="tf-input-group">
+            <div class="tf-input-label">CRP</div>
+            <input class="tf-input" id="tf-crp" type="number" step="0.1" placeholder="e.g. 1.8">
+            <div class="tf-unit">mg/L</div>
+          </div>
+          <div class="tf-input-group">
+            <div class="tf-input-label">Corticosterone</div>
+            <input class="tf-input" id="tf-cortisol" type="number" step="1" placeholder="e.g. 40">
+            <div class="tf-unit">ng/mL (mouse)</div>
+          </div>
+          <div class="tf-input-group">
+            <div class="tf-input-label">BDNF</div>
+            <input class="tf-input" id="tf-bdnf" type="number" step="0.1" placeholder="e.g. 22.5">
+            <div class="tf-unit">ng/mL</div>
+          </div>
+          <div class="tf-input-group">
+            <div class="tf-input-label">Serotonin (5-HT)</div>
+            <input class="tf-input" id="tf-serotonin" type="number" step="1" placeholder="e.g. 120">
+            <div class="tf-unit">ng/mL</div>
+          </div>
+          <div class="tf-input-group">
+            <div class="tf-input-label">GABA</div>
+            <input class="tf-input" id="tf-gaba" type="number" step="0.1" placeholder="e.g. 42.5">
+            <div class="tf-unit">mg/L</div>
+          </div>
+          <div class="tf-input-group">
+            <div class="tf-input-label">TMAO</div>
+            <input class="tf-input" id="tf-tmao" type="number" step="0.1" placeholder="e.g. 3.2">
+            <div class="tf-unit">µM</div>
+          </div>
+          <div class="tf-input-group">
+            <div class="tf-input-label">KYN/TRP Ratio</div>
+            <input class="tf-input" id="tf-kyntrp" type="number" step="0.1" placeholder="e.g. 32.5">
+            <div class="tf-unit">ratio</div>
+          </div>
+          <div class="tf-input-group">
+            <div class="tf-input-label">LPS (Endotoxin)</div>
+            <input class="tf-input" id="tf-lps" type="number" step="0.1" placeholder="e.g. 5.8">
+            <div class="tf-unit">EU/mL</div>
+          </div>
+          <div class="tf-input-group">
+            <div class="tf-input-label">Zonulin</div>
+            <input class="tf-input" id="tf-zonulin" type="number" step="0.01" placeholder="e.g. 2.1">
+            <div class="tf-unit">ng/mL</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- GUT MICROBIOME -->
+      <div class="tf-section">
+        <div class="tf-section-title">Gut Microbiome Profile (16S rRNA / Metagenomics)</div>
+        <div class="tf-grid">
+          <div class="tf-input-group">
+            <div class="tf-input-label">Butyrate</div>
+            <input class="tf-input" id="tf-butyrate" type="number" step="0.1" placeholder="e.g. 18.5">
+            <div class="tf-unit">µmol/g</div>
+          </div>
+          <div class="tf-input-group">
+            <div class="tf-input-label">Bifidobacterium (%)</div>
+            <input class="tf-input" id="tf-bifido" type="number" step="0.1" placeholder="e.g. 12.5">
+            <div class="tf-unit">relative abundance %</div>
+          </div>
+          <div class="tf-input-group">
+            <div class="tf-input-label">Lactobacillus (%)</div>
+            <input class="tf-input" id="tf-lacto" type="number" step="0.1" placeholder="e.g. 8.2">
+            <div class="tf-unit">relative abundance %</div>
+          </div>
+          <div class="tf-input-group">
+            <div class="tf-input-label">Proteobacteria (%)</div>
+            <input class="tf-input" id="tf-proteo" type="number" step="0.1" placeholder="e.g. 22.0">
+            <div class="tf-unit">relative abundance %</div>
+          </div>
+          <div class="tf-input-group">
+            <div class="tf-input-label">Firmicutes/Bacteroidetes</div>
+            <input class="tf-input" id="tf-fb-ratio" type="number" step="0.01" placeholder="e.g. 1.85">
+            <div class="tf-unit">F/B ratio</div>
+          </div>
+          <div class="tf-input-group">
+            <div class="tf-input-label">Shannon Diversity</div>
+            <input class="tf-input" id="tf-shannon" type="number" step="0.01" placeholder="e.g. 3.45">
+            <div class="tf-unit">H' index</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- COGNITIVE TESTS -->
+      <div class="tf-section">
+        <div class="tf-section-title">Cognitive Assessment (Neuropsychological Tests)</div>
+        <div class="tf-grid">
+          <div class="tf-input-group">
+            <div class="tf-input-label">Executive Function</div>
+            <input class="tf-input" id="tf-exec" type="number" step="0.1" placeholder="e.g. 85.5">
+            <div class="tf-unit">% baseline (TMT-B, Stroop)</div>
+          </div>
+          <div class="tf-input-group">
+            <div class="tf-input-label">Memory Score</div>
+            <input class="tf-input" id="tf-memory" type="number" step="0.1" placeholder="e.g. 78.0">
+            <div class="tf-unit">% baseline (RAVLT, WMS)</div>
+          </div>
+          <div class="tf-input-group">
+            <div class="tf-input-label">Processing Speed</div>
+            <input class="tf-input" id="tf-speed" type="number" step="0.1" placeholder="e.g. 92.0">
+            <div class="tf-unit">% baseline (DSST)</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ACTION BUTTONS -->
+      <div class="tf-btn-row">
+        <p style="font-size:12px;color:#94a3b8;margin-bottom:10px;line-height:1.45">Training fits eight parameter multipliers inside the delay-equation model (bounds 0.65–1.55). Leave this form empty to fit published mouse fold-changes. Or enter at least two of IL-6, TNF-α, BDNF, corticosterone, LPS, butyrate, memory and executive function, in the units shown, to fit this scenario. Serotonin, GABA, TMAO, zonulin, CRP, imaging and taxonomy percentages are not states of the model.</p>
+        <button class="tf-btn tf-btn-train" onclick="trainModel()">Calibrate parameters</button>
+        <button class="tf-btn tf-btn-simulate" onclick="simulateFromTraining()">Export simulation record</button>
+        <button class="tf-btn tf-btn-clear" onclick="clearTrainingData()">Clear All</button>
+      </div>
+
+      <!-- STATUS -->
+      <div class="tf-status" id="tf-status">
+        <div id="tf-status-text"></div>
+        <div class="tf-progress"><div class="tf-progress-bar" id="tf-progress-bar"></div></div>
+      </div>
+
+      <!-- CALIBRATION RESULTS -->
+      <div class="tf-results" id="tf-results">
+        <div class="tf-results-title">Calibration Results — Model Coefficient Adjustments</div>
+        <div class="tf-calibration-grid" id="tf-calibration-grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT SIDEBAR: METRICS & MICROBES -->
+  <div class="sidebar">
+    <div class="card">
+      <div class="section-label">Neuro-Biomarker Panel</div>
+      <div class="metric-grid" id="biomarkers"></div>
+    </div>
+
+    <div class="card">
+      <div class="section-label">Cognitive Integrity (% Baseline)</div>
+      <div id="muscle-bars"></div>
+    </div>
+
+    <div class="card">
+      <div class="section-label">Key Microbiome Shifts</div>
+      <div id="microbe-grid"></div>
+    </div>
+
+    <div class="card">
+      <div class="section-label">MGB Axis Interactions</div>
+      <div id="gba-bars"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+window.onerror = function(msg, url, lineNo, columnNo, error) {
+  const errDiv = document.createElement('div');
+  errDiv.style.position = 'fixed';
+  errDiv.style.top = '10px';
+  errDiv.style.left = '10px';
+  errDiv.style.backgroundColor = 'red';
+  errDiv.style.color = 'white';
+  errDiv.style.padding = '10px';
+  errDiv.style.zIndex = '9999';
+  errDiv.innerHTML = 'Error: ' + msg + '<br>Line: ' + lineNo;
+  document.body.appendChild(errDiv);
+};
+
+let currentTime = 3;
+document.getElementById('sleep').oninput = e => { document.getElementById('sleep-val').textContent = (+e.target.value).toFixed(1) + ' hrs'; runSimulation(); };
+document.getElementById('abx').oninput = e => { document.getElementById('abx-val').textContent = e.target.value + '%'; runSimulation(); };
+const stressLabels = ['None','Mild','Moderate','Severe'];
+const fibreLabels = ['None','Low','Moderate','High'];
+
+document.getElementById('sensory').oninput = e => { document.getElementById('sensory-val').textContent = e.target.value + '%'; runSimulation(); };
+document.getElementById('o2_percent').oninput = e => { document.getElementById('o2-val').textContent = e.target.value + '%'; runSimulation(); };
+document.getElementById('age').oninput = e => { document.getElementById('age-val').textContent = e.target.value; runSimulation(); };
+document.getElementById('gender').onchange = runSimulation;
+document.getElementById('temperature').oninput = e => { document.getElementById('temp-val').textContent = e.target.value + ' °C'; runSimulation(); };
+document.getElementById('stress').oninput = e => { document.getElementById('stress-val').textContent = stressLabels[+e.target.value]; runSimulation(); };
+document.getElementById('calories').oninput = e => { document.getElementById('cal-val').textContent = e.target.value + '% RDA'; runSimulation(); };
+const aminoLBL = ['Deficient','Low','Adequate','High','Optimal'];
+document.getElementById('amino').oninput = e => { document.getElementById('amino-val').textContent = aminoLBL[+e.target.value-1]; runSimulation(); };
+document.getElementById('fibre').oninput = e => { document.getElementById('fibre-val').textContent = fibreLabels[+e.target.value]; runSimulation(); };
+document.getElementById('probiotic').onchange = runSimulation;
+document.getElementById('omega3').onchange = runSimulation;
+document.getElementById('vitd').onchange = runSimulation;
+document.getElementById('polyphenol').onchange = runSimulation;
+document.getElementById('micronutrients').onchange = runSimulation;
+document.getElementById('activity').onchange = runSimulation;
+
+function setTime(t) {
+  currentTime = t;
+  ['t0','t1','t2','t3','t4','t5'].forEach((id,i) => {
+    document.getElementById(id).classList.toggle('active', i === t);
+  });
+  runSimulation();
+}
+
+function clamp(v, lo, hi) { return Math.max(lo, Math.min(hi, v)); }
+
+function styleValue(val, thresholds, inverse = false) {
+  if (!inverse) {
+    if (val < thresholds[0]) return 'green';
+    if (val < thresholds[1]) return 'yellow';
+    return 'red';
+  } else {
+    if (val > thresholds[1]) return 'green';
+    if (val > thresholds[0]) return 'yellow';
+    return 'red';
+  }
+}
+
+function pillFor(val, bad) {
+  if (bad) {
+    if (val < 25) return '<span class="pill pill-normal">Low (good)</span>';
+    if (val < 60) return '<span class="pill pill-high">Elevated</span>';
+    return '<span class="pill pill-low">High (harmful)</span>';
+  }
+  if (val > 70) return '<span class="pill pill-normal">Healthy</span>';
+  if (val > 40) return '<span class="pill pill-high">Reduced</span>';
+  return '<span class="pill pill-low">Depleted</span>';
+}
+
+function renderBars(id, bars) {
+  document.getElementById(id).innerHTML = bars.map(b => {
+    const pct = Math.round(clamp(b.val / b.max * 100, 0, 100));
+    return `<div class="bar-wrap">
+      <div class="bar-label"><span>${b.label}</span><span>${b.val.toFixed(1)}</span></div>
+      <div class="bar-track"><div class="bar-fill" style="width:${pct}%;background:${b.color}"></div></div>
+    </div>`;
+  }).join('');
+}
+
+function getUIInputs() {
+  return {
+    sensory: +document.getElementById('sensory').value,
+    o2_pct: +document.getElementById('o2_percent').value,
+    age: +document.getElementById('age').value,
+    gender: document.getElementById('gender').value,
+    region: document.getElementById('region').value,
+    temp: +document.getElementById('temperature').value,
+    stress: +document.getElementById('stress').value,
+    sleep: +document.getElementById('sleep').value,
+    cal: +document.getElementById('calories').value,
+    amino: +document.getElementById('amino').value,
+    fibre: +document.getElementById('fibre').value,
+    probiotic: document.getElementById('probiotic').value,
+    activity: document.getElementById('activity').value,
+    omega3: document.getElementById('omega3').value,
+    vitd: document.getElementById('vitd').value,
+    polyphenol: document.getElementById('polyphenol').value,
+    micronutrients: document.getElementById('micronutrients').value,
+    abx: +document.getElementById('abx').value
+  };
+}
+
+let _runToken = 0;
+let _runTimer = null;
+let _lastPayload = null;
+
+function runSimulation() {
+  clearTimeout(_runTimer);
+  _runTimer = setTimeout(executeModelRun, 280);
+}
+
+async function executeModelRun() {
+  const token = ++_runToken;
+  const healthLabel = document.getElementById('health-label');
+  if (healthLabel) healthLabel.textContent = 'Integrating DDE…';
+  try {
+    const res = await fetch('/api/simulate', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ inputs: getUIInputs(), timeIdx: currentTime })
+    });
+    const payload = await res.json();
+    if (!res.ok) throw new Error(payload.error || 'simulate failed');
+    if (token !== _runToken) return;
+    _lastPayload = payload;
+    const note = document.getElementById('engine-note');
+    if (note && payload.note) note.textContent = payload.note;
+    paintSimulation(payload.view);
+  } catch (err) {
+    if (token !== _runToken) return;
+    if (healthLabel) healthLabel.textContent = 'Engine offline';
+    console.error(err);
+  }
+}
+
+function computeMGBAxis(inputs, timeIdx) {
+  const {
+    sensory, o2_pct, age, gender, region, temp, stress, sleep, cal, amino,
+    fibre, probiotic, activity, omega3, vitd, polyphenol, micronutrients
+  } = inputs;
+
+  const prob_boosts = {none:0, standard:0.22, psychobiotic:0.65, fp:0.48, am:0.42, consortium:0.78};
+  const probioticBoost = prob_boosts[probiotic] || 0;
+  const fibreScore = fibre / 3;
+  const poly_score = {low:0, adequate:0.5, high:1.0}[polyphenol] || 0.5;
+
+  const sensoryLoad = clamp(sensory / 100, 0, 1);
+  const hypoxia = clamp((21.0 - o2_pct) / 10.5, 0, 1);
+  const stressF = stress / 3;
+  const sleepDepF = clamp((8 - sleep) / 4, 0, 1);
+  const coldStress = clamp((5 - temp) / 25, 0, 1);
+  const ageFactor = clamp((age - 20) / 50, 0, 1);
+  const calF = clamp((100 - cal) / 60, 0, 1);
+  const aminoF = clamp((amino - 1)/4, 0, 1);
+  const activityNum = activity === 'high' ? 3 : activity === 'mod' ? 2 : activity === 'low' ? 1 : 0;
+
+  const n_scores = {low:0, deficient:0, adequate:0.5, optimal:1.0, high:1.0};
+  const omega3_score = n_scores[omega3] || 0.5;
+  const vitd_score = n_scores[vitd] || 0.5;
+  const micro_score = n_scores[micronutrients] || 0.5;
+
+  const timeFactor = [0, 0.15, 0.38, 0.68, 0.88, 1.0][timeIdx];
+
+  let hypoxia_resilience = 1.0, inflam_mod = 1.0;
+  if (region === 'ne') { hypoxia_resilience = 0.3; inflam_mod = 0.6; }
+  else if (region === 'west') { hypoxia_resilience = 0.7; }
+  else if (region === 'south') { hypoxia_resilience = 0.8; }
+
+  // PCA
+  const PC1_stressorLoad = (hypoxia * 0.15 * hypoxia_resilience) + (sensoryLoad * 0.20) + (stressF * 0.25) + (sleepDepF * 0.20) + (calF * 0.10) + (ageFactor * 0.10);
+  const PC2_protectiveScore = (fibreScore * 0.25) + (probioticBoost * 0.35) + (poly_score * 0.15) + (omega3_score * 0.15) + (micro_score * 0.10);
+  const PC3_behavioralActivity = clamp((activityNum / 3) * 0.6 + aminoF * 0.4, 0, 1);
+
+  // Cumulative exposure & Dysbiosis
+  const cumulExposure = PC1_stressorLoad * timeFactor * (1 + timeFactor * 0.3);
+  const protectionEfficacy = PC2_protectiveScore * (1 - timeFactor * 0.15);
+  const dysbiosis = clamp(cumulExposure - fibreScore*0.28 - probioticBoost*0.52*protectionEfficacy - poly_score*0.2 - omega3_score*0.15, 0, 1);
+
+  const clusterDistance_resilient = Math.abs(dysbiosis - 0.15);
+  const clusterDistance_susceptible = Math.abs(dysbiosis - 0.65);
+  const initialCluster = clusterDistance_resilient < clusterDistance_susceptible ? 'Resilient' : 'Susceptible';
+
+  // Microbiome Population Dynamics
+  const lh_boost = (probiotic === 'psychobiotic' || probiotic === 'consortium') ? 75 : probioticBoost*35;
+  const lh  = clamp(+(100 - dysbiosis*80 - stressF*25 + lh_boost).toFixed(0), 5, 100);
+  const bl_boost = (probiotic === 'psychobiotic' || probiotic === 'consortium') ? 65 : probioticBoost*40;
+  const bl  = clamp(+(100 - dysbiosis*70 - stressF*20 + bl_boost + poly_score*15).toFixed(0), 5, 100);
+  const prevScore = fibreScore > 0.5 ? fibreScore*30 : -hypoxia*15;
+  let prev_base = region === 'south' ? 120 : 85;
+  const prev = clamp(+(prev_base - dysbiosis*48 + prevScore).toFixed(0), 5, 100);
+  const escherichia = clamp(+(8 + dysbiosis*88 + ageFactor*8 + timeFactor*5 - probioticBoost*48 - poly_score*10).toFixed(0), 5, 100);
+  const proteobacteria = clamp(+(15 + dysbiosis*95 + ageFactor*10 - probioticBoost*50).toFixed(0), 10, 150); // New pathogenic taxa
+  const lp_boost = (probiotic === 'psychobiotic' || probiotic === 'consortium') ? 60 : probioticBoost*30;
+  const lp = clamp(+(100 - dysbiosis*65 + lp_boost + poly_score*12).toFixed(0), 5, 100);
+
+  // Gut Metabolome
+  let butyrate_base = (region === 'west') ? 25 : (region === 'ne') ? 22 : 19;
+  const butyrate = +(butyrate_base - ((region==='north')?dysbiosis*20:dysbiosis*14) - timeFactor*3 + fibreScore*9 + probioticBoost*11 + poly_score*4).toFixed(1);
+  const lps = Math.max(1.0, +(2.8 + (escherichia/20) + dysbiosis*15 + hypoxia*3*timeFactor + timeFactor*2 - probioticBoost*6 - fibreScore*3).toFixed(1));
+  
+  // TMAO (New biomarker: drives damage, compromises BBB)
+  const tmao = +(1.5 + dysbiosis*4.5 + ageFactor*2.5 + timeFactor*1.5 - fibreScore*1.2 - omega3_score*1.5).toFixed(1);
+
+  // BBB Permeability (Zonulin strongly driven by TMAO and LPS)
+  const zonulin = Math.max(0.4, +(1.0 + dysbiosis*(region==='south'?2.5:5.0) + (tmao/10) + (lps/15) + hypoxia*1.2*timeFactor + ageFactor*0.6 + timeFactor*0.5 - probioticBoost*2.0).toFixed(2));
+
+  let spo2 = region === 'ne' ? +(96 - (hypoxia * 15 * hypoxia_resilience)).toFixed(1) : +(98.5 - (hypoxia * 25 * hypoxia_resilience)).toFixed(1);
+
+  // Inflammatory Cascade & Anti-inflammatory (IL-10)
+  const il10 = Math.max(2.0, +(25 - dysbiosis*15 - stressF*8 + probioticBoost*12 + omega3_score*10 + fibreScore*5).toFixed(1)); // Anti-inflammatory dampener
+  const il1b = Math.max(0.5, +((1.2 + dysbiosis*15 + sleepDepF*12 + hypoxia*10*timeFactor + timeFactor*3 - (il10/25)*5)*inflam_mod).toFixed(1));
+  const il6  = Math.max(1.0, +((2.5 + (lps*2.5) + dysbiosis*20 + sleepDepF*15 + hypoxia*8*timeFactor + ageFactor*3 + timeFactor*4 - (il10/25)*10)*inflam_mod).toFixed(1));
+  const tnfa = Math.max(2.0, +((5.0 + (lps*3) + dysbiosis*25 + sleepDepF*18 + hypoxia*10*timeFactor + ageFactor*5 + timeFactor*5 - (il10/25)*12)*inflam_mod).toFixed(1));
+  const crp  = Math.max(0.2, +((0.5 + (lps*1.2) + dysbiosis*7.5 + hypoxia*3*timeFactor + ageFactor*1.5 + timeFactor*1.5 - (il10/25)*3)*inflam_mod).toFixed(1));
+
+  // Microglia Activation (Hidden internal driver of neuroinflammation, driven by systemic IL6/TNFa crossing leaky BBB)
+  const microgliaActivation = clamp((tnfa/100)*0.5 + (il6/90)*0.3 + (zonulin > 2.0 ? 0.2 : 0) + (lps > 5.0 ? 0.2 : 0) - omega3_score*0.2, 0, 1);
+
+  // Neurodegeneration Index
+  const hif1a_drive = Math.pow(hypoxia, 1.3) * timeFactor;
+  const damage = clamp(dysbiosis*0.35 + microgliaActivation*0.3 + (tmao/10)*0.15 + hif1a_drive*0.30*hypoxia_resilience + stressF*0.15 + sleepDepF*0.10 + timeFactor*0.05 - omega3_score*0.12 - poly_score*0.12, 0.02, 1);
+
+  // Neuro-Hormonal State
+  const kyn_trp = +(28 + tnfa*0.5 + il6*0.6 + stressF*15 + timeFactor*3 - omega3_score*6 - poly_score*4 - probioticBoost*4).toFixed(1);
+  const kynShuntFactor = clamp((kyn_trp - 28) / 40, 0, 1);
+  const rawSerotonin = 150 * (0.3 + aminoF*0.7);
+  const serotonin = +(rawSerotonin - kynShuntFactor*80 - microgliaActivation*30 - stressF*40 - sleepDepF*25 - timeFactor*10 + probioticBoost*50 + fibreScore*20).toFixed(1);
+
+  const rawCortisol = 400 + stressF*400 + sleepDepF*200 + dysbiosis*100 + timeFactor*60 - poly_score*40 - probioticBoost*60;
+  const cortisol = clamp(rawCortisol, 180, 1000);
+
+  const bdnf = clamp((26 - dysbiosis*10 - microgliaActivation*8 - stressF*5 - ageFactor*5 - timeFactor*4 + probioticBoost*6 + (activityNum*6) + omega3_score*4) * (1-hypoxia*0.4*timeFactor), 8, 45);
+  const gaba = +(55 - stressF*15 - sleepDepF*8 - dysbiosis*20 - timeFactor*5 + probioticBoost*18 + poly_score*6 + ((probiotic==='psychobiotic'||probiotic==='consortium')?5:0)).toFixed(1);
+
+  // Cognitive Metrics
+  const execFunc = clamp(100 - damage*28 - ageFactor*12 - sensoryLoad*18 - microgliaActivation*10 + (bdnf > 25 ? 8 : 0), 40, 115);
+  const memScore = clamp(100 - damage*32 - ageFactor*18 - stressF*12 + (butyrate > 15 ? 10 : 0) - (tmao > 4.0 ? 8 : 0), 35, 110);
+  const neuropIdx = clamp(100 - dysbiosis*30 - hif1a_drive*15 - ageFactor*15 + (activityNum*1.2) + micro_score*10, 10, 100);
+  const satCell = clamp(100 - damage*40 - hypoxia*15*timeFactor - ageFactor*20 + probioticBoost*22 + omega3_score*12, 5, 100); 
+
+  const vagalTone = clamp(100 * (0.3 + probioticBoost*0.35 + omega3_score*0.15 + (1-stressF)*0.1 + (1-sleepDepF)*0.1 - dysbiosis*0.25 - timeFactor*0.08), 10, 100);
+  const neuroEff = clamp(1.0 - (tnfa/100 + il6/90 + crp/30) - sleepDepF*0.15 + omega3_score*0.4 + micro_score*0.1, 0.35, 1.2);
+  const synapticDensity = clamp(neuroEff * (0.4 + aminoF * 0.6), 0, 1);
+  const anabolicEfficiency = neuroEff;
+
+  const resilienceScore = (execFunc*0.4 + memScore*0.3 + (1-damage)*30);
+  const phenotype = resilienceScore > 75 ? "Resilient" : "Susceptible";
+
+  const interactionRate = clamp(0.5 + (fibreScore * 0.4) + (aminoF * 0.3) + (omega3_score * 0.3) + (poly_score * 0.2) + (micro_score * 0.2) - (dysbiosis * 0.5), 0.2, 3.0);
+
+  return {
+    inputs, // Echo back for reference
+    PC1_stressorLoad, PC2_protectiveScore, PC3_behavioralActivity,
+    dysbiosis, initialCluster,
+    lh, bl, prev, escherichia, proteobacteria, lp,
+    butyrate, lps, tmao, zonulin, spo2,
+    il10, il1b, il6, tnfa, crp, microgliaActivation,
+    damage, hif1a_drive, kyn_trp, kynShuntFactor, serotonin, cortisol, bdnf, gaba,
+    execFunc, memScore, neuropIdx, satCell, vagalTone,
+    neuroEff, synapticDensity, anabolicEfficiency,
+    resilienceScore, phenotype, interactionRate
+  };
+}
+
+function paintSimulation(mgb) {
+  const inputs = getUIInputs();
+  const time = currentTime;
+  
+  // Extract variables for UI update
+  const {
+    PC1_stressorLoad, PC2_protectiveScore, PC3_behavioralActivity,
+    dysbiosis, initialCluster,
+    lh, bl, prev, escherichia, proteobacteria, lp,
+    butyrate, lps, tmao, zonulin, spo2,
+    il10, il1b, il6, tnfa, crp,
+    damage, hif1a_drive, kyn_trp, kynShuntFactor, serotonin, cortisol, bdnf, gaba,
+    execFunc, memScore, neuropIdx, satCell, vagalTone,
+    neuroEff, synapticDensity, anabolicEfficiency,
+    resilienceScore, phenotype, interactionRate
+  } = mgb;
+  
+  // Extract inputs for UI logic
+  const age = inputs.age;
+  const timeFactor = mgb.timeFactor != null ? mgb.timeFactor : [0, 0.15, 0.38, 0.68, 0.88, 1.0][time];
+  const ageFactor = clamp((age - 20) / 50, 0, 1);
+  const hypoxia = clamp((21.0 - inputs.o2_pct) / 10.5, 0, 1);
+  const stressF = inputs.stress / 3;
+  const sleepDepF = clamp((8 - inputs.sleep) / 4, 0, 1);
+  const prob_boosts = {none:0, standard:0.22, psychobiotic:0.65, fp:0.48, am:0.42, consortium:0.78};
+  const probioticBoost = prob_boosts[inputs.probiotic] || 0;
+  const aminoF = clamp((inputs.amino - 1)/4, 0, 1);
+  const n_scores = {low:0, deficient:0, adequate:0.5, optimal:1.0, high:1.0};
+  const omega3_score = n_scores[inputs.omega3] || 0.5;
+  const phenoColor = phenotype === "Resilient" ? "#10b981" : "#ef4444";
+
+  // Update Interaction Rate based on nutrients
+  const rateSlider = document.getElementById('interaction_rate');
+  if (rateSlider) {
+      rateSlider.value = interactionRate.toFixed(1);
+      document.getElementById('interaction-val').textContent = interactionRate.toFixed(1) + 'x';
+      
+      const durationDown = (1.5 / interactionRate).toFixed(2) + 's';
+      const durationUp = (1.8 / interactionRate).toFixed(2) + 's';
+      const durationFeedback = (1.0 / interactionRate).toFixed(2) + 's';
+      document.documentElement.style.setProperty('--comp-speed-down', durationDown);
+      document.documentElement.style.setProperty('--comp-speed-up', durationUp);
+      document.documentElement.style.setProperty('--comp-speed-feedback', durationFeedback);
+  }
+  
+  document.getElementById('phenotype-badge').textContent = phenotype;
+  document.getElementById('phenotype-badge').style.backgroundColor = phenoColor + "22";
+  document.getElementById('phenotype-badge').style.color = phenoColor;
+  document.getElementById('phenotype-badge').style.borderColor = phenoColor;
+  document.getElementById('resilience-score').textContent = (resilienceScore).toFixed(1);
+
+  const insights = mgb.insights || [];
+  document.getElementById('ai-insights-list').innerHTML = insights.map(ins => `
+    <div style="font-size:12px;">
+      <div style="display:flex; justify-content:space-between; margin-bottom:2px;">
+        <span>${ins.label}</span>
+        <span style="color:${ins.val > 0 ? '#10b981' : '#ef4444'}">${ins.val > 0 ? '+' : ''}${ins.val}</span>
+      </div>
+      <div style="height:4px; background:#374151; border-radius:2px; overflow:hidden;">
+        <div style="height:100%; width:${Math.min(100, Math.abs(ins.val)*350)}%; background:${ins.val > 0 ? '#10b981' : '#ef4444'}; margin-left:${ins.val < 0 ? '0' : '0'}"></div>
+      </div>
+    </div>
+  `).join('');
+
+  // Update Biomarker Grid
+  const bioGrid = [
+    {label:'CPI', val:(+resilienceScore).toFixed(1), unit:'', color: resilienceScore>=80?'#10b981':'#f59e0b'},
+    {label:'BDNF', val:(+bdnf).toFixed(1), unit:'ng/mL', color:'#34d399'},
+    {label:'CORT', val:(+cortisol).toFixed(1), unit:'ng/mL', color: cortisol>80?'#ef4444':'#fb7185'},
+    {label:'QUIN', val:(+crp).toFixed(2), unit:'µM', color: crp>0.8?'#ef4444':'#f59e0b'},
+    {label:'KYNA', val:(+il10).toFixed(2), unit:'µM', color:'#3b82f6'},
+    {label:'IL-6', val:(+il6).toFixed(1), unit:'pg/mL', color: il6>8?'#ef4444':'#10b981'}
+  ];
+  document.getElementById('biomarkers').innerHTML = bioGrid.map(b => `
+    <div class="metric-item">
+      <div class="metric-label">${b.label}</div>
+      <div class="metric-value" style="color:${b.color}">${b.val} <small>${b.unit}</small></div>
+    </div>
+  `).join('');
+
+  // Update Indicators
+  const gutBrainScore = clamp(100 - dysbiosis*40 + (bdnf/40)*30 + probioticBoost*30, 10, 100);
+  const neurogenIdx = satCell;
+  
+  renderBars('gba-bars', [
+    {label:'Gut-Brain Connectivity', val:gutBrainScore, max:100, color:'#8b5cf6'},
+    {label:'Neurogenesis Index', val:neurogenIdx, max:100, color:'#10b981'},
+    {label:'Metabolic Brain Support', val:clamp(butyrate*5, 10, 100), max:100, color:'#3b82f6'},
+    {label:'Cognitive Resilience', val:neuropIdx, max:100, color:'#06b6d4'},
+  ]);
+
+  const massColor = execFunc > 85 ? '#3b82f6' : execFunc > 70 ? '#f59e0b' : '#ef4444';
+  const gripColor = memScore > 80 ? '#60a5fa' : memScore > 65 ? '#f59e0b' : '#ef4444';
+  const satColor = neuropIdx > 70 ? '#2563eb' : neuropIdx > 50 ? '#f59e0b' : '#ef4444';
+  renderBars('muscle-bars', [
+    {label:'Executive Function', val:clamp(execFunc,0,130), max:100, color:massColor},
+    {label:'Memory Score', val:clamp(memScore,0,130), max:100, color:gripColor},
+    {label:'Neurogenesis Index', val:clamp(neuropIdx,0,130), max:100, color:satColor},
+  ]);
+
+  const microbes = [
+    {name:'Commensals (C)', val:lh},
+    {name:'Butyrate pool', val:bl},
+    {name:'Barrier integrity', val:prev},
+    {name:'Pathobionts (P)', val:proteobacteria, bad:true},
+    {name:'Propionate pool', val:lp}
+  ];
+  document.getElementById('microbe-grid').innerHTML = microbes.map(m => `
+    <div class="microbe-card">
+      <span class="microbe-name">${m.name}</span>
+      ${pillFor(m.val, m.bad)}
+    </div>
+  `).join('');
+
+  // The 'Muscle-Brain Axis Synergies' indicators were rendered earlier.
+
+  // UPDATE CALLOUTS
+  document.getElementById('co-dysbio').textContent = dysbiosis.toFixed(2);
+  document.getElementById('co-dysbio').className = `co-val ${styleValue(dysbiosis, [0.4, 0.7])}`;
+  
+  document.getElementById('co-il1b').textContent = il1b + ' µM';
+  document.getElementById('co-il1b').className = `co-val ${styleValue(il1b, [0.5, 1.2])}`;
+
+  document.getElementById('co-il6').textContent = il6 + ' pg/mL';
+  document.getElementById('co-il6').className = `co-val ${styleValue(il6, [1.5, 6])}`;
+  
+  document.getElementById('co-butyrate').textContent = butyrate + ' µmol/g';
+  document.getElementById('co-butyrate').className = `co-val ${styleValue(butyrate, [10, 15], true)}`;
+
+  document.getElementById('co-mass').textContent = execFunc.toFixed(2) + '%';
+  document.getElementById('co-mass').className = `co-val ${styleValue(execFunc, [85, 95], true)}`;
+  
+  document.getElementById('co-dmg').textContent = damage.toFixed(2);
+  document.getElementById('co-dmg').className = `co-val ${styleValue(damage, [0.3, 0.6])}`;
+  
+  document.getElementById('co-myo').textContent = bdnf.toFixed(2) + ' ng/mL';
+  document.getElementById('co-myo').className = `co-val ${styleValue(bdnf, [7, 11], true)}`;
+
+  document.getElementById('co-anabolic').textContent = Math.round(anabolicEfficiency*100) + '%';
+  document.getElementById('co-anabolic').className = `co-val ${styleValue(anabolicEfficiency, [0.6, 0.8], true)}`;
+  // Colour scales. The equations keep pathobiont fraction and microglia near
+  // zero until collapse, while CPI, barrier and BDNF move across ordinary
+  // stressors. Map those onto the 0–1 hues this view was drawn for.
+  const barrierLoss = mgb.states ? (1 - mgb.states.Z) : 0;
+  const colorDys = clamp(Math.max((dysbiosis - 0.008) / 0.20, barrierLoss / 0.22, (20 - butyrate) / 16), 0, 1);
+  const colorDmg = clamp(Math.max((damage - 0.03) / 0.22, (100 - resilienceScore) / 65, (13 - bdnf) / 10), 0, 1);
+
+  // ===== VISUAL OVERLAYS MANIPULATION =====
+  // 1. Gut Overlay Color Mapping (Vivid Green healthy → Yellow stressed)
+  const gutHue = 140 - (colorDys * 90);  // 140 (green) → 50 (yellow)
+  const gutSat = 80 + (colorDys * 20);   // High saturation always
+  const gutLight = 45 + (colorDys * 10);
+  const gutAlpha = 0.55 + colorDys * 0.35;
+  const gutEl = document.getElementById('vis-gut');
+  gutEl.style.backgroundColor = `hsla(${gutHue}, ${gutSat}%, ${gutLight}%, ${gutAlpha})`;
+  gutEl.style.boxShadow = `0 0 ${20 + colorDys*45}px ${8 + colorDys*18}px hsla(${gutHue}, ${gutSat}%, ${gutLight}%, ${0.5 + colorDys*0.4})`;
+  
+  // Pulsing animation on overlays — intensifies with severity
+  if (colorDys > 0.5) {
+    gutEl.classList.add('pulse-danger');
+    gutEl.classList.remove('pulse-healthy');
+    gutEl.style.setProperty('--pulse-speed', (2.5 - colorDys * 1.5) + 's');
+  } else if (colorDys > 0.2) {
+    gutEl.classList.remove('pulse-danger');
+    gutEl.classList.remove('pulse-healthy');
+  } else {
+    gutEl.classList.remove('pulse-danger');
+    gutEl.classList.add('pulse-healthy');
+  }
+
+  // 2. Brain Overlay Color Mapping (Vibrant Blue healthy → Red stressed)
+  const brainHue = 210 - (colorDmg * 210);  // 210 (blue) → 0 (red)
+  const brainSat = 85 + colorDmg * 15;      // High saturation always
+  const brainLight = 50 - colorDmg * 10;
+  const brainAlpha = 0.5 + colorDmg * 0.4;
+  const brainColor = `hsla(${brainHue}, ${brainSat}%, ${brainLight}%, ${brainAlpha})`;
+  const brainGlowSize = 18 + colorDmg * 35;
+  const brainGlowSpread = 6 + colorDmg * 14;
+  const brainShadow = `0 0 ${brainGlowSize}px ${brainGlowSpread}px hsla(${brainHue}, ${brainSat}%, ${brainLight}%, ${0.45 + colorDmg*0.45})`;
+  
+  ['vis-brain'].forEach(id => {
+    const el = document.getElementById(id);
+    el.style.backgroundColor = brainColor;
+    el.style.boxShadow = brainShadow;
+    if (colorDmg > 0.5) {
+      el.classList.add('pulse-danger');
+      el.classList.remove('pulse-healthy');
+      el.style.setProperty('--pulse-speed', (2.5 - colorDmg * 1.5) + 's');
+    } else if (colorDmg < 0.2) {
+      el.classList.remove('pulse-danger');
+      el.classList.add('pulse-healthy');
+    } else {
+      el.classList.remove('pulse-danger');
+      el.classList.remove('pulse-healthy');
+    }
+  });
+
+  // 3. Main visual panel border glow — reflects overall health
+  const panel = document.getElementById('main-visual-panel');
+  const overallHealth = clamp(1 - (colorDmg * 0.55 + colorDys * 0.45), 0, 1);
+  if (overallHealth > 0.7) {
+    panel.style.borderColor = '#10b981';
+    panel.style.boxShadow = `inset 0 0 60px rgba(16,185,129,0.06), 0 0 20px rgba(16,185,129,0.1)`;
+  } else if (overallHealth > 0.4) {
+    panel.style.borderColor = '#f59e0b';
+    panel.style.boxShadow = `inset 0 0 60px rgba(245,158,11,0.06), 0 0 20px rgba(245,158,11,0.08)`;
+  } else {
+    panel.style.borderColor = '#ef4444';
+    panel.style.boxShadow = `inset 0 0 60px rgba(239,68,68,0.08), 0 0 25px rgba(239,68,68,0.12)`;
+  }
+
+  // 4. Callout border color shifts with severity
+  const gutCallout = document.querySelector('.callout-gut');
+  const muscCallout = document.querySelector('.callout-neuro');
+  if (gutCallout) {
+    const gcColor = colorDys > 0.6 ? '#ef4444' : colorDys > 0.3 ? '#f59e0b' : '#10b981';
+    gutCallout.style.borderLeftColor = gcColor;
+    gutCallout.style.boxShadow = `0 8px 16px -4px rgba(0,0,0,0.5), -4px 0 12px -2px ${gcColor}33`;
+  }
+  if (muscCallout) {
+    const mcColor = colorDmg > 0.5 ? '#ef4444' : colorDmg > 0.25 ? '#f59e0b' : '#3b82f6';
+    muscCallout.style.borderRightColor = mcColor;
+    muscCallout.style.boxShadow = `0 8px 16px -4px rgba(0,0,0,0.5), 4px 0 12px -2px ${mcColor}33`;
+  }
+
+  // 5. Health indicator
+  const healthDot = document.getElementById('health-dot');
+  const healthLabel = document.getElementById('health-label');
+  const healthScore = Math.round(overallHealth * 100);
+  if (healthDot && healthLabel) {
+    const hColor = overallHealth > 0.7 ? '#10b981' : overallHealth > 0.4 ? '#f59e0b' : '#ef4444';
+    const hText = overallHealth > 0.7 ? 'Healthy' : overallHealth > 0.4 ? 'Stressed' : 'Critical';
+    healthDot.style.background = hColor;
+    healthDot.style.boxShadow = `0 0 10px ${hColor}, 0 0 20px ${hColor}66`;
+    healthLabel.textContent = `${hText} — Overall ${healthScore}%`;
+    healthLabel.style.color = hColor;
+  }
+
+  // 6. Track previous state for rescue/warn flash
+  detectStateChange(colorDmg, colorDys, probioticBoost);
+
+  // ===== UPDATE CELLULAR VIEW =====
+  updateCellularView({
+    anabolicEfficiency, synapticDensity, damage, bdnf, cortisol,
+    il1b, il6, tnfa, crp, execFunc, memScore, satCell, dysbiosis, hypoxia, timeFactor,
+    serotonin, gaba, kyn_trp, kynShuntFactor, probioticBoost, stressF, sleepDepF, omega3_score, aminoF, gutBrainScore
+  });
+
+  // Display top level alerts
+  const alertBox = document.getElementById('system-alerts');
+  if (colorDys > 0.6) {
+    alertBox.className = 'alert-box alert-warn';
+    alertBox.innerHTML = '⚠ <b>Severe Dysbiosis</b> — Gut barrier disrupted. High endotoxemia risk. Consider probiotic consortium + Omega-3.';
+  } else if (colorDmg > 0.5) {
+    alertBox.className = 'alert-box alert-warn';
+    alertBox.innerHTML = '⚠ <b>Severe Neurodegeneration Risk</b> — Neuroplasticity resistance active. Consider Omega-3 + EPA + psychobiotics.';
+  } else if (colorDys > 0.3 || colorDmg > 0.25) {
+    alertBox.className = 'alert-box alert-warn';
+    alertBox.style.borderColor = '#f59e0b';
+    alertBox.style.color = '#fcd34d';
+    alertBox.style.background = 'rgba(245,158,11,0.08)';
+    alertBox.innerHTML = '⚡ <b>Moderate Stress</b> — Gut-brain axis under pressure. Interventions recommended.';
+  } else if (probioticBoost > 0.4 && dysbiosis < 0.3) {
+    alertBox.className = 'alert-box alert-ok';
+    alertBox.innerHTML = '✓ <b>Gut-brain axis stable.</b> Probiotic + nutritional interventions successfully mitigating stress.';
+  } else {
+    alertBox.className = 'alert-box alert-ok';
+    alertBox.innerHTML = '✓ Physiological systems operating within normal parameters.';
+  }
+
+  window.lastModelData = {
+    engine: _lastPayload,
+    states: mgb.states,
+    phenotype,
+    cpi: +resilienceScore
+  };
+  }
+
+  // ===== CELLULAR VIEW LOGIC =====
+  function updateCellularView(data) {
+    const { anabolicEfficiency, synapticDensity, damage, bdnf, cortisol,
+            il1b, il6, tnfa, crp, execFunc, memScore, satCell, dysbiosis, hypoxia, timeFactor,
+            serotonin, gaba, kyn_trp, kynShuntFactor, probioticBoost, stressF, sleepDepF, omega3_score, aminoF, gutBrainScore } = data;
+
+    // Compute pathway intensities (0-1 scale)
+    const anabolicIntensity = anabolicEfficiency; // 0.35–1.0
+    const catabolicIntensity = clamp(damage * 1.2, 0, 1);
+    const inflammatoryIntensity = clamp(((il6||0)/25 + (tnfa||0)/50 + (crp||0)/10) / 3 * 2, 0, 1);
+    const mitoFunction = clamp(100 - damage*35 - hypoxia*18*timeFactor, 40, 100);
+
+    // Plasticity rate: high when anabolic/neuroprotective pathway is strong
+    const plasticityRate = clamp(anabolicEfficiency * synapticDensity * 1.5, 0, 1);
+    const degenerationActivity = clamp(catabolicIntensity * 1.4, 0, 1);
+    const nfkbActivity = clamp(inflammatoryIntensity * 1.3, 0, 1);
+
+    // Update pathway effectiveness based on new inhibitions
+    const foxoInhibition = clamp(anabolicIntensity * 0.8, 0, 0.9);
+    const effectiveCatab = clamp(catabolicIntensity - foxoInhibition, 0.1, 1);
+    
+    // Animation speed: faster = more active. Base 3s, min 0.4s
+    const anabSpeed = Math.max(0.4, 3.0 - anabolicIntensity * 2.5);
+    const catabSpeed = Math.max(0.4, 3.0 - effectiveCatab * 2.5);
+    const inflamSpeed = Math.max(0.4, 3.0 - inflammatoryIntensity * 2.5);
+
+    // Update CSS animation speeds and opacities
+    const pwAnab = document.getElementById('pw-anabolic');
+    const pwCatab = document.getElementById('pw-catabolic');
+    const pwInflam = document.getElementById('pw-inflammatory');
+    
+    if (pwAnab) {
+      pwAnab.style.setProperty('--pw-speed', anabSpeed + 's');
+      pwAnab.style.setProperty('--pw-flow-speed', (anabSpeed / 3.0) + 's');
+      pwAnab.style.opacity = 0.3 + anabolicIntensity * 0.7;
+      pwAnab.style.animationPlayState = anabolicIntensity < 0.2 ? 'paused' : 'running';
+    }
+
+    if (pwCatab) {
+      pwCatab.style.setProperty('--pw-speed', catabSpeed + 's');
+      pwCatab.style.setProperty('--pw-flow-speed', (catabSpeed / 3.0) + 's');
+      pwCatab.style.opacity = 0.3 + effectiveCatab * 0.7;
+      pwCatab.style.animationPlayState = effectiveCatab < 0.2 ? 'paused' : 'running';
+    }
+
+    if (pwInflam) {
+      pwInflam.style.setProperty('--pw-speed', inflamSpeed + 's');
+      pwInflam.style.setProperty('--pw-flow-speed', (inflamSpeed / 3.0) + 's');
+      pwInflam.style.opacity = 0.3 + inflammatoryIntensity * 0.7;
+      pwInflam.style.animationPlayState = inflammatoryIntensity < 0.2 ? 'paused' : 'running';
+    }
+
+    // Update SVG visual elements
+    const cellMembrane = document.getElementById('cell-membrane');
+    if (cellMembrane) {
+      // Membrane color shifts from healthy blue-teal to stressed reddish
+      const memHue = Math.max(180, 220 - damage * 60);
+      cellMembrane.style.stroke = `hsl(${memHue}, 40%, 35%)`;
+    }
+
+    // Mitochondria dim with hypoxia/damage
+    const mito = document.getElementById('mitochondria');
+    if (mito) mito.style.opacity = Math.max(0.2, 0.8 - (damage * 0.3 + hypoxia * 0.3));
+
+    // Satellite cell glow
+    const satNode = document.getElementById('node-satcell');
+    const satLabel = document.getElementById('sat-cell-label');
+    if (satNode) {
+      const satIntensity = clamp(satCell / 100, 0.2, 1);
+      satNode.style.opacity = 0.3 + satIntensity * 0.7;
+      satNode.setAttribute('stroke-width', satIntensity > 0.6 ? '2.5' : '1');
+    }
+    if (satLabel) satLabel.textContent = `Activity: ${satCell.toFixed(0)}%`;
+
+    // Inhibitory Cross-talks dynamics
+    const crosstalkAktFoxoGroup = document.getElementById('crosstalk-akt-foxo-group');
+    if (crosstalkAktFoxoGroup) {
+      const activeInhib = clamp(anabolicIntensity * 0.8, 0, 1);
+      crosstalkAktFoxoGroup.style.opacity = 0.15 + activeInhib;
+      crosstalkAktFoxoGroup.style.setProperty('--pw-flow-speed', (anabSpeed / 2.0) + 's');
+      crosstalkAktFoxoGroup.style.animationPlayState = activeInhib < 0.2 ? 'paused' : 'running';
+    }
+    
+    const crosstalkNfkbAktGroup = document.getElementById('crosstalk-nfkb-akt-group');
+    if (crosstalkNfkbAktGroup) {
+      const activeResist = clamp(inflammatoryIntensity * 0.9, 0, 1);
+      crosstalkNfkbAktGroup.style.opacity = 0.15 + activeResist;
+      crosstalkNfkbAktGroup.style.setProperty('--pw-flow-speed', (inflamSpeed / 2.0) + 's');
+      crosstalkNfkbAktGroup.style.animationPlayState = activeResist < 0.2 ? 'paused' : 'running';
+    }
+
+    // ===== UPDATE DATA CARDS =====
+    // Anabolic card
+    const aktSignal = anabolicIntensity > 0.7 ? 'Strong' : anabolicIntensity > 0.5 ? 'Moderate' : 'Weak';
+    const aktColor = anabolicIntensity > 0.7 ? '#10b981' : anabolicIntensity > 0.5 ? '#f59e0b' : '#ef4444';
+    setText('pw-akt-val', aktSignal, aktColor);
+    setText('pw-anab-val', Math.round(anabolicEfficiency * 100) + '%', aktColor);
+    setText('pw-prot-val', Math.round(synapticDensity * 100) + '%', aktColor);
+    const plasticityLabel = plasticityRate > 0.6 ? 'Active' : plasticityRate > 0.35 ? 'Reduced' : 'Suppressed';
+    setText('pw-mps-val', plasticityLabel, plasticityRate > 0.6 ? '#10b981' : plasticityRate > 0.35 ? '#f59e0b' : '#ef4444');
+
+    // Catabolic card
+    const catColor = catabolicIntensity > 0.6 ? '#ef4444' : catabolicIntensity > 0.3 ? '#f59e0b' : '#10b981';
+    setText('pw-myo-val', cortisol.toFixed(1) + ' ng/mL', catColor);
+    setText('pw-cort-val', cortisol.toFixed(1) + ' ng/mL', catColor);
+    const degenLabel = degenerationActivity > 0.6 ? 'High ⚠' : degenerationActivity > 0.3 ? 'Moderate' : 'Low';
+    setText('pw-murf-val', degenLabel, catColor);
+    setText('pw-dmg-val', damage.toFixed(2), catColor);
+
+    // Inflammatory card
+    const infColor = inflammatoryIntensity > 0.6 ? '#ef4444' : inflammatoryIntensity > 0.3 ? '#f59e0b' : '#06b6d4';
+    const nfkbLabel = nfkbActivity > 0.7 ? 'Hyperactive ⚠' : nfkbActivity > 0.4 ? 'Elevated' : 'Basal';
+    setText('pw-nfkb-val', nfkbLabel, infColor);
+    setText('pw-il6-val', il6 + ' pg/mL', infColor);
+    // Add logic for IL-1b if there was a text element for it - here we focus on the existing IL-6/TNF-a path
+    setText('pw-tnfa-val', tnfa + ' pg/mL', infColor);
+    setText('pw-crp-val', (+crp).toFixed(2) + ' µM QUIN', infColor);
+
+
+
+    // ===== VAGUS NERVE PATHWAY ANIMATION =====
+    const vagalTone = clamp(100 * (0.3 + probioticBoost * 0.35 + omega3_score * 0.15 + (1-stressF) * 0.1 + (1-sleepDepF) * 0.1 - dysbiosis * 0.25), 10, 100);
+    const pwVagus = document.getElementById('pw-vagus');
+    if (pwVagus) {
+      const vagusIntensity = vagalTone / 100;
+      const vagusSpeed = Math.max(0.5, 2.5 - vagusIntensity * 2.0);
+      pwVagus.style.setProperty('--vagus-speed', vagusSpeed + 's');
+      pwVagus.style.opacity = 0.3 + vagusIntensity * 0.7;
+      const vagusTrunk = document.getElementById('vagus-trunk');
+      if (vagusTrunk) {
+        vagusTrunk.setAttribute('stroke-width', 1.5 + vagusIntensity * 2.5);
+        const vColor = vagalTone > 65 ? '#8b5cf6' : vagalTone > 40 ? '#c084fc' : '#ef4444';
+        vagusTrunk.setAttribute('stroke', vColor);
+      }
+    }
+    const vagalLabel = document.getElementById('vagal-tone-label');
+    if (vagalLabel) vagalLabel.textContent = `Tone: ${vagalTone.toFixed(0)}%`;
+
+    // ===== SYSTEMIC VIEW OVERLAY ANIMATIONS =====
+
+    const sysVagus = document.getElementById('sys-vagus-path');
+    if (sysVagus) {
+      const vagusIntensity = vagalTone / 100;
+      sysVagus.style.opacity = 0.2 + vagusIntensity * 0.8;
+      sysVagus.style.setProperty('--sys-speed', Math.max(0.5, 2.5 - vagusIntensity * 2.0) + 's');
+      // Removed stroke and stroke-width overrides to preserve custom SVG styling and text readability
+    }
+
+
+    // ===== TRYPTOPHAN FORK ANIMATION =====
+    const serotoninPathStrength = clamp((serotonin || 100) / 200, 0.1, 1);
+    const kynPathStrength = clamp(kynShuntFactor || 0, 0.1, 1);
+    const trpFork = document.getElementById('pw-trp-fork');
+    if (trpFork) {
+      const trpSpeed = Math.max(0.3, 1.5 - Math.max(serotoninPathStrength, kynPathStrength) * 1.0);
+      trpFork.style.setProperty('--trp-speed', trpSpeed + 's');
+      // Serotonin branch brightness
+      const serLine = document.getElementById('trp-serotonin-line');
+      const kynLine = document.getElementById('trp-kyn-line');
+      const node5ht = document.getElementById('node-5ht');
+      const nodeKyn = document.getElementById('node-kyn');
+      if (serLine) { serLine.setAttribute('stroke-width', 1 + serotoninPathStrength * 2); serLine.style.opacity = 0.3 + serotoninPathStrength * 0.7; }
+      if (kynLine) { kynLine.setAttribute('stroke-width', 1 + kynPathStrength * 2); kynLine.style.opacity = 0.3 + kynPathStrength * 0.7; }
+      if (node5ht) node5ht.setAttribute('stroke-width', 1 + serotoninPathStrength * 2);
+      if (nodeKyn) nodeKyn.setAttribute('stroke-width', 1 + kynPathStrength * 2);
+    }
+    const trpBalanceLabel = document.getElementById('trp-balance-label');
+    if (trpBalanceLabel) {
+      const ratio5ht = serotoninPathStrength / (serotoninPathStrength + kynPathStrength);
+      trpBalanceLabel.textContent = ratio5ht > 0.6 ? 'KYN → KYNA' : ratio5ht > 0.4 ? 'KYN balance' : 'KYN → QUIN';
+      trpBalanceLabel.setAttribute('fill', ratio5ht > 0.6 ? '#34d399' : ratio5ht > 0.4 ? '#fcd34d' : '#fca5a5');
+    }
+
+    // ===== HPA AXIS FEEDBACK LOOP ANIMATION =====
+    const hpaIntensity = clamp(cortisol / 160, 0.1, 1);
+    const pwHpa = document.getElementById('pw-hpa');
+    if (pwHpa) {
+      const hpaSpeed = Math.max(0.4, 2.5 - hpaIntensity * 2.0);
+      pwHpa.style.setProperty('--hpa-speed', hpaSpeed + 's');
+      pwHpa.style.opacity = 0.2 + hpaIntensity * 0.8;
+      const hpaPath = document.getElementById('hpa-loop-path');
+      if (hpaPath) {
+        const hpaColor = hpaIntensity > 0.7 ? '#ef4444' : hpaIntensity > 0.4 ? '#ec4899' : '#f9a8d4';
+        hpaPath.setAttribute('stroke', hpaColor);
+        hpaPath.setAttribute('stroke-width', 1 + hpaIntensity * 2);
+      }
+    }
+    const hpaLabel = document.getElementById('hpa-status-label');
+    if (hpaLabel) {
+      const hpaText = hpaIntensity > 0.7 ? 'HPA: Hyperactive ⚠' : hpaIntensity > 0.4 ? 'HPA: Elevated' : 'HPA: Normal';
+      hpaLabel.textContent = hpaText;
+      hpaLabel.setAttribute('fill', hpaIntensity > 0.7 ? '#ef4444' : hpaIntensity > 0.4 ? '#f472b6' : '#f9a8d4');
+    }
+
+    // Phenotype card
+    const phColor = damage > 0.5 ? '#ef4444' : damage > 0.25 ? '#f59e0b' : '#8b5cf6';
+    setText('pw-mass-val', execFunc.toFixed(1) + '%', phColor);
+    setText('pw-grip-val', memScore.toFixed(1) + '%', phColor);
+    const vagalColor = vagalTone > 65 ? '#10b981' : vagalTone > 40 ? '#f59e0b' : '#ef4444';
+    setText('pw-vagal-val', vagalTone.toFixed(0) + '%', vagalColor);
+    const mbsColor = gutBrainScore > 65 ? '#10b981' : gutBrainScore > 40 ? '#f59e0b' : '#ef4444';
+    setText('pw-trp-val', Math.round(gutBrainScore) + '%', mbsColor);
+
+    // Status banner
+    const statusText = document.getElementById('cell-status-text');
+    const statusBg = document.getElementById('status-banner-bg');
+    if (statusText && statusBg) {
+      if (damage > 0.6) {
+        statusText.textContent = '⚠ SEVERE NEURODEGENERATION — Oxidative stress dominant, BDNF/CREB suppressed';
+        statusText.setAttribute('fill', '#fca5a5');
+        statusBg.setAttribute('stroke', '#ef4444');
+      } else if (catabolicIntensity > anabolicIntensity) {
+        statusText.textContent = '⚠ Catabolic > Neuroprotective — Neurodegeneration exceeding plasticity';
+        statusText.setAttribute('fill', '#fcd34d');
+        statusBg.setAttribute('stroke', '#f59e0b');
+      } else if (anabolicIntensity > 0.7 && inflammatoryIntensity < 0.3) {
+        statusText.textContent = '✓ Neuroprotective dominance — BDNF/CREB pathway active';
+        statusText.setAttribute('fill', '#6ee7b7');
+        statusBg.setAttribute('stroke', '#10b981');
+      } else {
+        statusText.textContent = '○ Mixed signalling — Partial neuroinflammatory resistance';
+        statusText.setAttribute('fill', '#d1d5db');
+        statusBg.setAttribute('stroke', '#374151');
+      }
+    }
+    
+
+  }
+
+  function setText(id, text, color) {
+    const el = document.getElementById(id);
+    if (el) {
+      el.textContent = text;
+      if (color) el.style.color = color;
+    }
+  }
+
+  // ===== COMPARTMENTS VIEW LOGIC =====
+  function updateCompartmentsView(data) {
+    const {
+      PC1_stressorLoad, PC2_protectiveScore, dysbiosis, butyrate, lps, zonulin, 
+      serotonin, gaba, il1b, il6, tnfa, crp, vagalTone, gutBrainScore, kyn_trp,
+      bdnf, damage, execFunc, memScore, phenotype, cortisol, stressF
+    } = data;
+
+    // Helper for color coding based on threshold
+    const getColor = (val, lowBad = false) => {
+      if (lowBad) return val > 75 ? '#10b981' : val > 40 ? '#f59e0b' : '#ef4444';
+      return val > 0.6 ? '#ef4444' : val > 0.3 ? '#f59e0b' : '#10b981';
+    };
+
+    // C1
+    setText('cv-c1-stress', PC1_stressorLoad.toFixed(2), PC1_stressorLoad > 0.6 ? '#ef4444' : '#f59e0b');
+    setText('cv-c1-protect', PC2_protectiveScore.toFixed(2), '#10b981');
+    // C2
+    setText('cv-c2-dys', dysbiosis.toFixed(2), getColor(dysbiosis));
+    setText('cv-c2-but', butyrate.toFixed(1) + ' µmol/g', butyrate > 15 ? '#10b981' : '#f59e0b');
+    setText('cv-c2-lps', lps.toFixed(1) + ' EU/mL', lps > 4 ? '#ef4444' : '#10b981');
+    // C3
+    setText('cv-c3-zon', zonulin.toFixed(2) + ' integrity', zonulin < 0.7 ? '#ef4444' : '#10b981');
+    const barrierInt = clamp(100 - dysbiosis * 50 - lps * 10, 10, 100);
+    setText('cv-c3-bar', barrierInt.toFixed(0) + '%', getColor(barrierInt, true));
+    // C4
+    setText('cv-c4-ser', 'KYNA branch ' + (serotonin/160*100).toFixed(0) + '%', getColor(serotonin/160, true));
+    setText('cv-c4-gab', 'E/I ' + gaba.toFixed(0), getColor(gaba, true));
+    setText('cv-c4-il1', il1b.toFixed(2) + ' µM QUIN', il1b > 0.8 ? '#ef4444' : '#10b981');
+    // C5
+    setText('cv-c5-il6', il6.toFixed(1) + ' pg/mL', il6 > 6 ? '#ef4444' : '#10b981');
+    setText('cv-c5-tnf', tnfa.toFixed(1) + ' pg/mL', tnfa > 8 ? '#ef4444' : '#10b981');
+    setText('cv-c5-crp', crp.toFixed(2) + ' µM QUIN', crp > 0.8 ? '#ef4444' : '#10b981');
+    // C6
+    setText('cv-c6-vag', vagalTone.toFixed(0) + '%', getColor(vagalTone, true));
+    setText('cv-c6-gbc', gutBrainScore.toFixed(0) + '%', getColor(gutBrainScore, true));
+    // C7
+    const bbbRisk = clamp(il6 * 5 + tnfa * 2, 0, 100);
+    setText('cv-c7-bbb', bbbRisk.toFixed(0) + '% Risk', bbbRisk > 50 ? '#ef4444' : bbbRisk > 20 ? '#f59e0b' : '#10b981');
+    setText('cv-c7-kyn', kyn_trp.toFixed(2) + ' µM Kp', kyn_trp > 3 ? '#ef4444' : '#10b981');
+    // C8
+    setText('cv-c8-bdn', bdnf.toFixed(1) + ' ng/mL', getColor(bdnf*3, true));
+    setText('cv-c8-dmg', damage.toFixed(2), getColor(damage));
+    // C9
+    setText('cv-c9-exe', execFunc.toFixed(1) + '%', getColor(execFunc, true));
+    setText('cv-c9-mem', memScore.toFixed(1) + '%', getColor(memScore, true));
+    setText('cv-c9-phe', phenotype, phenotype === 'Resilient' ? '#10b981' : '#ef4444');
+    // C10
+    setText('cv-c10-cor', cortisol.toFixed(1) + ' ng/mL', cortisol > 80 ? '#ef4444' : '#10b981');
+    setText('cv-c10-sym', (stressF * 100).toFixed(0) + '%', stressF > 0.5 ? '#ef4444' : '#f59e0b');
+  }
+
+  function drawCompartmentFeedbackLine() {
+    const svg = document.getElementById('comp-svg-layer');
+    const c1 = document.getElementById('comp-c1');
+    const c10 = document.getElementById('comp-c10');
+    if(svg && c1 && c10) {
+      const c1Rect = c1.getBoundingClientRect();
+      const c10Rect = c10.getBoundingClientRect();
+      const containerRect = svg.getBoundingClientRect();
+      
+      const startX = 0; // we use relative svg coords
+      const endX = 0;
+      
+      // Calculate relative Ys based on offsets
+      const startY = c10.offsetTop + c10.offsetHeight / 2;
+      const endY = c1.offsetTop + c1.offsetHeight / 2;
+      
+      // Draw bezier curve curving to the left
+      const ctrlX = -120; // curve out to the left
+      
+      svg.innerHTML = `
+        <path d="M 10 ${startY} C ${ctrlX} ${startY}, ${ctrlX} ${endY}, 10 ${endY}" class="comp-feedback-line comp-feedback-anim" />
+        <circle r="4" fill="#f43f5e">
+          <animateMotion dur="2s" repeatCount="indefinite" path="M 10 ${startY} C ${ctrlX} ${startY}, ${ctrlX} ${endY}, 10 ${endY}" />
+        </circle>
+        <text x="30" y="${(startY + endY)/2}" fill="#f43f5e" font-size="10" font-weight="600" transform="rotate(-90, 20, ${(startY + endY)/2})">Descending Brain-Gut Modulation</text>
+      `;
+    }
+  }
+
+  // ===== VIEW TOGGLE =====
+  function switchView(view) {
+    const systemEl = document.getElementById('system-view');
+    const cellularEl = document.getElementById('cellular-view');
+    const methodologyEl = document.getElementById('methodology-view');
+    const compartmentsEl = document.getElementById('compartments-view');
+    const trainingEl = document.getElementById('training-view');
+    const btnSystem = document.getElementById('btn-system');
+    const btnCellular = document.getElementById('btn-cellular');
+    const btnMethodology = document.getElementById('btn-methodology');
+    const btnTraining = document.getElementById('btn-training');
+
+    // Reset all
+    systemEl.classList.add('hidden');
+    cellularEl.classList.remove('active');
+    if (methodologyEl) methodologyEl.classList.remove('active');
+    if (compartmentsEl) compartmentsEl.classList.remove('active');
+    if (trainingEl) trainingEl.classList.remove('active');
+    
+    btnSystem.classList.remove('active');
+    btnCellular.classList.remove('active');
+    if (btnMethodology) btnMethodology.classList.remove('active');
+    if (btnTraining) btnTraining.classList.remove('active');
+
+    if (view === 'cellular') {
+      cellularEl.classList.add('active');
+      btnCellular.classList.add('active');
+    } else if (view === 'methodology') {
+      if (methodologyEl) methodologyEl.classList.add('active');
+      if (btnMethodology) btnMethodology.classList.add('active');
+      setTimeout(drawCompartmentFeedbackLine, 50);
+    } else if (view === 'training') {
+      if (trainingEl) trainingEl.classList.add('active');
+      if (btnTraining) btnTraining.classList.add('active');
+    } else {
+      systemEl.classList.remove('hidden');
+      btnSystem.classList.add('active');
+    }
+    // Re-run simulation to ensure visual states are correct
+    if (view !== 'methodology' && view !== 'training') {
+      runSimulation();
+    }
+  }
+
+  // ===== STATE CHANGE DETECTOR — triggers rescue/warn flashes =====
+  let prevDamage = null, prevDysbiosis = null;
+  function detectStateChange(damage, dysbiosis, probioticBoost) {
+    const panel = document.getElementById('main-visual-panel');
+    if (prevDamage !== null) {
+      const improvementGut = prevDysbiosis - dysbiosis;
+      const improvementMuscle = prevDamage - damage;
+      const totalImprovement = improvementGut + improvementMuscle;
+      const totalWorsening = -totalImprovement;
+
+      if (totalImprovement > 0.03) {
+        // RESCUE: things got better
+        panel.classList.remove('warn-flash');
+        panel.classList.remove('rescue-flash');
+        void panel.offsetWidth; // trigger reflow
+        panel.classList.add('rescue-flash');
+        setTimeout(() => panel.classList.remove('rescue-flash'), 1100);
+      } else if (totalWorsening > 0.03) {
+        // WARN: things got worse
+        panel.classList.remove('rescue-flash');
+        panel.classList.remove('warn-flash');
+        void panel.offsetWidth;
+        panel.classList.add('warn-flash');
+        setTimeout(() => panel.classList.remove('warn-flash'), 1100);
+      }
+    }
+    prevDamage = damage;
+    prevDysbiosis = dysbiosis;
+  }
+
+  // Simulate at a specific timepoint (for temporal chart generation)
+  function simulateAtTime(timeIdx) {
+    const inputs = getUIInputs();
+    const mgb = computeMGBAxis(inputs, timeIdx);
+    return {
+      il6: mgb.il6, tnfa: mgb.tnfa, crp: mgb.crp, il1b: mgb.il1b, il10: mgb.il10,
+      cortisol: mgb.cortisol, serotonin: mgb.serotonin, bdnf: mgb.bdnf, gaba: mgb.gaba,
+      dysbiosis: mgb.dysbiosis, butyrate: mgb.butyrate, lps: mgb.lps, zonulin: mgb.zonulin, tmao: mgb.tmao,
+      execFunc: mgb.execFunc, memScore: mgb.memScore, kynTrp: mgb.kyn_trp, damage: mgb.damage, vagalTone: mgb.vagalTone, resilience: mgb.resilienceScore,
+      proteobacteria: mgb.proteobacteria
+    };
+  }
+
+  async function exportReport() {
+    const healthLabel = document.getElementById('health-label');
+    if (healthLabel) healthLabel.textContent = 'Writing record…';
+    const res = await fetch('/api/report', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ inputs: getUIInputs(), timeIdx: currentTime })
+    });
+    if (!res.ok) { alert('Could not build the simulation record.'); return; }
+    const text = await res.text();
+    const blob = new Blob([text], { type: 'text/plain;charset=utf-8' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'CognoBiome_DDE_record.txt';
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    URL.revokeObjectURL(a.href);
+    if (healthLabel) healthLabel.textContent = 'Record saved';
+  }
+
+  function generateCSV(simFn) {
+    const d = window.lastModelData;
+    const L3 = d.layer3_twinState;
+    const L4 = d.layer4_predictions;
+    const ml = d.layer5_mlAnalytics;
+    const cm = ml.confusionMatrix;
+    const cls = ml.classifierMetrics;
+    const pca = ml.pca;
+    const inp = d.layer1_inputs;
+    const timeLabels = ['Baseline','Week 1','Week 2','Week 4','Week 8','Week 12'];
+    let C = '';
+
+    // Section 1: Temporal Dynamics
+    C += 'TEMPORAL BIOMARKER DYNAMICS\n';
+    C += 'Timepoint,IL-1b (pg/mL),IL-6 (pg/mL),TNF-a (pg/mL),IL-10 (pg/mL),CRP (mg/L),Cortisol (nmol/L),BDNF (ng/mL),Serotonin (ng/mL),GABA (mg/L),Butyrate (umol/g),LPS (EU/mL),Zonulin (ng/mL),TMAO (uM),KYN/TRP Ratio,Proteobacteria,Dysbiosis Index,Damage Index,Executive Function (%),Memory Score (%),Vagal Tone (%),Resilience Score\n';
+    for (let t = 0; t < 6; t++) {
+      const s = simFn(t);
+      C += `${timeLabels[t]},${s.il1b},${s.il6},${s.tnfa},${s.il10},${s.crp},${s.cortisol},${s.bdnf},${s.serotonin},${s.gaba},${s.butyrate},${s.lps},${s.zonulin},${s.tmao},${s.kynTrp},${s.proteobacteria},${s.dysbiosis.toFixed(4)},${s.damage.toFixed(4)},${s.execFunc.toFixed(1)},${s.memScore.toFixed(1)},${s.vagalTone.toFixed(1)},${s.resilience.toFixed(1)}\n`;
+    }
+
+    // Section 2: Current Biomarker State
+    C += '\nCURRENT BIOMARKER STATE\n';
+    C += 'Biomarker,Value,Unit\n';
+    C += `SpO2,${L3.spo2},%\nBDNF,${L3.bdnf},ng/mL\nGABA,${L3.gaba},mg/L\nSerotonin,${L3.serotonin},ng/mL\n`;
+    C += `Cortisol,${L3.cortisol},nmol/L\nKYN/TRP Ratio,${L3.kynTrpRatio},\nButyrate,${L3.butyrate},umol/g\n`;
+    C += `LPS,${L3.lps},EU/mL\nZonulin,${L3.zonulin},ng/mL\nTMAO,${L3.tmao},uM\nIL-1b,${L3.il1b},pg/mL\n`;
+    C += `IL-6,${L3.il6},pg/mL\nTNF-a,${L3.tnfa},pg/mL\nIL-10,${L3.il10},pg/mL\nCRP,${L3.crp},mg/L\n`;
+    C += `HIF-1a Drive,${L3.hif1a_drive},\nDamage Index,${L3.damageIndex},\n`;
+
+    // Section 3: Predictions
+    C += '\nPREDICTIVE ANALYTICS\n';
+    C += 'Metric,Value\n';
+    C += `Resilience Score,${L4.resilienceScore}\nPhenotype,${L4.phenotype}\n`;
+    C += `Executive Function,${L4.executiveFunction}%\nMemory Score,${L4.memoryScore}%\n`;
+    C += `Vagal Tone,${L4.vagalTone}%\nNeuroplasticity Index,${L4.neuroplasticityIndex}%\n`;
+    C += `Synaptic Density,${L4.synapticDensity}\nAnabolic Efficiency,${L4.anabolicEfficiency}\n`;
+
+    // Section 4: PCA
+    C += '\nPCA VARIANCE EXPLAINED\n';
+    C += 'Component,Variance (%),Cumulative (%)\n';
+    C += `PC1 (Stressor Load),${pca.PC1_pct},${pca.PC1_pct}\n`;
+    C += `PC2 (Protective),${pca.PC2_pct},${(pca.PC1_pct+pca.PC2_pct).toFixed(1)}\n`;
+    C += `PC3 (Behavioral),${pca.PC3_pct},${pca.cumulative}\n`;
+
+    // Section 5: Confusion Matrix
+    C += '\nCONFUSION MATRIX (N=' + cm.cohortSize + ')\n';
+    C += ',Predicted Resilient,Predicted Susceptible\n';
+    C += `Actual Resilient,${cm.TP},${cm.FN}\n`;
+    C += `Actual Susceptible,${cm.FP},${cm.TN}\n`;
+
+    // Section 6: Classifier Metrics
+    C += '\nCLASSIFIER PERFORMANCE\n';
+    C += 'Metric,Value\n';
+    C += `Accuracy,${cls.accuracy}%\nPrecision,${cls.precision}%\nRecall,${cls.recall}%\n`;
+    C += `Specificity,${cls.specificity}%\nF1 Score,${cls.f1_score}%\nMCC,${cls.mcc}\nAUC-ROC,${cls.auc_roc}\n`;
+
+    // Section 7: Compartment Scores
+    C += '\nCOMPARTMENT STATE SCORES\n';
+    C += 'Compartment,Score (%)\n';
+    const compScores = [
+      ['C1 External Exposure', (d.layer2_processing.PC1_stressorLoad*100).toFixed(1)],
+      ['C2 Luminal Gut', ((1-d.layer2_processing.dysbiosis_sPLSDA)*100).toFixed(1)],
+      ['C3 Mucosal Interface', Math.max(10,100-L3.zonulin*15-L3.lps*3).toFixed(1)],
+      ['C4 Enteric Neuroimmune', Math.min(100, L3.serotonin/2+L3.gaba).toFixed(1)],
+      ['C5 Systemic Circulatory', Math.max(10,100-L3.il6*2-L3.tnfa).toFixed(1)],
+      ['C6 Neurotransmission', L4.vagalTone.toFixed(1)],
+      ['C7 Blood-Brain Barrier', Math.max(10,100-L3.il6*5-L3.tnfa*2).toFixed(1)],
+      ['C8 Central Nervous System', Math.max(10,L3.bdnf*2.5).toFixed(1)],
+      ['C9 Neurocognitive Output', L4.executiveFunction.toFixed(1)],
+      ['C10 Descending Modulation', Math.max(10,100-L3.cortisol/10).toFixed(1)]
+    ];
+    for (const [name, score] of compScores) C += `${name},${score}\n`;
+
+    // Section 8: Input Parameters
+    C += '\nINPUT PARAMETERS\n';
+    C += 'Parameter,Value\n';
+    C += `Age,${inp.age}\nGender,${inp.gender}\nRegion,${inp.region}\n`;
+    C += `Sensory Overload,${inp.sensory}%\nAmbient O2,${inp.ambientO2}%\nTemperature,${inp.temp}C\n`;
+    C += `Psych Stress,${inp.psychStress}\nSleep,${inp.sleep}hrs\nCalories,${inp.calories}% RDA\n`;
+    C += `Amino Acids,${inp.aminoAcids}\nDietary Fibre,${inp.fibre}\nProbiotic,${inp.probiotic}\n`;
+    C += `Omega-3,${inp.omega3}\nVitamin D,${inp.vitd}\nPolyphenols,${inp.polyphenol}\n`;
+    C += `Micronutrients,${inp.micronutrients}\nActivity,${inp.activity}\n`;
+
+    return C;
+  }
+
+// ===== SCENARIO PRESETS =====
+document.getElementById('scenario-preset').onchange = function(e) {
+  const presets = {
+    siachen: {sensory:85,o2_percent:10,age:28,gender:'male',region:'north',temperature:-15,stress:3,sleep:4,calories:50,amino:2,fibre:0,probiotic:'none',omega3:'low',vitd:'deficient',polyphenol:'low',micronutrients:'deficient',activity:'high'},
+    recovery: {sensory:15,o2_percent:20.9,age:30,gender:'male',region:'south',temperature:25,stress:0,sleep:9,calories:110,amino:5,fibre:3,probiotic:'consortium',omega3:'high',vitd:'optimal',polyphenol:'high',micronutrients:'optimal',activity:'mod'},
+    standard: {sensory:50,o2_percent:16,age:30,gender:'male',region:'north',temperature:5,stress:2,sleep:7,calories:80,amino:3,fibre:1,probiotic:'psychobiotic',omega3:'adequate',vitd:'adequate',polyphenol:'adequate',micronutrients:'adequate',activity:'mod'},
+    sleep_deprived: {sensory:70,o2_percent:18,age:32,gender:'male',region:'north',temperature:10,stress:3,sleep:4,calories:70,amino:2,fibre:1,probiotic:'none',omega3:'low',vitd:'adequate',polyphenol:'low',micronutrients:'adequate',activity:'low'}
+  };
+  const p = presets[e.target.value];
+  if (!p) return;
+  const setRange = (id, val) => { const el = document.getElementById(id); if(el) el.value = val; };
+  const setSelect = (id, val) => { const el = document.getElementById(id); if(el) el.value = val; };
+  setRange('sensory', p.sensory); setRange('o2_percent', p.o2_percent); setRange('age', p.age);
+  setSelect('gender', p.gender);
+  setRange('temperature', p.temperature); setRange('stress', p.stress); setRange('sleep', p.sleep);
+  setRange('calories', p.calories); setRange('amino', p.amino); setRange('fibre', p.fibre);
+  setSelect('probiotic', p.probiotic); setSelect('omega3', p.omega3); setSelect('vitd', p.vitd);
+  setSelect('polyphenol', p.polyphenol); setSelect('micronutrients', p.micronutrients); setSelect('activity', p.activity);
+  document.getElementById('sensory-val').textContent = p.sensory+'%';
+  document.getElementById('o2-val').textContent = p.o2_percent+'%';
+  document.getElementById('age-val').textContent = p.age;
+  document.getElementById('temp-val').textContent = p.temperature+' °C';
+  document.getElementById('stress-val').textContent = stressLabels[p.stress];
+  document.getElementById('sleep-val').textContent = p.sleep.toFixed(1)+' hrs';
+  document.getElementById('cal-val').textContent = p.calories+'% RDA';
+  document.getElementById('amino-val').textContent = aminoLBL[p.amino-1];
+  document.getElementById('fibre-val').textContent = fibreLabels[p.fibre];
+  runSimulation();
+};
+
+runSimulation();
+
+// ===== TRAINING FEEDS ENGINE =====
+// Global calibration offsets — adjusted when model is trained against clinical data
+window.trainingCalibration = {};
+window.uploadedFiles = [];
+
+// --- File Upload Handling ---
+(function() {
+  const dropZone = document.getElementById('tf-drop-zone');
+  const fileInput = document.getElementById('tf-file-input');
+  if (!dropZone || !fileInput) return;
+
+  dropZone.addEventListener('click', () => fileInput.click());
+  dropZone.addEventListener('dragover', (e) => { e.preventDefault(); dropZone.classList.add('drag-over'); });
+  dropZone.addEventListener('dragleave', () => dropZone.classList.remove('drag-over'));
+  dropZone.addEventListener('drop', (e) => {
+    e.preventDefault();
+    dropZone.classList.remove('drag-over');
+    handleFiles(e.dataTransfer.files);
+  });
+  fileInput.addEventListener('change', (e) => handleFiles(e.target.files));
+
+  function handleFiles(files) {
+    for (const file of files) {
+      window.uploadedFiles.push(file);
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        try {
+          parseAndPopulate(ev.target.result, file.name);
+        } catch(err) {
+          console.warn('Could not auto-parse file:', file.name, err);
+        }
+      };
+      reader.readAsText(file);
+    }
+    renderFileList();
+  }
+
+  function renderFileList() {
+    const list = document.getElementById('tf-file-list');
+    list.innerHTML = window.uploadedFiles.map((f, i) => `
+      <div class="tf-file-item">
+        <span class="tf-file-name">${f.name} <span style="color:#64748b;font-weight:400">(${(f.size/1024).toFixed(1)} KB)</span></span>
+        <button class="tf-file-remove" onclick="removeFile(${i})">✕</button>
+      </div>
+    `).join('');
+  }
+
+  window.removeFile = function(idx) {
+    window.uploadedFiles.splice(idx, 1);
+    renderFileList();
+  };
+
+  // Auto-parse CSV/JSON data and populate the training input fields
+  function parseAndPopulate(content, filename) {
+    const ext = filename.split('.').pop().toLowerCase();
+    let data = {};
+
+    if (ext === 'json') {
+      data = JSON.parse(content);
+    } else if (ext === 'csv' || ext === 'txt') {
+      // Parse CSV: assume header row with biomarker names, second row with values
+      const lines = content.trim().split('\n').filter(l => l.trim());
+      if (lines.length >= 2) {
+        const headers = lines[0].split(',').map(h => h.trim().toLowerCase());
+        const values = lines[1].split(',').map(v => v.trim());
+        headers.forEach((h, i) => { if (values[i] && !isNaN(+values[i])) data[h] = +values[i]; });
+      }
+    }
+
+    // Map known keys to input fields
+    const mappings = {
+      'il-6': 'tf-il6', 'il6': 'tf-il6', 'il_6': 'tf-il6',
+      'tnf-a': 'tf-tnfa', 'tnfa': 'tf-tnfa', 'tnf_a': 'tf-tnfa', 'tnf-α': 'tf-tnfa',
+      'il-10': 'tf-il10', 'il10': 'tf-il10', 'il_10': 'tf-il10',
+      'crp': 'tf-crp', 'c-reactive protein': 'tf-crp',
+      'cortisol': 'tf-cortisol',
+      'bdnf': 'tf-bdnf',
+      'serotonin': 'tf-serotonin', '5-ht': 'tf-serotonin', '5ht': 'tf-serotonin',
+      'gaba': 'tf-gaba',
+      'tmao': 'tf-tmao',
+      'kyn/trp': 'tf-kyntrp', 'kyntrp': 'tf-kyntrp', 'kyn_trp': 'tf-kyntrp',
+      'lps': 'tf-lps', 'endotoxin': 'tf-lps',
+      'zonulin': 'tf-zonulin',
+      'butyrate': 'tf-butyrate',
+      'bifidobacterium': 'tf-bifido', 'bifido': 'tf-bifido',
+      'lactobacillus': 'tf-lacto', 'lacto': 'tf-lacto',
+      'proteobacteria': 'tf-proteo', 'proteo': 'tf-proteo',
+      'hippocampal volume': 'tf-hippo-vol', 'hippocampus': 'tf-hippo-vol',
+      'pfc activation': 'tf-pfc-activation', 'pfc': 'tf-pfc-activation',
+      'dmn': 'tf-dmn-connectivity', 'default mode network': 'tf-dmn-connectivity',
+      'amygdala': 'tf-amygdala',
+      'fa': 'tf-fa-dti', 'dti': 'tf-fa-dti', 'white matter': 'tf-fa-dti',
+      'cortical thickness': 'tf-cortical-thick',
+      'executive function': 'tf-exec', 'exec': 'tf-exec',
+      'memory': 'tf-memory', 'memory score': 'tf-memory',
+      'processing speed': 'tf-speed', 'speed': 'tf-speed',
+      'shannon': 'tf-shannon', 'shannon diversity': 'tf-shannon',
+      'f/b ratio': 'tf-fb-ratio', 'fb ratio': 'tf-fb-ratio', 'firmicutes/bacteroidetes': 'tf-fb-ratio'
+    };
+
+    let populated = 0;
+    for (const [key, val] of Object.entries(data)) {
+      const lk = key.toLowerCase().trim();
+      const fieldId = mappings[lk];
+      if (fieldId) {
+        const el = document.getElementById(fieldId);
+        if (el) { el.value = val; populated++; }
+      }
+    }
+
+    if (populated > 0) {
+      showStatus('success', `✓ Auto-populated ${populated} fields from ${filename}`);
+    }
+  }
+})();
+
+function showStatus(type, msg) {
+  const el = document.getElementById('tf-status');
+  const txt = document.getElementById('tf-status-text');
+  el.className = `tf-status active tf-status-${type}`;
+  txt.innerHTML = msg;
+}
+
+function getTrainingInputs() {
+  const get = (id) => { const el = document.getElementById(id); return el && el.value !== '' ? +el.value : null; };
+  return {
+    // Neuroimaging
+    hippoVol: get('tf-hippo-vol'), pfcActivation: get('tf-pfc-activation'),
+    dmnConnectivity: get('tf-dmn-connectivity'), amygdala: get('tf-amygdala'),
+    faDTI: get('tf-fa-dti'), corticalThick: get('tf-cortical-thick'),
+    // Blood
+    il6: get('tf-il6'), tnfa: get('tf-tnfa'), il10: get('tf-il10'),
+    crp: get('tf-crp'), cortisol: get('tf-cortisol'), bdnf: get('tf-bdnf'),
+    serotonin: get('tf-serotonin'), gaba: get('tf-gaba'), tmao: get('tf-tmao'),
+    kynTrp: get('tf-kyntrp'), lps: get('tf-lps'), zonulin: get('tf-zonulin'),
+    // Gut
+    butyrate: get('tf-butyrate'), bifido: get('tf-bifido'),
+    lacto: get('tf-lacto'), proteo: get('tf-proteo'),
+    fbRatio: get('tf-fb-ratio'), shannon: get('tf-shannon'),
+    // Cognitive
+    execFunc: get('tf-exec'), memory: get('tf-memory'), speed: get('tf-speed')
+  };
+}
+
+async function postEngine(path, extra) {
+  const res = await fetch(path, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(Object.assign({ inputs: getUIInputs(), timeIdx: currentTime, targets: getTrainingInputs() }, extra || {}))
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(data.error || res.statusText);
+  return data;
+}
+
+async function trainModel() {
+  const bar = document.getElementById('tf-progress-bar');
+  showStatus('training', 'Fitting bounded parameter multipliers on the delay-equation model. This runs repeated simulations.');
+  if (bar) bar.style.width = '35%';
+  try {
+    const data = await postEngine('/api/calibrate');
+    if (bar) bar.style.width = '100%';
+    renderCalibration(data);
+    runSimulation();
+  } catch (err) {
+    showStatus('error', 'Calibration failed: ' + err.message);
+    if (bar) bar.style.width = '0%';
+  }
+}
+
+function renderCalibration(data) {
+  const grid = document.getElementById('tf-calibration-grid');
+  let html = '';
+  const multipliers = data.multipliers || {};
+  html += Object.entries(multipliers).map(([name, mult]) => {
+    const meaning = (data.meanings && data.meanings[name]) || '';
+    const color = Math.abs(mult - 1) < 0.05 ? '#10b981' : '#f59e0b';
+    return '<div class="tf-cal-item"><div class="tf-cal-label">' + name + '</div><div class="tf-cal-val" style="color:' + color + '">x' + mult + '</div><div class="tf-cal-delta">' + meaning + '</div></div>';
+  }).join('');
+  if (data.rows) {
+    html += data.rows.map(r => {
+      const color = r.direction_match ? '#10b981' : '#ef4444';
+      return '<div class="tf-cal-item"><div class="tf-cal-label">' + r.study + ' / ' + r.marker + '</div><div class="tf-cal-val" style="color:' + color + '">' + r.model_ratio + ' vs ' + r.obs_ratio + '</div><div class="tf-cal-delta" style="color:' + color + '">' + r.pct_err + '% ' + (r.direction_match ? 'direction OK' : 'direction miss') + '</div></div>';
+    }).join('');
+  }
+  if (data.comparisons) {
+    html += data.comparisons.map(c => {
+      const color = Math.abs(c.pct_err) < 15 ? '#10b981' : '#f59e0b';
+      return '<div class="tf-cal-item"><div class="tf-cal-label">' + c.label + '</div><div class="tf-cal-val" style="color:' + color + '">' + c.predicted + ' vs ' + c.observed + '</div><div class="tf-cal-delta">' + c.pct_err + '% (' + c.unit + ')</div></div>';
+    }).join('');
+  }
+  grid.innerHTML = html;
+  document.getElementById('tf-results').classList.add('active');
+  if (data.summary) {
+    showStatus('success', data.summary);
+  } else if (data.comparisons) {
+    const unused = (data.unused_targets || []).length;
+    showStatus('success', 'Scenario endpoints fitted (' + data.comparisons.length + ' targets). ' + (unused ? unused + ' entered fields are not model states and were ignored.' : ''));
+  } else {
+    showStatus('success', 'Calibration stored.');
+  }
+}
+
+async function simulateFromTraining() {
+  showStatus('training', 'Integrating the 84-day trajectory and writing the record.');
+  try {
+    const res = await fetch('/api/report', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ inputs: getUIInputs(), timeIdx: currentTime })
+    });
+    if (!res.ok) throw new Error('report failed');
+    const text = await res.text();
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([text], { type: 'text/plain;charset=utf-8' }));
+    a.download = 'CognoBiome_DDE_record.txt';
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    URL.revokeObjectURL(a.href);
+    showStatus('success', 'Simulation record downloaded. It is the delay-equation output, not a formula sheet.');
+  } catch (err) {
+    showStatus('error', err.message);
+  }
+}
+
+async function runDriverShap() {
+  const list = document.getElementById('ai-insights-list');
+  if (list) list.innerHTML = '<div style="font-size:12px;color:#94a3b8">Fitting a surrogate of the DDE, then attributing CPI. This takes a short while.</div>';
+  try {
+    const data = await postEngine('/api/explain');
+    if (!list) return;
+    list.innerHTML = '<div style="font-size:11px;color:#64748b;margin-bottom:6px">' + data.method + '. Surrogate R2=' + data.surrogate_r2 + ' on n=' + data.n_design + '.</div>' +
+      data.ranking.map(r => '<div style="font-size:12px;display:flex;justify-content:space-between"><span>' + r.driver + '</span><span style="color:#60a5fa">' + r.importance + '</span></div>').join('');
+  } catch (err) {
+    if (list) list.innerHTML = '<div style="color:#fca5a5;font-size:12px">' + err.message + '</div>';
+  }
+}
+
+function clearTrainingData() {
+  document.querySelectorAll('.tf-input').forEach(el => { el.value = ''; });
+  window.uploadedFiles = [];
+  const fileList = document.getElementById('tf-file-list');
+  if (fileList) fileList.innerHTML = '';
+  document.getElementById('tf-results').classList.remove('active');
+  document.getElementById('tf-status').className = 'tf-status';
+  document.getElementById('tf-progress-bar').style.width = '0%';
+  window.trainingCalibration = {};
+  fetch('/api/reset', { method: 'POST' }).then(() => runSimulation());
+}
+
+</script>
+
+<div style="text-align:center;padding:8px 0 4px;font-size:10px;color:#334155;font-family:'JetBrains Mono',monospace;letter-spacing:0.08em">
+  CognoBiome · 17-state DDE · RK4 · geometric CPI · optional GBM surrogate + SHAP
+</div>
+
+</body>
+</html>
