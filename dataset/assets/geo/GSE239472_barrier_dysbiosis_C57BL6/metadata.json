@@ -1,0 +1,29 @@
+{
+  "accession": "GSE239472",
+  "folder": "GSE239472_barrier_dysbiosis_C57BL6",
+  "title": "Gut barrier dysfunction & dysbiosis after brain injury (C57BL/6J)",
+  "relevance": [
+    "Z",
+    "P",
+    "L",
+    "barrier",
+    "pathobionts"
+  ],
+  "pubmed": "38316862",
+  "download_log": [
+    {
+      "file": "series_matrix.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE239nnn/GSE239472/matrix/GSE239472_series_matrix.txt.gz",
+      "status": "ok",
+      "bytes": 6829,
+      "path": "dataset\\assets\\geo\\GSE239472_barrier_dysbiosis_C57BL6\\series_matrix.txt.gz"
+    },
+    {
+      "file": "family.soft.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE239nnn/GSE239472/soft/GSE239472_family.soft.gz",
+      "status": "ok",
+      "bytes": 7988,
+      "path": "dataset\\assets\\geo\\GSE239472_barrier_dysbiosis_C57BL6\\family.soft.gz"
+    }
+  ]
+}

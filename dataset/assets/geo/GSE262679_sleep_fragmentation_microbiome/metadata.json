@@ -1,0 +1,28 @@
+{
+  "accession": "GSE262679",
+  "folder": "GSE262679_sleep_fragmentation_microbiome",
+  "title": "Chronic sleep fragmentation alters gut microbiota & inflammation",
+  "relevance": [
+    "B",
+    "I6",
+    "Tn",
+    "u_sleep",
+    "microbiome"
+  ],
+  "download_log": [
+    {
+      "file": "series_matrix.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE262nnn/GSE262679/matrix/GSE262679_series_matrix.txt.gz",
+      "status": "ok",
+      "bytes": 3035,
+      "path": "dataset\\assets\\geo\\GSE262679_sleep_fragmentation_microbiome\\series_matrix.txt.gz"
+    },
+    {
+      "file": "family.soft.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE262nnn/GSE262679/soft/GSE262679_family.soft.gz",
+      "status": "ok",
+      "bytes": 3346,
+      "path": "dataset\\assets\\geo\\GSE262679_sleep_fragmentation_microbiome\\family.soft.gz"
+    }
+  ]
+}

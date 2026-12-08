@@ -1,0 +1,3040 @@
+[
+  {
+    "type": "samples",
+    "id": "ERS2410671",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589951",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410671",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "OEA-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "1A_OEA_R1",
+      "sample-alias": "1A_OEA_R1",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410671/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410671/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410671"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410672",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589952",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410672",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "OEA-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "1A_OEA_R2",
+      "sample-alias": "1A_OEA_R2",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410672/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410672/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410672"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410673",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589953",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410673",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "OEA-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "1B_OEA_R1",
+      "sample-alias": "1B_OEA_R1",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410673/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410673/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410673"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410674",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589954",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410674",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "OEA-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "1B_OEA_R2",
+      "sample-alias": "1B_OEA_R2",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410674/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410674/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410674"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410675",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589955",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410675",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "OEA-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "2A_OEA_R1",
+      "sample-alias": "2A_OEA_R1",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410675/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410675/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410675"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410676",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589956",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410676",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "OEA-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "2A_OEA_R2",
+      "sample-alias": "2A_OEA_R2",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410676/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410676/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410676"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410677",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589957",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410677",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "OEA-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "2B_OEA_R1",
+      "sample-alias": "2B_OEA_R1",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410677/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410677/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410677"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410678",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589958",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410678",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "OEA-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "2B_OEA_R2",
+      "sample-alias": "2B_OEA_R2",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410678/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410678/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410678"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410679",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589959",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410679",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "OEA-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "3A_OEA_R1",
+      "sample-alias": "3A_OEA_R1",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410679/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410679/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410679"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410680",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589960",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410680",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "OEA-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "3A_OEA_R2",
+      "sample-alias": "3A_OEA_R2",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410680/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410680/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410680"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410681",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589961",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410681",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "OEA-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "3B_OEA_R1",
+      "sample-alias": "3B_OEA_R1",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410681/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410681/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410681"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410682",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589962",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410682",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "OEA-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "3B_OEA_R2",
+      "sample-alias": "3B_OEA_R2",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410682/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410682/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410682"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410683",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589963",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410683",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "OEA-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "4A_OEA_R1",
+      "sample-alias": "4A_OEA_R1",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410683/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410683/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410683"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410684",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589964",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410684",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "OEA-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "4A_OEA_R2",
+      "sample-alias": "4A_OEA_R2",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410684/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410684/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410684"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410685",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589965",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410685",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "OEA-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "4B_OEA_R1",
+      "sample-alias": "4B_OEA_R1",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410685/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410685/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410685"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410686",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589966",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410686",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "OEA-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "4B_OEA_R2",
+      "sample-alias": "4B_OEA_R2",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410686/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410686/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410686"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410689",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589969",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410689",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "OEA-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "5B_OEA_R1",
+      "sample-alias": "5B_OEA_R1",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410689/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410689/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410689"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410691",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589971",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410691",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "OEA-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "6A_OEA_R1",
+      "sample-alias": "6A_OEA_R1",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410691/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410691/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410691"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410692",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589972",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410692",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "OEA-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "6A_OEA_R2",
+      "sample-alias": "6A_OEA_R2",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410692/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410692/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410692"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410693",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589973",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410693",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "OEA-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "6B_OEA_R1",
+      "sample-alias": "6B_OEA_R1",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410693/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410693/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410693"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410695",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589975",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410695",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "OEA-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "7A_OEA_R1",
+      "sample-alias": "7A_OEA_R1",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410695/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410695/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410695"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410696",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589976",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410696",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "OEA-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "7A_OEA_R2",
+      "sample-alias": "7A_OEA_R2",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410696/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410696/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410696"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410697",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589977",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410697",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "OEA-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "7B_OEA_R1",
+      "sample-alias": "7B_OEA_R1",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410697/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410697/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410697"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410699",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589979",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410699",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "vehicle-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "8A_OEA_R1",
+      "sample-alias": "8A_OEA_R1",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410699/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410699/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410699"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410700",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589980",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410700",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "vehicle-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "8A_OEA_R2",
+      "sample-alias": "8A_OEA_R2",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410700/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410700/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410700"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410701",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589981",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410701",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "vehicle-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "8B_OEA_R1",
+      "sample-alias": "8B_OEA_R1",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410701/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410701/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410701"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410702",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589982",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410702",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "vehicle-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "8B_OEA_R2",
+      "sample-alias": "8B_OEA_R2",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410702/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410702/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410702"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410703",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589983",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410703",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "vehicle-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "9A_OEA_R1",
+      "sample-alias": "9A_OEA_R1",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410703/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410703/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410703"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410704",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589984",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410704",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "vehicle-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "9A_OEA_R2",
+      "sample-alias": "9A_OEA_R2",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410704/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410704/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410704"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410705",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589985",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410705",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "vehicle-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "9B_OEA_R1",
+      "sample-alias": "9B_OEA_R1",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410705/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410705/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410705"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410706",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589986",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410706",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "vehicle-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "9B_OEA_R2",
+      "sample-alias": "9B_OEA_R2",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410706/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410706/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410706"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410707",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589987",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410707",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "vehicle-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "10A_OEA_R1",
+      "sample-alias": "10A_OEA_R1",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410707/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410707/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410707"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410708",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589988",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410708",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "vehicle-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "10A_OEA_R2",
+      "sample-alias": "10A_OEA_R2",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410708/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410708/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410708"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410711",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589991",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410711",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "vehicle-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "11B_OEA_R1",
+      "sample-alias": "11B_OEA_R1",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410711/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410711/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410711"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410712",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589992",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410712",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "vehicle-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "11B_OEA_R2",
+      "sample-alias": "11B_OEA_R2",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410712/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410712/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410712"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410713",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589993",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410713",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "vehicle-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "12A_OEA_R1",
+      "sample-alias": "12A_OEA_R1",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410713/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410713/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410713"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410714",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589994",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410714",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "vehicle-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "12A_OEA_R2",
+      "sample-alias": "12A_OEA_R2",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410714/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410714/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410714"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410715",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589995",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410715",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "vehicle-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "13A_OEA_R1",
+      "sample-alias": "13A_OEA_R1",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410715/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410715/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410715"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410716",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589996",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410716",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "vehicle-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "13A_OEA_R2",
+      "sample-alias": "13A_OEA_R2",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410716/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410716/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410716"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410717",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589997",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410717",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "vehicle-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "14A_OEA_R1",
+      "sample-alias": "14A_OEA_R1",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410717/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410717/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410717"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410718",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589998",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410718",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "OEA-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "14A_OEA_R2",
+      "sample-alias": "14A_OEA_R2",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410718/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410718/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410718"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410719",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4589999",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410719",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "vehicle-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "14B_OEA_R1",
+      "sample-alias": "14B_OEA_R1",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410719/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410719/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410719"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410720",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4590000",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410720",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "vehicle-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "14B_OEA_R2",
+      "sample-alias": "14B_OEA_R2",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410720/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410720/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410720"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410721",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4590001",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410721",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "vehicle-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "13B_OEA_R1",
+      "sample-alias": "13B_OEA_R1",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410721/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410721/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410721"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410722",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4590002",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410722",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "vehicle-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "13B_OEA_R2",
+      "sample-alias": "13B_OEA_R2",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410722/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410722/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410722"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410723",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4590003",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410723",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "vehicle-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "12B_OEA_R1",
+      "sample-alias": "12B_OEA_R1",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410723/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410723/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410723"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410724",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4590004",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410724",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "vehicle-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "12B_OEA_R2",
+      "sample-alias": "12B_OEA_R2",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410724/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410724/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410724"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410725",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4590005",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410725",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "vehicle-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "10B_OEA_R1",
+      "sample-alias": "10B_OEA_R1",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410725/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410725/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410725"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2410726",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA4590006",
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "accession": "ERS2410726",
+      "analysis-completed": "2018-04-19",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "vehicle-treated mice",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "10B_OEA_R2",
+      "sample-alias": "10B_OEA_R2",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-04-19T09:05:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410726/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002347",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410726/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2410726"
+    }
+  }
+]

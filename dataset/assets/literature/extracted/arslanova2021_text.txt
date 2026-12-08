@@ -1,0 +1,1209 @@
+=== PAGE 1 ===
+life
+Article
+Protective Effects of Probiotics on Cognitive and Motor
+Functions, Anxiety Level, Visceral Sensitivity, Oxidative Stress
+and Microbiota in Mice with Antibiotic-Induced Dysbiosis
+Alisa Arslanova 1, Aksiniya Tarasova 1, Anastasia Alexandrova 2, Vera Novoselova 2, Ilnar Shaidullov 1
+,
+Dilyara Khusnutdinova 3, Tatiana Grigoryeva 3, Dina Yarullina 2, Olga Yakovleva 1 and Guzel Sitdikova 1,*
+
+
+Citation: Arslanova, A.; Tarasova, A.;
+Alexandrova, A.; Novoselova, V.;
+Shaidullov, I.; Khusnutdinova, D.;
+Grigoryeva, T.; Yarullina, D.;
+Yakovleva, O.; Sitdikova, G.
+Protective Effects of Probiotics on
+Cognitive and Motor Functions,
+Anxiety Level, Visceral Sensitivity,
+Oxidative Stress and Microbiota in
+Mice with Antibiotic-Induced
+Dysbiosis. Life 2021, 11, 764. https://
+doi.org/10.3390/life11080764
+Academic Editors: Michele D’Angelo
+and Vanessa Castelli
+Received: 30 June 2021
+Accepted: 27 July 2021
+Published: 29 July 2021
+Publisher’s Note: MDPI stays neutral
+with regard to jurisdictional claims in
+published maps and institutional afﬁl-
+iations.
+Copyright: © 2021 by the authors.
+Licensee MDPI, Basel, Switzerland.
+This article is an open access article
+distributed
+under
+the
+terms
+and
+conditions of the Creative Commons
+Attribution (CC BY) license (https://
+creativecommons.org/licenses/by/
+4.0/).
+1
+Department of Human and Animal Physiology, Institute of Fundamental Medicine and Biology,
+Kazan Federal University, 420008 Kazan, Republic of Tatarstan, Russia; AlNArslanova@stud.kpfu.ru (A.A.);
+AksSTarasova@stud.kpfu.ru (A.T.); IFShajdullov@kpfu.ru (I.S.); olga.jakovleva@kpfu.ru (O.Y.)
+2
+Department of Microbiology, Institute of Fundamental Medicine and Biology, Kazan Federal University,
+420008 Kazan, Republic of Tatarstan, Russia; AYAleksandrova@kpfu.ru (A.A.);
+VeANovoselova@stud.kpfu.ru (V.N.); Dina.Yarullina@kpfu.ru (D.Y.)
+3
+“Omics Technologies” Laboratory, Institute of Fundamental Medicine and Biology, Kazan Federal University,
+420008 Kazan, Republic of Tatarstan, Russia; DiRHusnutdinova@kpfu.ru (D.K.);
+1Tatyana.Grigoreva@kpfu.ru (T.G.)
+*
+Correspondence: Guzel.Sitdikova@kpfu.ru
+Abstract: Accumulating clinical and preclinical data indicate a prominent role of gut microbiota in
+regulation of physiological functions. The gut-brain axis imbalance due to gut dysbiosis is associated
+with a range of neurodegenerative diseases. Probiotics were suggested not only to restore intestinal
+dysbiosis but also modulate stress response and improve mood and anxiety symptoms. In this study,
+we assessed the effects of probiotic lactobacilli on behavioral reactions, the level of oxidative stress
+and microbiota content in mice administered to broad-spectrum antibiotics. Our study demonstrates
+that antibiotic treatment of adolescent mice for two weeks resulted in higher mortality and lower
+weight gain and induced signiﬁcant changes in behavior including lower locomotor and exploratory
+activity, reduced muscle strength, visceral hypersensitivity, higher level of anxiety and impaired
+cognitive functions compared to the control group. These changes were accompanied by decreased
+diversity and total amount of bacteria, abundance of Proteobacteria and Verrucomicrobia phyla, and
+reduced Firmicutes/Bacteroides ratio in the gut microbiota. Moreover, a higher level of oxidative stress
+was found in brain and skeletal muscle tissues of mice treated with antibiotics. Oral administration of
+two Lactobacillus strains prevented the observed changes and improved not only microbiota content
+but also the behavioral alterations, suggesting a neuroprotective and antioxidant role of probiotics.
+Keywords: antibiotic-induced dysbiosis; microbiota; probiotic lactobacilli; visceral and mechanical
+sensitivity; locomotor and exploratory activity; muscle strength; motor coordination; anxiety level;
+cognitive functions; oxidative stress
+1. Introduction
+The intestinal microbiota consists of a complex community of microorganisms which
+inhabit the gastrointestinal ecosystem. Disbalance of this community is able to induce not
+only various intestinal disorders, but also dysfunctions of the central nervous system, such
+as impaired cognitive functions [1,2]. Despite the diversity of the intestinal microbiota ﬁve
+types of microorganisms prevail: Firmicutes, Bacteroidetes, Actinobacteria, Proteobacteria and
+Verrucomicrobia, including a huge number of classes, genera and species. Firmicutes and
+Bacteroidetes account for more than 90% of intestinal microbiota [3–6]. Although the human-
+related microbial community is relatively stable, it can change rapidly due to several
+exogenous and endogenous factors, such as antibiotic therapy, inﬂammatory diseases, diet
+or stress [7]. Subsequently, an increased permeability of the intestine and the blood–brain
+Life 2021, 11, 764. https://doi.org/10.3390/life11080764
+https://www.mdpi.com/journal/life
+=== PAGE 2 ===
+Life 2021, 11, 764
+2 of 20
+barrier caused by microbial dysbiosis can lead to an invasion of various bacteria and their
+metabolites from the blood to the brain, resulting in pathological processes in the central
+nervous system [8]. The role of the gut microbiome in nervous system development, brain
+functions, and neurodegenerative diseases attracts increasing worldwide research attention
+giving rise to the concept of the “gut-brain axis” [2,9–12].
+Recent studies have examined the role of gut microbial imbalances (also called gut
+dysbiosis) in neurological and psychiatric disorders [13,14]. A more diverse gut micro-
+biome is generally considered healthy (in the absence of elevated pathogenic bacteria) and
+is associated with improved learning/memory and behavioral ﬂexibility, whereas low
+microbial diversity is associated with cognitive impairment [15]. Intestinal infections in
+humans are often associated with increased risk of developing anxiety symptoms over
+the next two years [16], and healthy mice infected with pathogens have been shown to
+rapidly display increased anxiety-like behavior [17], even in the absence of a detectable
+immune response [18], suggesting these microorganisms can directly interact with neural
+processing.
+Antibiotic treatment is the common way to induce dysbiosis, which is characterized
+by four aspects: loss of key taxa, loss of diversity, changes in metabolic activity and devel-
+opment of a pathogenic microﬂora [19]. Subsequently, this can lead to the development of
+chronic inﬂammation, which is usually associated with higher energy consumption and a
+predisposition to growth and development disorders [20,21]. Gut–brain axis imbalance
+caused by antibiotic may result in neurobehavioral alteration the degree of which depends
+on the type of antibiotic, duration of treatment and the age of animals.
+The most common method for dysbiosis treatment is probiotic administration. The
+beneﬁcial effects are mediated by production of enzymes, promoting fermentation, such as
+short chain fatty acids (SCFAs), and other metabolites or vitamins [6]. Moreover, recent data
+suggest beneﬁcial effect of probiotics on the functions of the central nervous system [22,23].
+Indeed, probiotic treatment partially reversed cognitive dysfunctions, anxiety or mechani-
+cal allodynia in mice due to dysbiosis induced by antibiotics [24–26].
+In the present study we assessed the effect of broad-spectrum antibiotic administration
+alone or together with probiotics in mice, investigating locomotor and exploratory activity,
+muscle strength, motor coordination, anxiety, cognitive functions, visceral and mechanical
+sensitivity, and the level of oxidative stress in brain and skeletal muscle tissues. We also
+analyzed alterations in microbiota content in mice undergoing antibiotic and probiotic
+treatment.
+2. Materials and Methods
+2.1. Animals
+Experiments were carried out on 25-day old male mice weighing 15–20 g in accordance
+with EU Directive 2010/63/EU for animal experiments and were approved by the Local
+Ethical committee at Kazan Federal University (protocol No. 8 from 5.05.2015). Animals
+were housed in polypropylene cages (4–5 per cage) under controlled temperature (22–
+24 ◦C), with a 12:12 light/dark cycle (lights on at 07:00) and free access to food and water.
+The animals were randomly divided into 3 groups. Mice from “AB” group (n = 25)
+received intraperitoneally (i.p.) a cocktail of antibiotics with an interval of one day for
+two weeks. Each mouse from “AB + LB”group (n = 25) at the day of antibiotic injec-
+tion additionally received orally once a day 1 mL of lactobacilli (LB) suspension with a
+concentration of 4 × 106 colony forming units (CFU)/mL. The drinking water contained
+2 × 105 CFU/mL of a lactobacilli mixture and was changed with an interval of one day.
+In addition to antibiotics, they received a 1 mL suspension of lactobacilli at the day of
+injection. The cocktail of antibiotics for i.p. injections was freshly prepared in 0.8% NaCl
+and contained in mg/mL: neomycin, 5.0; vancomycin, 25.0; amphotericin B, 0.1; ampicillin,
+10; metronidazol, 5.0 [27]. Mice from the control group (n = 25) received injections of saline
+according to the same protocol.
+=== PAGE 3 ===
+Life 2021, 11, 764
+3 of 20
+The design of experiments is presented in Figure 1. We assessed the mortality and
+weight of the animals in all experimental groups.
+Figure 1. The scheme of the experiments.
+2.2. Probiotics
+A mixture of two lactobacilli strains was used in our study as probiotics. Lacticaseibacil-
+lus rhamnosus B-8238 (former Lactobacillus rhamnosus B-8238) was obtained from the Russian
+National Collection of Industrial Microorganisms (VKPM). Lactiplantibacillus plantarum
+8PA3 (former Lactobacillus plantarum 8PA3) was isolated from probiotic preparation “Lacto-
+bacterin dry” (Biomed, Vladimir, Russia) as described previously [28]. The bacteria were
+cultured in de Man, Rogosa, and Sharpe (MRS) broth [29] under microaerophilic conditions
+at 37 ◦C for 24 h, harvested by centrifugation at 5000 rpm for 10 min and washed three
+times with a saline. The washed L. rhamnosus B-8238 and L. plantarum 8PA3 were separately
+reconstituted in sterile saline to a ﬁnal concentration of 4 × 106 CFU/mL, and then were
+mixed at a ratio of 1:1. Bacteria were freshly prepared with an interval of one day during
+the two-week experiment.
+2.3. Microbial Culture Methods for Fecal Microbiota Assessment
+Microbiological analyses of mice feces were carried out before the treatment to assess
+the input parameters of the intestinal microbiota, and on the seventh and fourteenth day
+of the experiment. A total of 5 g of freshly collected mice feces were thoroughly washed
+with 10 mL of sterile saline for 30 min at 37 ◦C and centrifuged at 180–200 rpm. The
+resulting suspension was serially diluted and plated onto different nutrient agar on Petri
+dishes as follows. A nonselective nutrient agar for the cultivation of microorganisms
+“BTN” (Biotechnovacia, Elektrogorsk, Russia) was used as a plate count agar to assess
+total microbial growth. A cabbage agar with 4% (w/v) CaCO3 was used to isolate lactic
+acid bacteria (LAB). Additionally, we used MRS agar for the cultivation of lactobacilli [29].
+Bacteria of the family Enterobacteriaceae were inoculated onto Endo agar (Microgen, Moscow,
+Russia). Plates were incubated at 37 ◦C for 72 h. To provide anaerobic conditions, we used
+“Anaerogas” gas-pak sachets (NIKI MLT, St. Ptersburg, Russia). Bacterial colonies were
+counted and identiﬁed based on their morphological properties.
+=== PAGE 4 ===
+Life 2021, 11, 764
+4 of 20
+2.4. Metagenomic Analyses
+2.4.1. Sample Collection
+Luminal caecum contents were collected from randomly selected mice of each group.
+The gastrointestinal tract was removed and caecum was separated. The cecal content (~ 1 g)
+was placed individually into sterile tubes, thereafter immediately frozen in liquid nitrogen
+and stored in a freezer at −80 ◦C.
+2.4.2. DNA Extraction
+Cecum content samples were collected on the 15th day of the experiment and were
+stored at −80 ◦C before homogenization in a SuperFastPrep-1 (MP Biomedicals, Irvine,
+CA, USA) at 5 m/s for 2 min and DNA was extracted with the Fast DNA SPIN Kit (MP
+Biomedicals, USA).
+2.4.3. 16S rRNA Gene Ampliﬁcation and Sequencing
+Sequences of the V3–V4 variable regions of 16S rRNA gene were analyzed by next-
+generation sequencing using the MiSeq system (Illumina, San Diego, CA, USA) in 2 × 300 bp
+mode. A 16S rRNA sequencing library was constructed according to the 16S Metagenomics
+Sequencing Library Preparation Protocol [30]. Sequencing was performed at the Interdisci-
+plinary Center of Shared Facilities, Kazan Federal University (Kazan, Republic of Tatarstan,
+Russia) [31].
+2.4.4. Quantitative Analysis of Microbiome Composition
+Reads were processed and analyzed with QIIME software version 1.9.1 (University
+of Colorado, Boulder, CO, USA) (http://qiime.org/ accessed on 27 June 2021) [32]. Af-
+ter quality ﬁltering, chimera removal, and rarefaction steps, sequences were clustered
+into operational taxonomic units (OTUs) at a 97% sequence similarity cutoff. The latest
+GreenGenes database version 13.8 [33] was used.
+To characterize the richness and evenness of the bacterial community, we calculated
+phylogenetic distance metric (PD_whole_tree), Chao1, Shannon, and Simpson indices.
+Similarities in bacterial compositions of samples were evaluated using the beta diversity
+characteristics, and both weighted and unweighted Unifrac were calculated on QIIME
+software (University of Colorado, Boulder, CO, USA) and further visualized by PCoA.
+2.5. Behavior Tests
+2.5.1. Open Field Test
+Locomotor activity and the anxiety level were analyzed in the open ﬁeld, consisting
+in this case of a round arena of 60 cm diameter divided into 36 squares of 10 cm × 10 cm
+(Open Science, Moscow, Russia). The animal’s behavior was recorded for 3 min with a
+video system and analyzed later by an independent investigator. The following parameters
+were tracked: horizontal and vertical activity, head dips, grooming, latency to leave the
+center of the open ﬁeld, defecation score [34]. The open ﬁeld was cleaned with 70% ethyl
+alcohol between trials.
+Additionally, we evaluated the dynamics of the anxiety-phobic state of mice during
+the period of injections in the open ﬁeld assessing the reaction of an animal to a slowly
+approaching hand of the experimenter—“Integral indicator of anxiety” (IIA) [35]. The
+reaction of the mouse was assessed according the following score: 0—no reaction; 1—
+freezing, moving back, vocalization, dropping ears; reactions disappear when the hand is
+removed; 2—the reaction remains after the removal of the hand. The test was repeated 3
+times and the average result of three approaches was taken. A larger score corresponds to
+a higher anxiety-phobic level.
+2.5.2. The Rotarod Test
+Motor coordination was assessed using Rotarod (Neurobotix, Moscow, Russia) with a
+rotation speed of 5 cm/s. Each mouse was subjected to three test sessions separated by
+=== PAGE 5 ===
+Life 2021, 11, 764
+5 of 20
+20–30 min breaks. The time to fall off from the rotating rod was measured and the best
+result was recorded [36].
+2.5.3. Paw Grip Endurance Test (PaGE)
+Muscle endurance was assessed by the PaGE where the animal was placed on a wire
+grid, which was turned upside down over the housing cage [37]. The best time spent on
+the grid before falling from the three trials was used for analysis.
+2.5.4. Light–Dark Box Test
+Anxiety level was assessed by the time spent in the light chamber and the number
+of transitions between the compartments of the light–dark box (Shelter, Open Science,
+Moscow, Russia) [38]. The animal was allowed to investigate the light–dark box for
+3 min. Rodents prefer the dark area but strive to explore new surroundings at the same
+time. Therefore, this apparatus creates a conﬂicting situation which results in anxiety-like
+symptoms.
+2.5.5. The New Object Recognition Test (NOR)
+The new object recognition test was used to analyze the nonspatial memory of rodents,
+which is based on the natural tendency of animals to explore new objects and does not
+require external motivation, reward or punishment [39,40]. The test consists of two 15 min
+sessions conducted in a home cage. The ﬁrst session was carried out to test how the mouse
+adapts and memorizes two identical objects (plastic cubes) placed in opposite corners of the
+cage. After 15 min, the mouse was removed, one of the familiar objects was replaced with
+an unfamiliar one (a metal ball). During the second 15 min session, the time (in seconds)
+spent on the study of new and familiar objects was recorded. The ratio b/a, where “b”
+is the total exploration time of the novel object and “a” the total exploration time of the
+familiar object, was evaluated as NOR score.
+2.5.6. T Maze
+Spatial working memory was assessed in a spontaneous alternation task using a T
+maze [41] equipped with a video-tracking system (Open Science, Moscow, Russia). Initially,
+the mouse was allowed to explore the right or left goal arm for 3 min. After the mouse
+entered into the one of the arms of the maze it was closed for 30 s and then was placed at
+the starting point (the arm at the bottom of the “T”) before repeating the run. “Alternation”
+was considered if the mouse entered the opposite arm as compared to the previous run.
+Each mouse underwent 3 trials separated by 10 min breaks. Alternation in each trial was
+counted as 33.3% and in the case of selection of the opposite arm in three trials the mouse
+scored 99.9%.
+2.5.7. Von Frey Test
+A series of calibrated ﬁlaments with strength ranging from 0.008 to 0.6 g of target
+force, corresponding to 2.53 to 18.4 g/mm2 pressure (Ugo Basile, Gemonio, Italy) were
+used in von Frey tests. In this test, mice were placed individually in small cages with
+a mesh ﬂoor and allowed to acclimatize for 1 h until major grooming and exploration
+activities ceased. The “ascending stimulus” method was used to estimate the mechanical
+withdrawal threshold as previously described [42,43]. The von Frey ﬁlaments were applied
+perpendicularly to the plantar surface of the hind paw in an ascending mode with an
+interval of 10 s between each ﬁlament. A response was considered positive if the animal
+exhibited any nociceptive behaviors, including brisk paw withdrawal, licking, or shaking
+of the paw, either during application of the stimulus or immediately after the ﬁlament
+was removed. The ﬁrst ﬁlament that evoked at least one response was assigned as the
+mechanical withdrawal threshold.
+=== PAGE 6 ===
+Life 2021, 11, 764
+6 of 20
+2.5.8. Visceral Sensitivity
+Mice colon sensitivity was assessed by measuring the threshold intensity of the
+abdominal withdrawal reﬂex (AWR) arising in response to colorectal distention in 40–
+45 days old mice [44]. The distention was applied using 4F-arterial embolectomy catheter
+(Edwards Lifesciences, Irvine, CA, USA). Measurements of AWR levels were carried out
+30 min after wakefulness and adaptation of the animal and consisted of visual observation
+of reaction to rapid balloon distension for 20 s in ascending order (0.1, 0.25, 0.35, 0.5 and
+0.65). The animal’s response to colon dilation was repeated three times with an interval
+of 30 s and was assessed on the AWR scale: 0, no behavioral response; 1, brief movement
+of the head, followed by immobility; 2, contraction of abdominal muscles; 3, lifting the
+abdomen; 4, body ﬂexion and pelvic lift [45,46].
+2.6. Lipid Peroxidation and the Activity of Glutathione Peroxidases
+The brain tissues were homogenized in buffer solution (0.15 M NaCl with phosphate
+buffer, ratio 1:10) and frozen.
+Malondialdehyde (MDA) was measured spectrophotometrically according to the
+method described by Ohkawa et al. (1979) [47]. Trichloroacetic acid at a concentration
+of 20% and 0.03 M 2-thiobarbituric acid was added to homogenates of brain tissue at a
+ratio of 2:2:1. The mixture was heated for 45 min at 95 ◦C and centrifuged for 10 min at
+10,000 g. The absorbance of the supernatant was registered at 532 nm by spectrophotometry
+(PE-5300VI, ECOHIM, Moscow, Russia). MDA levels were expressed as µg/g of tissues.
+The antioxidant potential was determined by measuring the activity of glutathione
+peroxidases (GPx) using tert-butyl hydroperoxide as a substrate according to the method
+described by Razygraev et al. (2018) [48].
+Glutathione solution was mixed with brain homogenate at a ratio of 1:1; then the
+mixture was divided into two tubes (test and control) and incubated for 5 min. Tert-butyl
+hydroperoxide solution (5 µM, 0.02 mL) was added to the test tube and incubated for
+10 min at 20 ◦C. After 0.2 mL of cold 10% trichloroacetic acid was added into the test and
+control tubes, samples were centrifuged for 15 min at 10,000 g. A total of 0.1 mL of the
+supernatant from the control and test tubes was transferred into chemical tubes, and 2 mL
+of phosphate buffer (pH 8.0) and 0.05 mL of Ellman’s reagent were added and mixed. The
+absorbance of the control and test samples was measured at 412 nm by spectrophotometry
+(PE-5300VI, ECOHIM, Russia). GPx activity was expressed as µg/g of tissues per min.
+2.7. Statistical Analysis
+Normality of the sample data was evaluated with the Shapiro–Wilk test (sample
+size less than 25) for equal variances using F-test Origin Pro software (OriginLab Corp,
+Northampton, MA, USA). Data are expressed as mean ± SEM. Statistical signiﬁcance
+between medians was calculated using nonparametric ANOVA Kruskal–Wallis test and
+Mann–Whitney test in Origin Pro 2015 (OriginLab Corp, USA). Differences were considered
+as statistically signiﬁcant at p < 0.05; n indicates the number of animals.
+3. Results
+3.1. Weight Gain and Mortality
+The analysis of animal survival during experiments showed the highest mortality rate
+in AB group of mice (17%, Figure 2A), whereas the control and AB + LB group had a low
+mortality rate (7% and 4%, respectively).
+=== PAGE 7 ===
+Life 2021, 11, 764
+7 of 20
+Figure 2. Mortality and weight gain of the mice during administration of antibiotics and lactobacilli treatment. (A) Mortality
+(grey sector) in control, AB and AB + LB groups. (B) The weight gain before (unshaded boxes) and after two weeks treatment
+(shaded boxes) in the control (white); AB (dark grey); AB + LB (light grey) groups. Boxes—SEM, black line—median, the
+circle inside—mean value, whiskers—5–95 percentiles of dates. * p < 0.05 compared to the initial values, # p < 0.05 compared
+to the control group.
+Moreover, injection of antibiotics results in a lower weight gain of mice (20.6 ± 0.5 g,
+n = 21) compared to control and AB + LB groups (23.1 ± 0.6 g, n = 23 and 22.9 ± 0.5 g,
+n = 24, correspondingly, Figure 2B).
+3.2. Modulation of Gut Microbiota by Antibiotics and Lactobacilli
+To examine the effects of antibiotics and lactobacilli on the gut microbiota, the bacterial
+community from cecum samples of each experimental group was analyzed by the con-
+ventional culture method and 16S rRNA-based sequencing approach. The alpha-diversity
+analysis revealed a decreased species richness and evenness in antibiotic-treated mice
+compared to the control group, but lactobacilli administration alleviated these changes in
+microbiota content (Figure 3).
+The cecal microbiomes of the mice were predominantly composed of Firmicutes and
+Bacteroidetes, followed by Proteobacteria and Actinobacteria. The treatment with broad-
+spectrum antibiotics drastically reduced the Firmicutes/Bacteroidetes (F/B) ratio, which
+is widely accepted to be an indicator of dysbiosis [49]. Furthermore, in the AB group
+we detected the increased abundance of Proteobacteria and Verrucomicrobia phyla, which
+are also believed to contribute to dysbiosis [50,51]. The addition of probiotic lactobacilli
+resulted in the restoration of bacterial phyla content in the gut microbiome (Figure 4A).
+The families Bacteroidaceae (phylum Bacteroidetes), Lachnospiraceae, Ruminococcaceae (phylum
+Firmicutes), Desulfovibrionaceae (phylum Proteobacteria), and Verrucomicrobiaceae (phylum
+Verrucomicrobia) showed similar patterns of population shifts in the family level community
+analysis as compared with phylum level analysis. When analyzed at the genus level,
+the most frequently detected taxa in all the samples were Lactobacillus, L-Ruminococcus
+(Ruminococcus genus assigned to the Lachnospiraceae family), and Bacteroides, along with
+unclassiﬁed members of the order Clostridiales and the family Bacteroidales S24-7 (Figure 4B).
+Surprisingly, we found a signiﬁcant increase in the population of Lactobacillus in both
+experimental groups as compared to the control. The AB + LB group showed an increase
+in the abundance of the genus Oscillospira and a decrease in the abundance of the genera
+Blautia and Dorea as compared with the control or AB group, while the population of
+unclassiﬁed members of the family Lachnospiraceae signiﬁcantly decreased only in the
+AB group as compared to the other two groups. Additionally, the AB group was largely
+enriched in the genus Akkermansia, whereas in the AB + LB group it was almost absent.
+=== PAGE 8 ===
+Life 2021, 11, 764
+8 of 20
+Figure 3. Alpha-diversity box plots. Effects of the broad-spectrum antibiotics alone (AB) and in combination with two
+Lactobacillus strains (AB + LB) on bacterial diversity and richness measures in cecal contents of mice on conclusion of
+experiments; including phylogenetic diversity (A), Chao1 (B), Shannon (C) and Simpson (D) indices, and number of
+observed bacterial species (E). n = 3 per group.
+Figure 4. Alterations of cecal microbiota in mice treated with the broad-spectrum antibiotics alone (AB) and in combination
+with two Lactobacillus strains (AB + LB) as compared to the control (Control) group (n = 3 per group). (A) Average phylum
+distribution. (B) The most abundant taxa at the family level.
+=== PAGE 9 ===
+Life 2021, 11, 764
+9 of 20
+We also compared the gut microbiota proﬁles obtained by 16S rDNA gene sequencing
+with those obtained using culture methods (Table 1). As a result, we found discrepancies
+in the abundance of certain groups of bacteria, depending on the method used. Thus,
+in contrast to the results of 16S rRNA gene sequencing, increase in the population of
+lactic acid bacteria (LAB) (order Lactobacillales) and more speciﬁcally lactobacilli (genus
+Lactobacillus) was not detected by culture method in AB and AB + LB groups as compared
+to the control. Moreover, the AB group showed a decreased number of lactobacilli, which
+perhaps resulted from the prevalence of strictly anaerobic Lactobacillus spp. that could
+not be detected by the culture method. Especially drastic discrepancies were obtained
+by two approaches in regard to the population of Enterobacteriaceae. According to the
+metagenomic studies of 16S rRNA, none of the tested groups had enterobacteria in cecum
+samples. In contrast, the culture-based technique revealed signiﬁcant differences in the
+family Enterobacteriaceae between tested groups. Thus, the control group was enriched in
+lactose-positive enterobacteria, while in AB and AB + LB groups we detected the abundance
+of lactose-negative enterobacteria, which may indicate a dysbiotic condition in the gut.
+These controversial results of culture-independent genomic and culture approaches may
+be attributed to the different kinds of samples used for these analyses. In this work we
+used metagenomic studies of the 16S rRNA gene for the cecum content samples, while the
+culture method was applied for fecal samples. When fecal samples of each experimental
+group were analyzed by the 16S rRNA-based sequencing approach we indeed revealed
+enterobacteria, which increased in the control group (5.48%) and signiﬁcantly decreased
+in AB and AB + LB groups (0.27% and 0.08%, respectively) (unpublished data). Due to
+known limitations [52], genera of the family Enterobacteriaceae with different potential to
+ferment lactose cannot be differentiated by the genomic approach.
+Table 1. The quantitative content of bacteria (lg CFU/g) in the feces of mice assessed by culture
+method.
+Control
+AB
+AB + LB
+Total bacterial growth
+Input data
+15.1 ± 0.1
+15.6 ± 0.1
+15.4 ± 0.1
+1 week
+15.1 ± 0.1
+15.6 ± 0.1
+15.0 ± 0.1
+2 weeks
+15.2 ± 0.1
+15.3 ± 0.1
+15.8 ± 0.1
+Lactic acid bacteria
+Input data
+15.1 ± 0.1
+13.4 ± 0.2
+13.5 ± 0.2
+1 week
+15.1 ± 0.2
+15.2 ± 0.3
+15.4 ± 0.1
+2 weeks
+15.7 ± 0.1
+15.6 ± 0.1
+15.6 ± 0.1
+Lactobacillus spp.
+Input data
+15.1 ± 0.1
+15.7 ± 0.1
+15.6 ± 0.1
+1 week
+15.1 ± 0.1
+15.3 ± 0.1
+15.0 ± 0.1
+2 weeks
+15.8 ± 0.0
+15.4 ± 0.1
+15.7 ± 0.1
+Lactose-positive Enterobacteriaceae
+Input data
+14.6 ± 0.1
+14.0 ± 0.2
+13.6 ± 0.3
+1 week
+15.4 ± 0.1
+14.3 ± 0.3
+14.9 ± 0.1
+2 weeks
+15.0 ± 0.0
+0.0 ± 0.0
+0.0 ± 0.0
+Lactose-negative Enterobacteriaceae
+Input data
+14.2 ± 0.2
+14.5 ± 0.1
+14.4 ± 0.1
+1 week
+13.4 ± 0.1
+15.7 ± 0.1
+14.1 ± 0.1
+2 weeks
+0.0 ± 0.0
+15.1 ± 0.1
+15.6 ± 0.1
+Data are shown as mean ± SD.
+3.3. Behavioral Activity Measured in the Open Field Test
+The initial values of locomotor and exploratory activities and anxiety in the open
+ﬁeld were not different in all three groups before the injections and did not change in the
+control and AB + LB groups after two weeks of injections (Table 2). Injections of antibiotics
+elevated the number of crossed squares from 128.0 ± 12.4 to 163.5 ± 10.4 in the AB group
+=== PAGE 10 ===
+Life 2021, 11, 764
+10 of 20
+(n = 21, p < 0.05, Figure 5A, Table 2) without changes in the control (123.2 ± 7.2, n = 23) and
+AB + LB groups (120.4 ± 8.3, n = 24, Figure 5A, Table 2). The number of rearing (vertical
+activity) in two weeks of injections of antibiotics was signiﬁcantly lower in the AB mice
+(10.9 ± 1.7, n = 21, p < 0.05) compared to the control (17.8 ± 1.7, n = 23, p < 0.05) and AB +
+LB groups (16.3 ± 2.1, n = 24, Figure 5B, Table 2).
+Table 2. Indicators obtained in behavioral tests before and after treatment in control, AB and AB + LB groups.
+Parameters
+Before
+Injections
+After
+Injections
+Before
+Injections
+After
+Injections
+Before
+Injections
+After
+Injections
+Control Group
+n = 25
+Control Group
+n = 23
+AB Group
+n = 25
+AB Group
+n = 21
+AB + LB Group
+n = 25
+AB + LB Group
+n = 24
+Test Open ﬁeld
+Crossed squares, number
+130.5 ± 13.9
+123.2 ± 7.2
+128.0 ± 12.4
+163.5 ± 10.4 &*
+128.5 ± 10.0
+120.4 ± 8.3 #
+Rearing, number
+13.4 ± 1.8
+17.8 ± 1.7 &
+13.5 ± 2.5
+10.9 ± 1.7 &*
+12.9 ± 2.2
+16.3 ± 2.1 &#
+Head dips, number
+4.1 ± 0.9
+7.2 ± 0.8 &
+5.9 ± 0.5
+4.8 ± 0.7 *
+4.4 ± 0.7
+6.8 ± 0.6 &#
+Grooming act, number
+1.0 ± 0.2
+1.0 ± 0.2
+0.9 ± 0.2
+2.19 ± 0.4 &*
+1.1 ± 0.2
+1.1 ± 0.3 #
+Defecation act, number
+0.9 ± 0.4
+0.8 ± 0.2
+0.9 ± 0.2
+1.4 ± 0.3 &*
+0.9 ± 0.3
+0.8 ± 0.2 #
+Latency to exit from central
+zone, s
+4.3 ± 0.4
+5.3 ± 0.7
+4.3 ± 0.3
+2.5 ± 0.3 &*
+3.6 ± 0.4
+4.1 ± 0.5 #
+Rotarod test
+Latency to falls, s
+80.1 ± 15.4
+124.2 ± 9.7 &
+82.6 ± 7.9
+78.6 ± 12.1 *
+82.8 ± 14.5
+111.7±11.0 &#
+Paw Grip Endurance
+Time to spent on the grip, s
+80.9 ± 11.9
+73.7 ± 5.7
+80.0 ± 12.5
+45.1 ± 5.5 &*
+80.9 ± 12.2
+78.6 ± 6.3 #
+T maze
+Alternation, %
+68.0 ± 5.4
+77.4 ± 6.3
+73.3 ± 6.1
+52.8 ± 7.1 &*
+73.2 ± 4.8
+78.7 ± 6.4 #
+Novel Object Recognition
+Time index
+2.1 ± 0.2
+2.0 ± 0.2
+2.1 ± 0.9
+1.2 ± 0.1 &*
+1.9 ± 0.3
+1.7 ± 0.1 #
+& p < 0.05 compared to initial values, * p < 0.05 compared to the control group, # p < 0.05 compared to the AB group.
+Figure 5. Locomotor and exploratory activity and anxiety of mice with administration of antibiotics and lactobacilli
+treatment in the open ﬁeld. Horizontal activity (A), rearings (B), exploratory activity (C), grooming (D), latency to exit from
+the central zone (E) and defecation score (F) of mice from the control (white columns); AB (grey columns); AB + LB (light
+grey columns) groups. Data are expressed as mean ± SEM. * p < 0.05 compared to the control group, # p < 0.05 compared to
+the AB group.
+=== PAGE 11 ===
+Life 2021, 11, 764
+11 of 20
+The number of head dips (exploratory activity) decreased from 5.9 ± 0.5 (n = 25) to
+4.8 ± 0.7 in the AB group (n = 21, p < 0.05, Table 2) and was lower compared to the control
+and AB + LB groups (7.2 ± 0.8 and 6.8 ± 0.6, n = 23 and n =2 4, respectively, Figure 5C,
+Table 2).
+In the AB group grooming behavior and defecation score were higher (Figure 5D,F,
+Table 2), whereas the time spent in the center of the open ﬁeld was lower compared to the
+control and AB + LB groups, indicating higher anxiety (Figure 5E, Table 2).
+3.4. Lactobacilli Treatments Decreased the Anxiety Level of Mice with Administration
+of Antibiotics
+The dynamics of the anxiety-phobic state before and during injections were measured
+using the “Integral indicator of anxiety” (IIA) test (Figure 6). The initial value of IIA was
+not different in all groups: 0.20 ± 0.08 in control, 0.19 ± 0.08 in AB, and 0.21 ± 0.96 in
+AB + LB groups. After the ﬁrst injection a local increase in IIA was shown in all groups
+(Figure 6A), which may be associated with a novel annoying factor. Further, IIA decreased
+in the control and AB + LB groups indicating habituation of mice to injections. At the
+same time IIA consistently increased in mice of the AB group and was signiﬁcantly higher
+compared to the control and AB + LB groups by the 10th day of injection (Figure 6 A). Mice
+from the AB group demonstrated a high anxiety level and aggressive behavior by the 14th
+day of experimentation.
+Figure 6. The anxiety level of mice with administration of antibiotics and treatment with lactobacilli. (A) Integral anxiety
+value of mice from control (white circles), AB (dark grey circle) and AB + LB (light grey circle) groups before (0) and during
+injections of antibiotics for 14 days. (B,C) Time spent in the light box and number of transitions between the chambers of
+mice from the control (white columns); AB (grey columns); AB + LB (light grey columns) groups. Data are expressed as
+mean ± SEM. * p < 0.05 compared to the control group.
+The time spent in the light chamber did not change in the control group before and
+after injections and was 75.3 ± 11.7 and 70.2 ± 9.8 s (n = 23, p > 0.05), respectively. In
+the AB group this parameter decreased from 73.0 ± 8.1 to 40.8 ± 10.5 s (n = 21; p < 0.05,
+Figure 6B) and was signiﬁcantly lower compared to the control and AB + LB groups. In
+AB + LB the time spent in the light compartment did not change before and after injections
+(77.7 ± 7.8 and 60.6 ± 10.7 s, respectively, n = 24, p > 0.05) (Figure 6B). No changes in the
+number of transitions between the light and dark chambers were observed in all groups
+(Figure 6C).
+3.5. Lactobacilli Increases Muscle Endurance and Motor Coordination of Mice with
+Antibiotic Treatment
+In Rotarod tests two weeks after injections mice from the AB group demonstrated a
+shorter latency to fall from the rotating rod (78.6 ± 12.1 s, n = 21, p < 0.05, Table 2) compared
+to the control group (124.2 ± 9.7 s, n = 23) and AB + LB group (111.7 ± 11.0 s, n = 24)
+(Figure 7A, Table 2).
+=== PAGE 12 ===
+Life 2021, 11, 764
+12 of 20
+Figure 7. Motor coordination and muscle strength of mice after administration of antibiotics and
+treatment with lactobacilli. Latency to fall in Rotarod test (A) and the time spent on the grip (before
+falling) in paw grip endurance test (B) of mice from the control (white columns); AB (grey columns);
+AB + LB (light grey columns) groups. Data are expressed as mean ± SEM. * p < 0.05 compared to the
+control group, # p < 0.05 compared to the AB group.
+In the paw grip endurance (PaGE) test control mice were able to stay on the grid for
+73.7 ± 5.7 s (n = 23, Figure 7B, Table 2). In the AB group this time was lower compared
+to the control group (45.1 ± 5.5 s; n = 21, p < 0.05, Table 2). In the AB + LB group this
+parameter was not different from the control (78.6 ± 6.3 s; n = 24, Figure 7B, Table 2).
+3.6. Lactobacilli Treatment Improved the Cognitive Functions of Mice after
+Antibiotic Administration
+In the T maze test the average percentage of alternation in the control group was
+77.4 ± 6.3%, n = 23 (Figure 8A, Table 2). Mice from the AB group showed less alternations
+(52.8 ± 7.1% (n = 21, p < 0.05)) and results obtained from the AB + LB group were not
+different from the control group (78.7 ± 6.4%, n = 24, Figure 8A, Table 2).
+Figure 8. Cognitive dysfunctions and visceral nociception of mice treated with antibiotics and lactobacilli. Percentage of
+alternation in the T maze (A), novel object recognition (NOR) score (B) and mechanical withdrawal threshold (C) of mice
+from control (white columns); AB (grey columns); AB + LB (light grey columns) groups. Data are expressed as mean ± SEM.
+* p < 0.05 compared to the control group, # p < 0.05 compared to the AB group.
+In the novel object recognition (NOR) test the ratio of the exploration time of a novel
+object to the time exploration of the familiar object was lower in antibiotic-treated mice
+(1.2 ± 0.1, n = 21, p < 0.05) compared to the control (2.0 ± 0.2, n = 23) and the AB + LB
+groups (1.7 ± 0.1, n = 24, Figure 8B).
+3.7. Mechanical Sensitivity and Visceral Nociception
+Using von Frey ﬁlaments, we have shown that the mechanical withdrawal threshold
+did not signiﬁcantly change in animals in all groups (Figure 8C).
+=== PAGE 13 ===
+Life 2021, 11, 764
+13 of 20
+Analysis of visceral sensitivity demonstrated that AWR values at the balloon volumes
+of 0.35 mL and 0.5 mL in the AB group were signiﬁcantly higher compared to the control
+and AB + LB groups (Table 3), indicating increased visceral nociceptive reaction in mice
+with antibiotics injections.
+Table 3. Abdominal withdrawal reﬂex scores for colon distention.
+Group
+n
+L
+0.1
+0.25
+0.35
+0.5
+0.65
+Control
+10
+0.29 ± 0.11
+0.85 ± 0.15
+1.77 ± 0.18
+2.8 ± 0.09
+3.68 ± 0.04
+AB
+8
+0.5 ± 0.07
+1.33 ± 0.11
+2.67 ± 0.21 *
+3.51 ± 0.22 *
+3.83 ± 0.16
+AB + LB
+12
+0.33 ± 0.11
+0.83 ± 0.16
+1.83 ± 0.22 #
+2.91 ± 0.12 #
+3.67 ± 0.08
+* p < 0.05 compared to the control group, # p < 0.05 compared to the AB group.
+3.8. The Level of Oxidative Stress in the Brain and Muscle Tissues of Mice after Administration of
+Antibiotics and Lactobacilli
+In order to estimate the level of the oxidative stress in mice after antibiotic administra-
+tion, the level of MDA and the activity of GPx were measured in brain and muscle tissues
+of mice from the control, AB and AB + LB groups.
+The MDA level increased in the AB group in muscle and brain, which indicates
+a higher production of reactive oxygen species (ROS) in mice with antibiotic therapy
+(Figure 9A). In mice of the AB + LB group the MDA level was signiﬁcantly lower and did
+not differ from the control group (Figure 9A). Furthermore, we analyzed the concentration
+of glutathione and the enzymatic activities of GPx in brain and muscle tissues. We found
+that the concentration of glutathione decreased in the AB group animals and lactobacillus
+treatment restored its concentration to control values in both tissues (Figure 9B). The
+activity of GPx was lower in the muscle, but not in the brain of mice from the AB group
+and lactobacillus treatment restored its activity to control values (Figure 9C).
+Figure 9. The level of oxidative stress in the brain and skeletal muscle tissue of mice after administration of antibiotics and
+lactobacilli. MDA level (A), total glutathione (B), and activity of glutathione peroxidase (C) in muscle and brain tissue
+of mice from the control (white columns); AB (grey columns); AB + LB (light grey columns) groups. Boxes—SEM, black
+line—median, the circle inside—mean value, whiskers—5–95 percentiles of dates. * p < 0.05 compared to the control group,
+# p < 0.05 compared to the AB group.
+=== PAGE 14 ===
+Life 2021, 11, 764
+14 of 20
+4. Discussion
+The gut microbiota plays a critical role in maintaining the function not only of the
+gastrointestinal tract but also in the health of the host in general [2,53,54]. An increasing
+amount of data demonstrate the close relationship between microbiota and brain mediated
+through the nervous system as well as through the endocrine, immune and metabolic sys-
+tem bidirectionally [26,53]. This bidirectional communication between brain and gut is re-
+ferred to as the “brain-gut axis”. Although several studies pointed at behavioral alterations
+in rodents after antibiotic treatment, the results were not consistent and were dependent on
+the type of antibiotic, administration mode and/or age of animals [24,26,28,55,56]. It was
+also shown that probiotics can improve behavioral changes of animals treated with antibi-
+otics; however, in most of the studies probiotics were used after antibiotic administration
+and only partially reversed their negative consequences [24–26].
+In our study we used wide spectrum antibiotics to induce gut dysbiosis and simulta-
+neous treatment with probiotics aimed to prevent the emerging alterations. Administration
+of antibiotics in our study was followed by the depletion of the bacterial taxa composi-
+tion, as well as an imbalance in bacterial communities [57–59]. At the same time the total
+number of microorganisms may even increase, due to the active reproduction of faculta-
+tive anaerobes of the Proteobacteria group [59,60]. The 2-week broad-spectrum antibiotic
+treatment caused a gut dysbiosis with speciﬁc changes in the cecal and fecal microbiota
+composition. Bacterial diversity and species evenness were decreased in antibiotic-treated
+animals, in agreement with various authors [60–62]. Additionally, this dysbiotic state
+was characterized by the reduction of the Firmicutes/Bacteroidetes (F/B) ratio and increases
+in Proteobacteria and Verrucomicrobia phyla. Although theses phyla constitute the main
+bulk of healthy intestinal microbiota [50], similar changes in their relative abundance
+have been implicated in various pathophysiological states [49–51,63,64]. Culture method
+substitution of lactose-positive by lactose-negative Enterobacteriaceae in the feces of the mice
+also revealed the dysbiotic state in the gut. Except for the latter, administration of two
+probiotic lactobacilli strains (L. rhamnosus B-8238 and L. plantarum 8PA3) under antibiotic
+treatment conditions resulted in alleviation of the dysbiotic changes in gut microbiota. We
+expected the lactobacilli administration group to show higher abundance of Lactobacillus
+spp. compared with the other groups. However, in our study cecum content samples and
+feces of all three groups were similarly enriched in Lactobacillus spp. This contrasts with
+other studies [26,65] that indicated that antibiotics alter the bacterial community, decreasing
+beneﬁcial bacterial genera such as Lactobacillus and Biﬁdobacterium. It should be noted that
+antibiotic treatment may favor the expansion of antibiotic-resistant bacterial groups. Hence,
+even similar antibiotic treatment might cause different microbial changes depending upon
+the doses administered, the basal microbial composition or the environmental conditions.
+Screening of antibiotic resistance indeed revealed a vast incidence of multidrug resistance
+among lactobacilli [66,67]. Our data suggest that neuroprotective and antioxidant effects of
+probiotic administration under conditions of antibiotic-induced dysbiosis are caused by
+the changes in gut homeostasis rather than an increase in the total amount of lactobacilli.
+In our study’s antibiotic administration was started in adolescent mice; therefore, we
+could observe the weight gain in mice from the control group, whereas mice from the AB
+group showed lower weight gain due to gut dysbiosis. At the same time treatment with
+Lactobacilli reversed the weight gain to the control level. Moreover, the mortality of mice
+from the AB group was higher compared to the control and AB + LB groups. Intestinal
+microbial communities provide intestinal integrity and absorption of nutrients and perform
+metabolic and endocrine functions, such as fat storage and/or maintenance of a certain
+level of leptin and insulin [68]. Moreover, gut microbiota metabolites such as short chain
+fatty acids (SCFA) and bile acids are important in supporting immune homeostasis both
+within the gut and all over the body [69]. Dysbiosis due to antibiotic treatment results in
+increased intestinal permeability followed by chronic systemic inﬂammation and elevated
+expression of pro-inﬂammatory cytokines [25,70,71]. At the same time probiotic treatment
+protects the integrity of the intestinal barrier, reducing the production of pro-inﬂammatory
+=== PAGE 15 ===
+Life 2021, 11, 764
+15 of 20
+cytokins, decreasing myeloperoxidase activity, stabilizing immunological homeostasis and
+thus reducing the risk of infections and chronic inﬂammatory reactions [20,21,25,71,72].
+Antibiotic injections in our study increased the anxiety level observed in the open
+ﬁeld test where mice exhibited a higher level of horizontal activity and grooming, and
+spent less time in the central zone. These ﬁndings were supported by the light–dark test
+where mice from the AB group spent less time in the light box. Moreover, we tracked the
+changes in anxiety during two weeks of injections and found that aggressive behavior
+increased in mice from the AB group, whereas in control and Lactobacilli-treated groups
+the anxiety level diminished by the 14th day of the experiment. Another study showed that
+microbiota depletion can even reduce anxiety in mice; however, in that study behavioral
+tests were performed during long-term antibiotic treatment from P21 to P80 [27]. Similar to
+our ﬁnding, a signiﬁcant increase in anxiety-like behavior was shown in mice speciﬁcally
+treated with ampicillin during adolescence [56], and probiotics ameliorated anxiety and
+depressive-like behaviors of antibiotic-treated mice [26,53].
+The role of microbiota in supporting cognitive functions has attracted more and more
+attention in recent studies [2,6]. However, previous studies demonstrated ambiguous
+results. Antibiotic-induced gut dysbiosis in adult mice impaired novel object recognition,
+but not spatial memory analyzed in a Barnes maze [24,73]. Early-life dysbiosis did not
+affect cognitive performance in the Morris water maze [55]. In our study spatial memory
+was assessed using T maze tests, and mice from the AB group showed signiﬁcantly lower
+alternations. This ﬁnding is in agreement with recent work that revealed impairments
+of hippocampal-dependent spatial memory in the Morris tests of antibiotic-treated adult
+mice [26]. Additionally, in nonspatial memory tests assessed by the ability of a mouse to
+discriminate between the familiar and novel object, AB group performed worse, similar to
+previous studies independent from the period of antibiotic administration [27,56,73]. These
+changes were reversed by administration of probiotics during injections of antibiotics in
+our study, similar to previous observations [25,26,53].
+Administration of antibiotics in our study did not change mechanical sensitivity;
+however, it induced visceral nociception and this behavior was reversed by probiotic
+treatment. Similarly, antibiotic treatment during the early or late postnatal period did
+not change the thermal threshold in the hot plate test [24]; however, it induced visceral
+pain in adult mice which is a feature of irritable bowel syndrome (IBS) [26,46,55]. IBS is
+characterized by decreased microbiota diversity and altered proportion of bacterial groups
+producing SCFAs [46,74]. Probiotic consumption was shown to ameliorate the symptoms
+of IBS, including abdominal pain in clinical studies [75] and animal model studies [76],
+due to production of SCFAs and/or the inhibitory neurotransmitter γ-amino butyric acid
+(GABA) [77–80].
+Furthermore, we found a decrease in muscle endurance and lower motor coordination
+of mice after antibiotic administration. Previous studies demonstrated ambiguous data
+concerning the role of microbiota in skeletal muscle functions [24,81,82]. However, muscle
+fatigability was increased and treadmill endurance capacity was reduced in antibiotic-
+treated mice [81–83]. Our results support the hypothesis that gut bacteria are required
+for skeletal muscle function, affecting muscle metabolism and ﬁber phenotype and, con-
+sequently, exercise performance [82]. Notably, probiotic treatment completely reversed
+muscle weakness and motor discoordination in the Rotarod test. One of the possible
+explanations of positive probiotic action is the production of SCFAs, such as acetic acid,
+which was shown to recover treadmill endurance capacity and grip strength in mice with
+altered microbiota [81,83].
+Possible mechanisms of the behavioral alteration in dysbiosis include inﬂammation
+and stress response through activation of the hypothalamic–pituitary–adrenal axis [26,53].
+Antibiotic treatment was shown to reduce the BDNF (brain-derived neurotrophic factor)
+level in serum and its mRNA expression in the hippocampus, which along with changes in
+the level of several other hormones and neurotransmitters including oxytocin, vasopressin,
+acetylcholine, noradrenaline, and serotonergic precursor tryptophan, underlie cognitive
+=== PAGE 16 ===
+Life 2021, 11, 764
+16 of 20
+dysfunctions and anxiety [24,25,27,56,73]. Moreover, in mice with dysbiosis the sponta-
+neous discharge activity of hippocampal pyramidal neurons was highly depressed and the
+number of activated microglial cells in the hippocampus was increased [24].
+The role of oxidative stress was proposed as a factor which associates with cognitive
+dysfunctions, anxiety and impaired motor skills [84,85]. Recently, antibiotic-induced
+cognitive decline and hippocampal neuronal damage were shown to be associated with
+oxidative stress [25,54]. In our study we found that the level of lipid peroxidation in
+brain and skeletal muscle tissues was higher in the AB group, which can be explained by
+insufﬁciency of intracellular antioxidant compounds scavenging reactive oxygen species or
+decreased antioxidant enzyme activity [85].
+Indeed, we found that the concentration of the total glutathione level was lower
+both in brain and muscles, and the activity of glutathione peroxidase was signiﬁcantly
+decreased in skeletal muscles. At the same time probiotics reversed the level of MDA,
+GPx and glutathione to the control level, preventing the development of oxidative stress.
+Our data are supported by recent ﬁndings that probiotics decreased inﬂammation and
+oxidative stress not only in the gastrointestinal tract, but also in the brain of antibiotic-
+treated animals and moderately protect hippocampal neuronal damage, thus preventing
+memory decline [25,54,86].
+Probiotics can inﬂuence composition and diversity of microbiome and, thus, provoke
+positive behavioral and neurological changes. Yet, direct action of the probiotic strains
+on the nervous system cannot be excluded. Speciﬁc Lactobacillus strains are believed
+to be psychobiotics, that is they can modulate behavior, affect cognitive brain function,
+and inﬂuence learning and memory processes. The mechanisms involved in probiotic-
+dependent regulation of the neural processes include production of neurotransmitter,
+neuromodulators and antioxidants [27,87–89]. Moreover, probiotics were shown to change
+the expression of neurotransmitter receptors in the brain. Indeed, Lactobacillus-treated
+vagotomized animals exhibit altered patterns of GABA receptors, resistance to stress-
+induced anxiety and depression-related behavior [90]. Further analyses of experimental
+groups fed with lactobacilli without antibiotic treatment are still needed to validate these
+observations.
+There are several limitations of our study. First, in our model of dysbiosis we used
+intraperitoneal injections of broad-spectrum antibiotics for the depletion of gut micro-
+biota. This route of antibiotic administration can induce chronical stress, which we did
+not monitor by the biochemical measurements of hormones, such as corticosterone. To
+neutralize the effects of injections, however, mice from the control group also received
+injections of saline and we tracked the level of anxiety-phobic state in all groups during
+injections. Second, microbiota assessment was performed using a small number of animals
+per groups (n = 3) and different kinds of samples (cecum and fecal samples). However, it
+was sufﬁcient to demonstrate that antibiotic treatment caused dysbiosis in mice, but lacto-
+bacilli alleviated these changes and we used two different approaches—“culturing” and
+“sequencing”—which complement each other. More animals in groups are necessary to
+obtain detailed differences in microbiota content between groups. Third, we did not assess
+the plasma level of pro- and anti-inﬂammatory cytokines, which is an important aspect
+of the protective action of probiotic treatment. Therefore, future studies are necessary to
+identify the comprehensive mechanisms of microbiota effects on brain functioning.
+5. Conclusions
+Our study demonstrates that administration of broad-spectrum antibiotics in adoles-
+cent mice for two weeks resulted in higher mortality and lower weight gain and induced
+signiﬁcant changes in behavior of animals including decreased locomotor and exploratory
+activity, reduced muscle strength, visceral hypersensitivity, increased anxiety and impaired
+cognitive functions. These changes were accompanied by a decreased diversity of gut
+microbiota and an increase in pathogenic bacteria. Moreover, dysbiosis was associated
+with a higher level of oxidative stress found in brain and skeletal muscle tissues. At the
+=== PAGE 17 ===
+Life 2021, 11, 764
+17 of 20
+same time treatment with lactobacilli prevented the observed changes and improved not
+only microbiota content but also the behavioral alterations. Taken together probiotics have
+signiﬁcant preventive and therapeutic potential for restoring a disturbed microﬂora, but
+also for supporting cognitive functions, motor behavior and muscle strength as well as
+prevention of oxidative stress and visceral hypersensitivity.
+Author Contributions: Conceptualization, G.S., O.Y. and D.Y.; methodology, O.Y. and D.Y.; formal
+analysis, O.Y., D.Y., T.G.; investigation, A.A. (Alisa Arslanova), A.T., A.A. (Anastasia Alexandrova),
+V.N., I.S., D.K.; writing—original draft preparation, G.S., O.Y. and D.Y.; writing—review and editing,
+G.S., O.Y. and D.Y.; supervision, G.S.; project administration, O.Y.; funding acquisition, G.S. All
+authors have read and agreed to the published version of the manuscript.
+Funding: This research was supported by the subsidy allocated to Kazan Federal University for the
+state assignment No.0671-2020-0059 in the sphere of scientiﬁc activities, Russian Foundation for Basic
+Research and the Government of the Republic of Tatarstan No.18-44-160032 and Russian Foundation
+for Basic Research No.19-315-90084.
+Institutional Review Board Statement: The study was conducted according to the guidelines of the
+Declaration of Helsinki, and approved by the Local Ethical committee of Kazan Federal University
+(protocol №8 from 5 May 2015).
+Informed Consent Statement: Not applicable.
+Data Availability Statement: The data presented in this study are available on request from the
+corresponding author.
+Acknowledgments: The authors are grateful to Anton Hermann, for useful suggestions.
+Conﬂicts of Interest: The authors declare no conﬂict of interest.
+References
+1.
+Thursby, E.; Juge, N. Introduction to the human gut microbiota. Biochem. J. 2017, 474, 1823–1836. [CrossRef]
+2.
+Morais, L.H.; Schreiber, H.L.; Mazmanian, S.K. The gut microbiota–brain axis in behaviour and brain disorders. Nat. Rev.
+Microbiol. 2021, 19, 241–255. [CrossRef]
+3.
+Woting, A.; Blaut, M. The intestinal microbiota in metabolic disease. Nutrients 2016, 8, 202. [CrossRef]
+4.
+Castaner, O.; Goday, A.; Park, Y.M.; Lee, S.H.; Magkos, F.; Shiow, S.A.T.E.; Schröder, H. The gut microbiome proﬁle in obesity: A
+systematic review. Int. J. Endocrinol. 2018, 2018. [CrossRef]
+5.
+Pokrovskaya, E.V.; Shamkhalova, M.S.; Shestakova, M.V. The new views on the state of the gut microbiota in obesity and diabetes
+mellitus type 2. Review. Diabetes Mellit. 2019, 22, 253–262. [CrossRef]
+6.
+Gubert, C.; Kong, G.; Renoir, T.; Hannan, A.J. Exercise, diet and stress as modulators of gut microbiota: Implications for
+neurodegenerative diseases. Neurobiol. Dis. 2020, 134, 104621. [CrossRef] [PubMed]
+7.
+Cho, I.; Yamanishi, S.; Cox, L.; Methé, B.A.; Zavadil, J.; Li, K.; Gao, Z.; Mahana, D.; Raju, K.; Teitler, I.; et al. Antibiotics in early
+life alter the murine colonic microbiome and adiposity. Nature 2012, 488, 621–626. [CrossRef] [PubMed]
+8.
+Quigley, E.M.M. Microbiota-Brain-Gut Axis and Neurodegenerative Diseases. Curr. Neurol. Neurosci. Rep. 2017, 17, 94. [CrossRef]
+9.
+Moos, W.H.; Faller, D.V.; Harpp, D.N.; Kanara, I.; Pernokas, J.; Powers, W.R.; Steliou, K. Microbiota and Neurological Disorders:
+A Gut Feeling. Biores. Open Access 2016, 5, 137–145. [CrossRef] [PubMed]
+10.
+Dinan, T.G.; Cryan, J.F. Gut instincts: Microbiota as a key regulator of brain development, ageing and neurodegeneration. J.
+Physiol. 2017, 595, 489–503. [CrossRef]
+11.
+Spielman, L.J.; Gibson, D.L.; Klegeris, A. Unhealthy gut, unhealthy brain: The role of the intestinal microbiota in neurodegenera-
+tive diseases. Neurochem. Int. 2018, 120, 149–163. [CrossRef]
+12.
+Stefano, G.B.; Pilonis, N.; Ptacek, R.; Raboch, J.; Vnukova, M.; Kream, R.M. Gut, Microbiome, and Brain Regulatory Axis:
+Relevance to Neurodegenerative and Psychiatric Disorders. Cell. Mol. Neurobiol. 2018, 38, 1197–1206. [CrossRef] [PubMed]
+13.
+Keightley, P.C.; Koloski, N.A.; Talley, N.J. Pathways in gut-brain communication: Evidence for distinct gut-to-brain and brain-to-
+gut syndromes. Aust. N. Z. J. Psychiatry 2015, 49, 207–214. [CrossRef]
+14.
+Skolnick, S.D.; Greig, N.H. Microbes and Monoamines: Potential Neuropsychiatric Consequences of Dysbiosis. Trends Neurosci.
+2019, 42, 151–163. [CrossRef] [PubMed]
+15.
+Davidson, G.L.; Cooke, A.C.; Johnson, C.N.; Quinn, J.L. The gut microbiome as a driver of individual variation in cognition and
+functional behaviour. Philos. Trans. R. Soc. B Biol. Sci. 2018, 373. [CrossRef]
+16.
+Bruch, J.D. Intestinal infection associated with future onset of an anxiety disorder: Results of a nationally representative study.
+Brain Behav. Immun. 2016, 57, 222–226. [CrossRef]
+=== PAGE 18 ===
+Life 2021, 11, 764
+18 of 20
+17.
+Goehler, L.E.; Park, S.M.; Opitz, N.; Lyte, M.; Gaykema, R.P.A. Campylobacter jejuni infection increases anxiety-like behavior in
+the holeboard: Possible anatomical substrates for viscerosensory modulation of exploratory behavior. Brain Behav. Immun. 2008,
+22, 354–366. [CrossRef]
+18.
+Lyte, M.; Varcoe, J.J.; Bailey, M.T. Anxiogenic effect of subclinical bacterial infection in mice in the absence of overt immune
+activation. Physiol. Behav. 1998, 65, 63–68. [CrossRef]
+19.
+Vangay, P.; Ward, T.; Gerber, J.S.; Knights, D. Antibiotics, pediatric dysbiosis, and disease. Cell Host Microbe 2015, 17, 553–564.
+[CrossRef]
+20.
+Logan, A.C.; Jacka, F.N.; Prescott, S.L. Immune Deﬁciency and Dysregulation. Curr. Allergy Asthma Rep. 2016, 16, 13. [CrossRef]
+21.
+Johnson, C.C.; Ownby, D.R. Allergies and Asthma: Do Atopic Disorders Result from Inadequate Immune Homeostasis arising
+from Infant Gut Dysbiosis? Expert Rev. Clin. Immunol. 2016, 12, 379–388. [CrossRef]
+22.
+Barrett, E.; Ross, R.P.; O’Toole, P.W.; Fitzgerald, G.F.; Stanton, C. γ-Aminobutyric acid production by culturable bacteria from the
+human intestine. J. Appl. Microbiol. 2012, 113, 411–417. [CrossRef] [PubMed]
+23.
+Sarkar, A.; Lehto, S.M.; Harty, S.; Dinan, T.G.; Cryan, J.F.; Burnet, P.W.J. Psychobiotics and the Manipulation of Bacteria–Gut–Brain
+Signals. Trends Neurosci. 2016, 39, 763–781. [CrossRef]
+24.
+Guida, F.; Turco, F.; Iannotta, M.; De Gregorio, D.; Palumbo, I.; Sarnelli, G.; Furiano, A.; Napolitano, F.; Boccella, S.; Luongo, L.; et al.
+Antibiotic-induced microbiota perturbation causes gut endocannabinoidome changes, hippocampal neuroglial reorganization
+and depression in mice. Brain Behav. Immun. 2018, 67, 230–245. [CrossRef]
+25.
+Roy Sarkar, S.; Mitra Mazumder, P.; Banerjee, S. Probiotics protect against gut dysbiosis associated decline in learning and
+memory. J. Neuroimmunol. 2020, 348, 577390. [CrossRef]
+26.
+Wang, P.; Tu, K.; Cao, P.; Yang, Y.; Zhang, H.; Qiu, X.T.; Zhang, M.M.; Wu, X.J.; Yang, H.; Chen, T. Antibiotics-induced intestinal
+dysbacteriosis caused behavioral alternations and neuronal activation in different brain regions in mice. Mol. Brain 2021, 14, 49.
+[CrossRef]
+27.
+Desbonnet, L.; Clarke, G.; Traplin, A.; O’Sullivan, O.; Crispie, F.; Moloney, R.D.; Cotter, P.D.; Dinan, T.G.; Cryan, J.F. Gut
+microbiota depletion from early adolescence in mice: Implications for brain and behaviour. Brain Behav. Immun. 2015, 48, 165–173.
+[CrossRef]
+28.
+Yarullina, D.R.; Il’inskaya, O.N.; Aganov, A.V.; Silkin, N.I.; Zverev, D.G. Alternative pathways of nitric oxide formation in
+Lactobacilli: Evidence for nitric oxide synthase activity by EPR. Microbiology 2006, 75, 634–638. [CrossRef]
+29.
+De Man, J.C.; Rogosa, M.; Sharpe, M.E. A Medium for the Cultivation of Lactobacilli. J. Appl. Bacteriol. 1960, 23, 130–135.
+[CrossRef]
+30.
+16S Metagenomic Sequencing Library Preparation. Available online: https://emea.illumina.com/content/dam/illumina-
+support/documents/documentation/chemistry_documentation/16s/16s-metagenomic-library-prep-guide-15044223-b.pdf (ac-
+cessed on 21 June 2021).
+31.
+Watt, E.; Gemmell, M.R.; Berry, S.; Glaire, M.; Farquharson, F.; Louis, P.; Murray, G.I.; El-Omar, E.; Hold, G.L. Extending colonic
+mucosal microbiome analysis-assessment of colonic lavage as a proxy for endoscopic colonic biopsies. Microbiome 2016, 4, 61.
+[CrossRef] [PubMed]
+32.
+Caporaso, J.G.; Kuczynski, J.; Stombaugh, J.; Bittinger, K.; Bushman, F.D.; Costello, E.K.; Fierer, N.; Pẽa, A.G.; Goodrich, J.K.;
+Gordon, J.I.; et al. QIIME allows analysis of high-throughput community sequencing data. Nat. Methods 2010, 7, 335–336.
+[CrossRef] [PubMed]
+33.
+DeSantis, T.Z.; Hugenholtz, P.; Larsen, N.; Rojas, M.; Brodie, E.L.; Keller, K.; Huber, T.; Dalevi, D.; Hu, P.; Andersen, G.L.
+Greengenes, a chimera-checked 16S rRNA gene database and workbench compatible with ARB. Appl. Environ. Microbiol. 2006, 72,
+5069–5072. [CrossRef] [PubMed]
+34.
+De Paula Vieira, A.; de Passillé, A.M.; Weary, D.M. Effects of the early social environment on behavioral responses of dairy calves
+to novel events. J. Dairy Sci. 2012, 95, 5149–5155. [CrossRef]
+35.
+Rodina, V.I.; Krupina, N.A.; Kryzhanovskiˇı, G.N.; Oknina, N.B. Mnogoparametrovyˇı metod kompleksnoˇı otsenki trevozhno-
+fobicheskikh sostoianiˇı u krys. Zhurnal Vysshei Nervnoi Deiatelnosti im. Pavlova 1993, 43, 1006–1017.
+36.
+Karl, T.; Pabst, R.; Von Hörsten, S. Behavioral phenotyping of mice in pharmacological and toxicological research. Exp. Toxicol.
+Pathol. 2003, 55, 69–83. [CrossRef] [PubMed]
+37.
+Weydt, P.; Hong, S.Y.; Kliot, M.; Möller, T. Assessing disease onset and progression in the SOD1 mouse model of ALS. Neuroreport
+2003, 14, 1051–1054. [CrossRef]
+38.
+Bourin, M.; Hascoët, M. The mouse light/dark box test. Eur. J. Pharmacol. 2003, 463, 55–65. [CrossRef]
+39.
+Antunes, M.; Biala, G. The novel object recognition memory: Neurobiology, test procedure, and its modiﬁcations. Cogn. Process.
+2012, 13, 93–110. [CrossRef]
+40.
+Lueptow, L.M. Novel object recognition test for the investigation of learning and memory in mice. J. Vis. Exp. 2017, 2017, e55718.
+[CrossRef]
+41.
+Wenk, G.L. Assessment of Spatial Memory Using the T Maze. Curr. Protoc. Neurosci. 1998, 4, 8.5B.1–8.5A.7. [CrossRef] [PubMed]
+42.
+Gaifullina, A.S.; Lazniewska, J.; Gerasimova, E.V.; Burkhanova, G.F.; Rzhepetskyy, Y.; Tomin, A.; Rivas-Ramirez, P.; Huang,
+J.; Cmarko, L.; Zamponi, G.W.; et al. A potential role for T-type calcium channels in homocysteinemia-induced peripheral
+neuropathy. Pain 2019, 160, 2798–2810. [CrossRef]
+=== PAGE 19 ===
+Life 2021, 11, 764
+19 of 20
+43.
+Deuis, J.R.; Dvorakova, L.S.; Vetter, I. Methods used to evaluate pain behaviors in rodents. Front. Mol. Neurosci. 2017, 10, 284.
+[CrossRef] [PubMed]
+44.
+Chi, Y.; Liu, X.-G.; Wang, H.-H.; Li, J.-X.; Li, Y.-X. Effect of the 5-HT4 receptor and serotonin transporter on visceral hypersensitivity
+in rats. Braz. J. Med. Biol. Res. 2012, 45, 948–954. [CrossRef]
+45.
+Yang, B.; Zhou, X.C.; Lan, C. Impact of the alterations in the interstitial cells of Cajal on intestinal motility in post-infection
+irritable bowel syndrome. Mol. Med. Rep. 2015, 11, 2735–2740. [CrossRef] [PubMed]
+46.
+Shaidullov, I.F.; Sorokina, D.M.; Sitdikov, F.G.; Hermann, A.; Abdulkhakov, S.R.; Sitdikova, G.F. Short chain fatty acids and colon
+motility in a mouse model of irritable bowel syndrome. BMC Gastroenterol. 2021, 21, 37. [CrossRef]
+47.
+Ohkawa, H.; Ohishi, N.; Yagi, K. Assay for lipid peroxides in animal tissues by thiobarbituric acid reaction. Anal. Biochem. 1979,
+95, 351–358. [CrossRef]
+48.
+Razygraev, A.V.; Yushina, A.D.; Titovich, I.A. A Method of Measuring Glutathione Peroxidase Activity in Murine Brain in
+Pharmacological Experiments. Bull. Exp. Biol. Med. 2018, 165, 292–295. [CrossRef]
+49.
+Stojanov, S.; Berlec, A.; Štrukelj, B. The inﬂuence of probiotics on the ﬁrmicutes/bacteroidetes ratio in the treatment of obesity
+and inﬂammatory bowel disease. Microorganisms 2020, 8, 1715. [CrossRef]
+50.
+Rinninella, E.; Raoul, P.; Cintoni, M.; Franceschi, F.; Miggiano, G.A.D.; Gasbarrini, A.; Mele, M.C. What is the healthy gut
+microbiota composition? A changing ecosystem across age, environment, diet, and diseases. Microorganisms 2019, 7, 14.
+[CrossRef]
+51.
+Dubourg, G.; Lagier, J.C.; Armougom, F.; Robert, C.; Audoly, G.; Papazian, L.; Raoult, D. High-level colonisation of the human
+gut by Verrucomicrobia following broad-spectrum antibiotic treatment. Int. J. Antimicrob. Agents 2013, 41, 149–155. [CrossRef]
+52.
+Johnson, J.S.; Spakowicz, D.J.; Hong, B.Y.; Petersen, L.M.; Demkowicz, P.; Chen, L.; Leopold, S.R.; Hanson, B.M.; Agresta, H.O.;
+Gerstein, M.; et al. Evaluation of 16S rRNA gene sequencing for species and strain-level microbiome analysis. Nat. Commun.
+2019, 10, 5029. [CrossRef]
+53.
+Wang, H.X.; Wang, Y.P. Gut microbiota-brain axis. Chin. Med. J. 2016, 129, 2373–2380. [CrossRef]
+54.
+Dumitrescu, L.; Popescu-Olaru, I.; Cozma, L.; Tulbˇa, D.; Hinescu, M.E.; Ceafalan, L.C.; Gherghiceanu, M.; Popescu, B.O. Oxidative
+stress and the microbiota-gut-brain axis. Oxid. Med. Cell. Longev. 2018, 2018. [CrossRef] [PubMed]
+55.
+O’Mahony, S.M.; Felice, V.D.; Nally, K.; Savignac, H.M.; Claesson, M.J.; Scully, P.; Woznicki, J.; Hyland, N.P.; Shanahan, F.; Quigley,
+E.M.; et al. Disturbance of the gut microbiota in early-life selectively affects visceral pain in adulthood without impacting
+cognitive or anxiety-related behaviors in male rats. Neuroscience 2014, 277, 885–901. [CrossRef] [PubMed]
+56.
+Ceylani, T.; Jakubowska-Do˘gru, E.; Gurbanov, R.; Teker, H.T.; Gozen, A.G. The effects of repeated antibiotic administration to
+juvenile BALB/c mice on the microbiota status and animal behavior at the adult age. Heliyon 2018, 4, e00644. [CrossRef]
+57.
+Dethlefsen, L.; Relman, D.A. Incomplete recovery and individualized responses of the human distal gut microbiota to repeated
+antibiotic perturbation. Proc. Natl. Acad. Sci. USA 2011, 108, 4554–4561. [CrossRef]
+58.
+Kriss, M.; Hazleton, K.Z.; Nusbacher, N.M.; Martin, C.G.; Lozupone, C.A. Low diversity gut microbiota dysbiosis: Drivers,
+functional implications and recovery. Curr. Opin. Microbiol. 2018, 44, 34–40. [CrossRef]
+59.
+Walujkar, S.A.; Dhotre, D.P.; Marathe, N.P.; Lawate, P.S.; Bharadwaj, R.S.; Shouche, Y.S. Characterization of bacterial community
+shift in human Ulcerative Colitis patients revealed by Illumina based 16S rRNA gene amplicon sequencing. Gut Pathog. 2014, 6,
+22. [CrossRef]
+60.
+Hildebrand, F.; Moitinho-Silva, L.; Blasche, S.; Jahn, M.T.; Gossmann, T.I.; Huerta-Cepas, J.; Hercog, R.; Luetge, M.; Bahram, M.;
+Pryszlak, A.; et al. Antibiotics-induced monodominance of a novel gut bacterial order. Gut 2019, 68, 1781–1790. [CrossRef]
+61.
+Lach, G.; Fülling, C.; Bastiaanssen, T.F.S.; Fouhy, F.; Donovan, A.N.O.; Ventura-Silva, A.P.; Stanton, C.; Dinan, T.G.; Cryan, J.F.
+Enduring neurobehavioral effects induced by microbiota depletion during the adolescent period. Transl. Psychiatry 2020, 10, 382.
+[CrossRef]
+62.
+Capuco, A.; Urits, I.; Hasoon, J.; Chun, R.; Gerald, B.; Wang, J.K.; Kassem, H.; Ngo, A.L.; Abd-Elsayed, A.; Simopoulos, T.; et al.
+Current Perspectives on Gut Microbiome Dysbiosis and Depression. Adv. Ther. 2020, 37, 1328–1346. [CrossRef]
+63.
+Yarullina, D.R.; Shaﬁgullin, M.U.; Sakulin, K.A.; Arzamastseva, A.A.; Shaidullov, I.F.; Markelova, M.I.; Grigoryeva, T.V.;
+Karpukhin, O.Y.; Sitdikova, G.F. Characterization of gut contractility and microbiota in patients with severe chronic constipation.
+PLoS ONE 2020, 15, e0235985. [CrossRef]
+64.
+Hegde, S.; Lin, Y.M.; Golovko, G.; Khanipov, K.; Cong, Y.; Savidge, T.; Fofanov, Y.; Shi, X.Z. Microbiota dysbiosis and its
+pathophysiological signiﬁcance in bowel obstruction. Sci. Rep. 2018, 8, 13044. [CrossRef]
+65.
+Elvers, K.T.; Wilson, V.J.; Hammond, A.; Duncan, L.; Huntley, A.L.; Hay, A.D.; van der Werf, E.T. Antibiotic-induced changes in
+the human gut microbiota for the most commonly prescribed antibiotics in primary care in the UK: A systematic review. BMJ
+Open 2020, 10, e035677. [CrossRef]
+66.
+Anisimova, E.A.; Yarullina, D.R. Antibiotic Resistance of Lactobacillus Strains. Curr. Microbiol. 2019, 76, 1407–1416. [CrossRef]
+67.
+Campedelli, I.; Mathur, H.; Salvetti, E.; Clarke, S.; Rea, M.C.; Torriani, S.; Ross, R.P.; Hill, C.; O’Toole, P.W. Genus-wide assessment
+of antibiotic resistance in Lactobacillus spp. Appl. Environ. Microbiol. 2019, 85. [CrossRef]
+68.
+Bäckhed, F.; Ding, H.; Wang, T.; Hooper, L.V.; Gou, Y.K.; Nagy, A.; Semenkovich, C.F.; Gordon, J.I. The gut microbiota as an
+environmental factor that regulates fat storage. Proc. Natl. Acad. Sci. USA 2004, 101, 15718–15723. [CrossRef]
+69.
+Kim, M.; Qie, Y.; Park, J.; Kim, C.H. Gut Microbial Metabolites Fuel Host Antibody Responses. Cell Host Microbe 2016, 20, 202–214.
+[CrossRef]
+=== PAGE 20 ===
+Life 2021, 11, 764
+20 of 20
+70.
+Shi, Y.; Kellingray, L.; Zhai, Q.; Gall, G.L.; Narbad, A.; Zhao, J.; Zhang, H.; Chen, W. Structural and Functional Alterations in the
+Microbial Community and Immunological Consequences in a Mouse Model of Antibiotic-Induced Dysbiosis. Front. Microbiol.
+2018, 9, 1948. [CrossRef] [PubMed]
+71.
+Rizzetto, L.; Fava, F.; Tuohy, K.M.; Selmi, C. Connecting the immune system, systemic chronic inﬂammation and the gut
+microbiome: The role of sex. J. Autoimmun. 2018, 92, 12–34. [CrossRef]
+72.
+Singhi, S.C.; Kumar, S. Probiotics in critically ill children. F1000Research 2016, 5. [CrossRef]
+73.
+Fröhlich, E.E.; Farzi, A.; Mayerhofer, R.; Reichmann, F.; Jaˇcan, A.; Wagner, B.; Zinser, E.; Bordag, N.; Magnes, C.; Fröhlich, E.; et al.
+Cognitive impairment by antibiotic-induced gut dysbiosis: Analysis of gut microbiota-brain communication. Brain Behav. Immun.
+2016, 56, 140–155. [CrossRef]
+74.
+Carco, C.; Young, W.; Gearry, R.B.; Talley, N.J.; McNabb, W.C.; Roy, N.C. Increasing Evidence That Irritable Bowel Syndrome and
+Functional Gastrointestinal Disorders Have a Microbial Pathogenesis. Front. Cell. Infect. Microbiol. 2020, 10, 468. [CrossRef]
+75.
+Yoon, J.S.; Sohn, W.; Lee, O.Y.; Lee, S.P.; Lee, K.N.; Jun, D.W.; Lee, H.L.; Yoon, B.C.; Choi, H.S.; Chung, W.S.; et al. Effect of
+multispecies probiotics on irritable bowel syndrome: A randomized, double-blind, placebo-controlled trial. J. Gastroenterol.
+Hepatol. 2014, 29, 52–59. [CrossRef]
+76.
+Chen, Q.; Ren, Y.; Lu, J.; Bartlett, M.; Chen, L.; Zhang, Y.; Guo, X.; Liu, C. A novel prebiotic blend product prevents irritable bowel
+syndrome in mice by improving gut microbiota and modulating immune response. Nutrients 2017, 9, 1341. [CrossRef]
+77.
+Higuchi, T.; Hayashi, H.; Abe, K. Exchange of glutamate and γ-aminobutyrate in a Lactobacillus strain. J. Bacteriol. 1997, 179,
+3362–3364. [CrossRef]
+78.
+Li, H.; Cao, Y. Lactic acid bacterial cell factories for gamma-aminobutyric acid. Amino Acids 2010, 39, 1107–1116. [CrossRef]
+79.
+Su, M.S.; Schlicht, S.; Gänzle, M.G. Contribution of glutamate decarboxylase in Lactobacillus reuteri to acid resistance and
+persistence in sourdough fermentation. Microb. Cell Fact. 2011, 10. [CrossRef]
+80.
+Kamiya, T.; Wang, L.; Forsythe, P.; Goettsche, G.; Mao, Y.; Wang, Y.; Tougas, G.; Bienenstock, J. Inhibitory effects of Lactobocillus
+reuteri on visceral pain induced by colorectal distension in Sprague-Dawley rats. Gut 2006, 55, 191–196. [CrossRef]
+81.
+Okamoto, T.; Morino, K.; Ugi, S.; Nakagawa, F.; Lemecha, M.; Ida, S.; Ohashi, N.; Sato, D.; Fujita, Y.; Maegawa, H. Microbiome
+potentiates endurance exercise through intestinal acetate production. Am. J. Physiol. Endocrinol. Metab. 2019, 316, E956–E966.
+[CrossRef]
+82.
+Nay, K.; Jollet, M.; Goustard, B.; Baati, N.; Vernus, B.; Pontones, M.; Lefeuvre-Orﬁla, L.; Bendavid, C.; Rué, O.; Mariadassou, M.;
+et al. Gut bacteria are critical for optimal muscle function: A potential link with glucose homeostasis. Am. J. Physiol. Endocrinol.
+Metab. 2019, 317, E158–E171. [CrossRef] [PubMed]
+83.
+Lahiri, S.; Kim, H.; Garcia-Perez, I.; Reza, M.M.; Martin, K.A.; Kundu, P.; Cox, L.M.; Selkrig, J.; Posma, J.M.; Zhang, H.; et al. The
+gut microbiota inﬂuences skeletal muscle mass and function in mice. Sci. Transl. Med. 2019, 11, 5662. [CrossRef]
+84.
+Yakovleva, O.; Bogatova, K.; Mukhtarova, R.; Yakovlev, A.; Shakhmatova, V.; Gerasimova, E.; Ziyatdinova, G.; Hermann, A.;
+Sitdikova, G. Hydrogen sulﬁde alleviates anxiety, motor, and cognitive dysfunctions in rats with maternal hyperhomocysteinemia
+via mitigation of oxidative stress. Biomolecules 2020, 10, 995. [CrossRef] [PubMed]
+85.
+Stilling, R.M.; van de Wouw, M.; Clarke, G.; Stanton, C.; Dinan, T.G.; Cryan, J.F. The neuropharmacology of butyrate: The bread
+and butter of the microbiota-gut-brain axis? Neurochem. Int. 2016, 99, 110–132. [CrossRef] [PubMed]
+86.
+Kong, Y.; Olejar, K.J.; On, S.L.W.; Chelikani, V. The potential of Lactobacillus spp. for modulating oxidative stress in the
+gastrointestinal tract. Antioxidants 2020, 9, 610. [CrossRef]
+87.
+Salami, M. Interplay of Good Bacteria and Central Nervous System: Cognitive Aspects and Mechanistic Considerations. Front.
+Neurosci. 2021, 15, 25. [CrossRef]
+88.
+Forsythe, P.; Sudo, N.; Dinan, T.; Taylor, V.H.; Bienenstock, J. Mood and gut feelings. Brain Behav. Immun. 2010, 24, 9–16.
+[CrossRef] [PubMed]
+89.
+Bienenstock, J.; Collins, S. 99th Dahlem Conference on Infection, Inﬂammation and Chronic Inﬂammatory Disorders: Psycho-
+neuroimmunology and the intestinal microbiota: Clinical observations and basic mechanisms. Clin. Exp. Immunol. 2010, 160,
+85–91. [CrossRef]
+90.
+Bravo, J.A.; Forsythe, P.; Chew, M.V.; Escaravage, E.; Savignac, H.M.; Dinan, T.G.; Bienenstock, J.; Cryan, J.F. Ingestion of
+Lactobacillus strain regulates emotional behavior and central GABA receptor expression in a mouse via the vagus nerve. Proc.
+Natl. Acad. Sci. USA 2011, 108, 16050–16055. [CrossRef]

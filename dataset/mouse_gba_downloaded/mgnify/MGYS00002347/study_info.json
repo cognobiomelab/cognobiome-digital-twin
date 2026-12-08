@@ -1,0 +1,69 @@
+{
+  "data": {
+    "type": "studies",
+    "id": "MGYS00002347",
+    "attributes": {
+      "samples-count": 49,
+      "bioproject": "PRJEB26276",
+      "accession": "MGYS00002347",
+      "is-private": false,
+      "last-update": "2018-04-19T09:05:32",
+      "secondary-accession": "ERP108249",
+      "centre-name": "UNIVERSITY OF FLORENCE",
+      "public-release-date": null,
+      "study-abstract": "The lipid sensor oleoylethanolamide (OEA), an endogenous high-affinity agonist of peroxisome proliferator-activated receptor-\u03b1 (PPAR-\u03b1) secreted in the proximal intestine, is endowed with several distinctive homeostatic properties, such as control of appetite, anti-inflammatory activity, stimulation of lipolysis and fatty acid oxidation. When administered exogenously, OEA has beneficial effects in several cognitive paradigms; therefore, in all respects, OEA can be considered a hormone of the gut-brain axis. Here we report an unexplored modulatory effect of OEA on the intestinal microbiota and immune response.",
+      "study-name": "Effect of OEA on gut microbiota in mice",
+      "data-origination": "SUBMITTED"
+    },
+    "relationships": {
+      "downloads": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347/downloads"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347/studies"
+        },
+        "data": []
+      },
+      "geocoordinates": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347/geocoordinates"
+        }
+      },
+      "analyses": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347/analyses"
+        }
+      },
+      "biomes": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347/biomes"
+        },
+        "data": [
+          {
+            "type": "biomes",
+            "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+            }
+          }
+        ]
+      },
+      "samples": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347/samples"
+        }
+      },
+      "publications": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347/publications"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002347"
+    }
+  }
+}

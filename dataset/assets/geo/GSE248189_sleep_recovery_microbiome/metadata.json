@@ -1,0 +1,27 @@
+{
+  "accession": "GSE248189",
+  "folder": "GSE248189_sleep_recovery_microbiome",
+  "title": "Persistent gut/metabolic changes after sleep recovery",
+  "relevance": [
+    "B",
+    "I6",
+    "u_sleep",
+    "microbiome"
+  ],
+  "download_log": [
+    {
+      "file": "series_matrix.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE248nnn/GSE248189/matrix/GSE248189_series_matrix.txt.gz",
+      "status": "ok",
+      "bytes": 2707,
+      "path": "dataset\\assets\\geo\\GSE248189_sleep_recovery_microbiome\\series_matrix.txt.gz"
+    },
+    {
+      "file": "family.soft.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE248nnn/GSE248189/soft/GSE248189_family.soft.gz",
+      "status": "ok",
+      "bytes": 2841,
+      "path": "dataset\\assets\\geo\\GSE248189_sleep_recovery_microbiome\\family.soft.gz"
+    }
+  ]
+}

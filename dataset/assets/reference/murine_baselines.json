@@ -1,0 +1,115 @@
+{
+  "species": "Mus musculus C57BL/6",
+  "references": [
+    {
+      "variable": "B",
+      "symbol": "butyrate",
+      "unit": "umol/g",
+      "healthy_range": [
+        15,
+        30
+      ],
+      "source": "cecal SCFA literature (mouse)"
+    },
+    {
+      "variable": "Co",
+      "symbol": "corticosterone",
+      "unit": "ng/mL",
+      "healthy_range": [
+        30,
+        50
+      ],
+      "source": "murine HPA basal"
+    },
+    {
+      "variable": "Bd",
+      "symbol": "BDNF",
+      "unit": "ng/mL",
+      "healthy_range": [
+        8,
+        15
+      ],
+      "source": "hippocampal BDNF (mouse)"
+    },
+    {
+      "variable": "I6",
+      "symbol": "IL-6",
+      "unit": "pg/mL",
+      "healthy_range": [
+        1,
+        5
+      ],
+      "source": "murine basal cytokine"
+    },
+    {
+      "variable": "Tn",
+      "symbol": "TNF-alpha",
+      "unit": "pg/mL",
+      "healthy_range": [
+        1,
+        4
+      ],
+      "source": "murine basal cytokine"
+    },
+    {
+      "variable": "Kp",
+      "symbol": "kynurenine",
+      "unit": "uM",
+      "healthy_range": [
+        1.5,
+        3.0
+      ],
+      "source": "plasma kynurenine (mouse)"
+    },
+    {
+      "variable": "Z",
+      "symbol": "barrier_integrity",
+      "unit": "0-1",
+      "healthy_range": [
+        0.9,
+        1.0
+      ],
+      "source": "tight-junction proxy"
+    },
+    {
+      "variable": "Mg",
+      "symbol": "microglial_activation",
+      "unit": "0-1",
+      "healthy_range": [
+        0.04,
+        0.08
+      ],
+      "source": "Iba1+ fraction (mouse HPC)"
+    },
+    {
+      "variable": "Va",
+      "symbol": "vagal_tone",
+      "unit": "0-1",
+      "healthy_range": [
+        0.6,
+        0.75
+      ],
+      "source": "HRV/vagal literature"
+    },
+    {
+      "variable": "Sh",
+      "symbol": "hippocampal_synapses",
+      "unit": "0-1",
+      "healthy_range": [
+        0.9,
+        1.0
+      ],
+      "source": "synaptic density proxy"
+    },
+    {
+      "variable": "Sp",
+      "symbol": "prefrontal_synapses",
+      "unit": "0-1",
+      "healthy_range": [
+        0.9,
+        1.0
+      ],
+      "source": "synaptic density proxy"
+    }
+  ]
+}

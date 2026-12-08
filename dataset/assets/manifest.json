@@ -1,0 +1,412 @@
+{
+  "project": "CognoBiomeAI",
+  "collected_at": "2026-06-29T06:05:25.350157+00:00",
+  "purpose": "Training and model-improvement assets for gut-brain-axis DDE model",
+  "target_species": "Mus musculus C57BL/6",
+  "state_variables": [
+    "C",
+    "P",
+    "B",
+    "Pr",
+    "Kp",
+    "Z",
+    "L",
+    "I6",
+    "Tn",
+    "Va",
+    "Co",
+    "Kc",
+    "Qc",
+    "Mg",
+    "Bd",
+    "Sh",
+    "Sp"
+  ],
+  "drivers": [
+    "u_sleep",
+    "u_psy",
+    "u_hyp",
+    "u_abx",
+    "fiber",
+    "probiotic",
+    "omega3",
+    "polyphenol",
+    "exercise"
+  ],
+  "output": "CPI (Cognitive Performance Index)",
+  "geo_datasets": [
+    "GSE153992",
+    "GSE307838",
+    "GSE302528",
+    "GSE262679",
+    "GSE248189",
+    "GSE292240",
+    "GSE239472",
+    "GSE305657"
+  ],
+  "validation_studies": [
+    "Arslanova2021",
+    "Siopi2023",
+    "Jiang2025",
+    "Tian2024_SD"
+  ],
+  "murine_baselines": {
+    "species": "Mus musculus C57BL/6",
+    "references": [
+      {
+        "variable": "B",
+        "symbol": "butyrate",
+        "unit": "umol/g",
+        "healthy_range": [
+          15,
+          30
+        ],
+        "source": "cecal SCFA literature (mouse)"
+      },
+      {
+        "variable": "Co",
+        "symbol": "corticosterone",
+        "unit": "ng/mL",
+        "healthy_range": [
+          30,
+          50
+        ],
+        "source": "murine HPA basal"
+      },
+      {
+        "variable": "Bd",
+        "symbol": "BDNF",
+        "unit": "ng/mL",
+        "healthy_range": [
+          8,
+          15
+        ],
+        "source": "hippocampal BDNF (mouse)"
+      },
+      {
+        "variable": "I6",
+        "symbol": "IL-6",
+        "unit": "pg/mL",
+        "healthy_range": [
+          1,
+          5
+        ],
+        "source": "murine basal cytokine"
+      },
+      {
+        "variable": "Tn",
+        "symbol": "TNF-alpha",
+        "unit": "pg/mL",
+        "healthy_range": [
+          1,
+          4
+        ],
+        "source": "murine basal cytokine"
+      },
+      {
+        "variable": "Kp",
+        "symbol": "kynurenine",
+        "unit": "uM",
+        "healthy_range": [
+          1.5,
+          3.0
+        ],
+        "source": "plasma kynurenine (mouse)"
+      },
+      {
+        "variable": "Z",
+        "symbol": "barrier_integrity",
+        "unit": "0-1",
+        "healthy_range": [
+          0.9,
+          1.0
+        ],
+        "source": "tight-junction proxy"
+      },
+      {
+        "variable": "Mg",
+        "symbol": "microglial_activation",
+        "unit": "0-1",
+        "healthy_range": [
+          0.04,
+          0.08
+        ],
+        "source": "Iba1+ fraction (mouse HPC)"
+      },
+      {
+        "variable": "Va",
+        "symbol": "vagal_tone",
+        "unit": "0-1",
+        "healthy_range": [
+          0.6,
+          0.75
+        ],
+        "source": "HRV/vagal literature"
+      },
+      {
+        "variable": "Sh",
+        "symbol": "hippocampal_synapses",
+        "unit": "0-1",
+        "healthy_range": [
+          0.9,
+          1.0
+        ],
+        "source": "synaptic density proxy"
+      },
+      {
+        "variable": "Sp",
+        "symbol": "prefrontal_synapses",
+        "unit": "0-1",
+        "healthy_range": [
+          0.9,
+          1.0
+        ],
+        "source": "synaptic density proxy"
+      }
+    ]
+  },
+  "directory_structure": {
+    "geo/": "Public GEO microbiome/transcriptome series",
+    "literature/": "Open-access papers and extracted text",
+    "validation/": "Published vs model ratio anchors",
+    "training/": "Consolidated CSV/JSON for ML calibration",
+    "reference/": "Model documentation and parameter priors"
+  },
+  "download_log_summary": {
+    "total": 30,
+    "ok": 27,
+    "failed": 3
+  },
+  "download_log": [
+    {
+      "type": "local_copy",
+      "status": "ok",
+      "src": "cognobiome_ai_outputs\\results.json",
+      "dst": "dataset\\assets\\validation\\cognobiome_ai_results.json"
+    },
+    {
+      "type": "local_copy",
+      "status": "ok",
+      "src": "simulation study\\jiang et al 2025\\jiang2025_results.json",
+      "dst": "dataset\\assets\\validation\\jiang2025_results.json"
+    },
+    {
+      "type": "local_copy",
+      "status": "ok",
+      "src": "simulation study\\siopi et al 2023\\siopi2023_results.json",
+      "dst": "dataset\\assets\\validation\\siopi2023_results.json"
+    },
+    {
+      "type": "local_copy",
+      "status": "ok",
+      "src": "simulation study\\arsalonava 2021\\arslanova2021_results.json",
+      "dst": "dataset\\assets\\validation\\arslanova2021_results.json"
+    },
+    {
+      "type": "local_copy",
+      "status": "ok",
+      "src": "arslanova2021_text.txt",
+      "dst": "dataset\\assets\\literature\\extracted\\arslanova2021_text.txt"
+    },
+    {
+      "type": "local_copy",
+      "status": "ok",
+      "src": "siopi2023_text.txt",
+      "dst": "dataset\\assets\\literature\\extracted\\siopi2023_text.txt"
+    },
+    {
+      "type": "local_copy",
+      "status": "ok",
+      "src": "simulation1_text.txt",
+      "dst": "dataset\\assets\\literature\\extracted\\jiang2025_text.txt"
+    },
+    {
+      "type": "local_copy",
+      "status": "ok",
+      "src": "CognoBiomeAI_Model.md",
+      "dst": "dataset\\assets\\reference\\CognoBiomeAI_Model.md"
+    },
+    {
+      "type": "geo",
+      "accession": "GSE153992",
+      "file": "series_matrix.txt.gz",
+      "status": "ok",
+      "bytes": 8254,
+      "path": "dataset\\assets\\geo\\GSE153992_stress_kynurenine_microbiota\\series_matrix.txt.gz"
+    },
+    {
+      "type": "geo",
+      "accession": "GSE153992",
+      "file": "family.soft.gz",
+      "status": "ok",
+      "bytes": 10240,
+      "path": "dataset\\assets\\geo\\GSE153992_stress_kynurenine_microbiota\\family.soft.gz"
+    },
+    {
+      "type": "geo",
+      "accession": "GSE307838",
+      "file": "feature-table.tsv.gz",
+      "status": "ok",
+      "bytes": 575340,
+      "path": "dataset\\assets\\geo\\GSE307838_cognitive_decline_microbiome\\feature-table.tsv.gz"
+    },
+    {
+      "type": "geo",
+      "accession": "GSE307838",
+      "file": "taxonomy.tsv.gz",
+      "status": "ok",
+      "bytes": 64557,
+      "path": "dataset\\assets\\geo\\GSE307838_cognitive_decline_microbiome\\taxonomy.tsv.gz"
+    },
+    {
+      "type": "geo",
+      "accession": "GSE307838",
+      "file": "series_matrix.txt.gz",
+      "status": "ok",
+      "bytes": 3424,
+      "path": "dataset\\assets\\geo\\GSE307838_cognitive_decline_microbiome\\series_matrix.txt.gz"
+    },
+    {
+      "type": "geo",
+      "accession": "GSE302528",
+      "file": "series_matrix.txt.gz",
+      "status": "ok",
+      "bytes": 2618,
+      "path": "dataset\\assets\\geo\\GSE302528_sleep_deprivation_HPA_microbiome\\series_matrix.txt.gz"
+    },
+    {
+      "type": "geo",
+      "accession": "GSE302528",
+      "file": "family.soft.gz",
+      "status": "ok",
+      "bytes": 2734,
+      "path": "dataset\\assets\\geo\\GSE302528_sleep_deprivation_HPA_microbiome\\family.soft.gz"
+    },
+    {
+      "type": "geo",
+      "accession": "GSE262679",
+      "file": "series_matrix.txt.gz",
+      "status": "ok",
+      "bytes": 3035,
+      "path": "dataset\\assets\\geo\\GSE262679_sleep_fragmentation_microbiome\\series_matrix.txt.gz"
+    },
+    {
+      "type": "geo",
+      "accession": "GSE262679",
+      "file": "family.soft.gz",
+      "status": "ok",
+      "bytes": 3346,
+      "path": "dataset\\assets\\geo\\GSE262679_sleep_fragmentation_microbiome\\family.soft.gz"
+    },
+    {
+      "type": "geo",
+      "accession": "GSE248189",
+      "file": "series_matrix.txt.gz",
+      "status": "ok",
+      "bytes": 2707,
+      "path": "dataset\\assets\\geo\\GSE248189_sleep_recovery_microbiome\\series_matrix.txt.gz"
+    },
+    {
+      "type": "geo",
+      "accession": "GSE248189",
+      "file": "family.soft.gz",
+      "status": "ok",
+      "bytes": 2841,
+      "path": "dataset\\assets\\geo\\GSE248189_sleep_recovery_microbiome\\family.soft.gz"
+    },
+    {
+      "type": "geo",
+      "accession": "GSE292240",
+      "file": "series_matrix.txt.gz",
+      "status": "http_error",
+      "code": 404,
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE292nnn/GSE292240/matrix/GSE292240_series_matrix.txt.gz"
+    },
+    {
+      "type": "geo",
+      "accession": "GSE292240",
+      "file": "family.soft.gz",
+      "status": "ok",
+      "bytes": 20988,
+      "path": "dataset\\assets\\geo\\GSE292240_stress_hippocampus_corticosterone\\family.soft.gz"
+    },
+    {
+      "type": "geo",
+      "accession": "GSE239472",
+      "file": "series_matrix.txt.gz",
+      "status": "ok",
+      "bytes": 6829,
+      "path": "dataset\\assets\\geo\\GSE239472_barrier_dysbiosis_C57BL6\\series_matrix.txt.gz"
+    },
+    {
+      "type": "geo",
+      "accession": "GSE239472",
+      "file": "family.soft.gz",
+      "status": "ok",
+      "bytes": 7988,
+      "path": "dataset\\assets\\geo\\GSE239472_barrier_dysbiosis_C57BL6\\family.soft.gz"
+    },
+    {
+      "type": "geo",
+      "accession": "GSE305657",
+      "file": "series_matrix.txt.gz",
+      "status": "ok",
+      "bytes": 3116,
+      "path": "dataset\\assets\\geo\\GSE305657_CUMS_kynurenine_pathway\\series_matrix.txt.gz"
+    },
+    {
+      "type": "geo",
+      "accession": "GSE305657",
+      "file": "family.soft.gz",
+      "status": "ok",
+      "bytes": 3260,
+      "path": "dataset\\assets\\geo\\GSE305657_CUMS_kynurenine_pathway\\family.soft.gz"
+    },
+    {
+      "type": "literature",
+      "filename": "Arslanova2021_Life_764.pdf",
+      "doi": "10.3390/life11080764",
+      "study": "Arslanova2021",
+      "status": "http_error",
+      "code": 403,
+      "url": "https://www.mdpi.com/2075-1729/11/8/764/pdf"
+    },
+    {
+      "type": "literature",
+      "filename": "Arslanova2021_PMC8398215.pdf",
+      "doi": "10.3390/life11080764",
+      "study": "Arslanova2021",
+      "status": "ok",
+      "bytes": 1817,
+      "path": "dataset\\assets\\literature\\papers\\Arslanova2021_PMC8398215.pdf"
+    },
+    {
+      "type": "literature",
+      "filename": "Siopi2023_MolPsychiatry.pdf",
+      "doi": "10.1038/s41380-023-02071-6",
+      "study": "Siopi2023",
+      "status": "ok",
+      "bytes": 3916952,
+      "path": "dataset\\assets\\literature\\papers\\Siopi2023_MolPsychiatry.pdf"
+    },
+    {
+      "type": "literature",
+      "filename": "Jiang2025_TranslPsychiatry.pdf",
+      "doi": "10.1038/s41398-025-03479-0",
+      "study": "Jiang2025",
+      "status": "ok",
+      "bytes": 3290226,
+      "path": "dataset\\assets\\literature\\papers\\Jiang2025_TranslPsychiatry.pdf"
+    },
+    {
+      "type": "literature",
+      "filename": "Marin2017_Cell_Microbiota_stress_kynurenine.pdf",
+      "doi": "10.1016/j.cell.2017.01.021",
+      "study": "GSE153992_source",
+      "note": "Marin et al. 2017 - stress/Lactobacillus/kynurenine mechanistic paper",
+      "status": "http_error",
+      "code": 403,
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(17)30113-8"
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "geo": [
+    {
+      "source": "GEO",
+      "accession": "GSE125441",
+      "file": "series_matrix",
+      "bytes": 5921
+    },
+    {
+      "source": "GEO",
+      "accession": "GSE125441",
+      "file": "GSE125441_BLO_NormReadCounts.csv.gz",
+      "bytes": 377851
+    },
+    {
+      "source": "GEO",
+      "accession": "GSE125441",
+      "file": "GSE125441_HIP_NormReadCounts.csv.gz",
+      "bytes": 667440
+    },
+    {
+      "source": "GEO",
+      "accession": "GSE125441",
+      "file": "GSE125441_HYP_NormReadCounts.csv.gz",
+      "bytes": 691125
+    },
+    {
+      "source": "GEO",
+      "accession": "GSE125441",
+      "file": "GSE125441_PFC_NormReadCounts.csv.gz",
+      "bytes": 671988
+    },
+    {
+      "source": "GEO",
+      "accession": "GSE351532",
+      "file": "series_matrix",
+      "bytes": 5187
+    },
+    {
+      "source": "GEO",
+      "accession": "GSE351532",
+      "file": "GSE351532_IMB064_brain_TPM.tsv.gz",
+      "bytes": 1577864
+    },
+    {
+      "source": "GEO",
+      "accession": "GSE351532",
+      "file": "GSE351532_IMB064_brain_expected_count.tsv.gz",
+      "bytes": 1646240
+    },
+    {
+      "source": "GEO",
+      "accession": "GSE338627",
+      "file": "series_matrix",
+      "bytes": 3429
+    },
+    {
+      "source": "GEO",
+      "accession": "GSE338627",
+      "file": "GSE338627_counts.csv.gz",
+      "bytes": 447942
+    },
+    {
+      "source": "GEO",
+      "accession": "GSE327915",
+      "file": "series_matrix",
+      "bytes": 4316
+    },
+    {
+      "source": "GEO",
+      "accession": "GSE327915",
+      "file": "GSE327915_count_fpkm_matrix.tsv.gz",
+      "bytes": 13741804
+    },
+    {
+      "source": "GEO",
+      "accession": "GSE293538",
+      "file": "series_matrix",
+      "bytes": 2755
+    },
+    {
+      "source": "GEO",
+      "accession": "GSE293538",
+      "file": "GSE293538_Cd_counts.txt.gz",
+      "bytes": 4380674
+    }
+  ],
+  "mgnify": [
+    {
+      "source": "MGnify",
+      "study": "MGYS00002182",
+      "file": "ERP106411_phylum_taxonomy_abundances_SSU_v4.1.tsv",
+      "bytes": 6515
+    },
+    {
+      "source": "MGnify",
+      "study": "MGYS00002182",
+      "file": "ERP106411_taxonomy_abundances_SSU_v4.1.tsv",
+      "bytes": 220026
+    },
+    {
+      "source": "MGnify",
+      "study": "MGYS00002182",
+      "file": "ERP106411_phylum_taxonomy_abundances_LSU_v4.1.tsv",
+      "bytes": 48
+    },
+    {
+      "source": "MGnify",
+      "study": "MGYS00002182",
+      "file": "ERP106411_taxonomy_abundances_LSU_v4.1.tsv",
+      "bytes": 87
+    },
+    {
+      "source": "MGnify",
+      "study": "MGYS00002347",
+      "file": "ERP108249_phylum_taxonomy_abundances_SSU_v4.1.tsv",
+      "bytes": 4417
+    },
+    {
+      "source": "MGnify",
+      "study": "MGYS00002347",
+      "file": "ERP108249_taxonomy_abundances_SSU_v4.1.tsv",
+      "bytes": 84120
+    },
+    {
+      "source": "MGnify",
+      "study": "MGYS00006102",
+      "file": "ERP140636_GO-slim_abundances_v5.0.tsv",
+      "bytes": 15295
+    },
+    {
+      "source": "MGnify",
+      "study": "MGYS00006102",
+      "file": "ERP140636_phylum_taxonomy_abundances_SSU_v5.0.tsv",
+      "bytes": 1566
+    },
+    {
+      "source": "MGnify",
+      "study": "MGYS00006102",
+      "file": "ERP140636_taxonomy_abundances_SSU_v5.0.tsv",
+      "bytes": 11362
+    },
+    {
+      "source": "MGnify",
+      "study": "MGYS00006102",
+      "file": "ERP140636_phylum_taxonomy_abundances_LSU_v5.0.tsv",
+      "bytes": 1915
+    },
+    {
+      "source": "MGnify",
+      "study": "MGYS00006102",
+      "file": "ERP140636_taxonomy_abundances_LSU_v5.0.tsv",
+      "bytes": 13678
+    },
+    {
+      "source": "MGnify",
+      "study": "MGYS00001750",
+      "file": "ERP008695_phylum_taxonomy_abundances_v3.0.tsv",
+      "bytes": 7989
+    },
+    {
+      "source": "MGnify",
+      "study": "MGYS00001750",
+      "file": "ERP008695_taxonomy_abundances_v3.0.tsv",
+      "bytes": 205162
+    },
+    {
+      "source": "MGnify",
+      "study": "MGYS00001750",
+      "file": "ERP008695_diversity_v3.0.tsv",
+      "bytes": 25607
+    },
+    {
+      "source": "MGnify",
+      "study": "MGYS00006053",
+      "file": "ERP021505_phylum_taxonomy_abundances_SSU_v5.0.tsv",
+      "bytes": 6410
+    },
+    {
+      "source": "MGnify",
+      "study": "MGYS00006053",
+      "file": "ERP021505_taxonomy_abundances_SSU_v5.0.tsv",
+      "bytes": 87854
+    }
+  ]
+}

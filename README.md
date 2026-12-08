@@ -91,3 +91,21 @@ Validated against three published mouse studies (100% direction accuracy):
 Built as a digital twin framework for the PhD project:
 "Gut-Brain Axis & Cognitive Resilience: Microbiome-Mediated Neurocognitive
 Biomarker Discovery, Psychobiotic Engineering & Translational Intervention"
+
+---
+
+### Validation Datasets (`dataset/` & `extracted_data/`)
+
+To support peer validation of the CognoBiome digital twin without sharing unpublished manuscript drafts, this repository includes both the **raw public downloads** and the **curated 361-dimensional extracted cohorts**:
+
+- **`dataset/`** (~`60.3 MB`, `95` files)
+  - `dataset/mouse_gba_downloaded/` — Raw downloaded NCBI GEO & EMBL-EBI MGnify mouse 16S and multi-region brain/blood RNA-seq profiles (`GSE153992`, `MGYS00002182`, `MGYS00002347`, `GSE125441`, `GSE327915`, `GSE351532`, `GSE338627`, etc.).
+  - `dataset/assets/` — Curated GEO study metadata, murine baselines, validation anchors, and literature reference PDFs/texts.
+- **`extracted_data/`** (~`10.3 MB`, `175` files)
+  - Standardized, leak-free `361`-dimensional 16S cohorts (`100` CLR ASVs + `5` alpha diversity indices + `256` genomic 4-mers) across `8` mouse & translational human cohorts (`N = 391`: `DS01_IBS_Stress`, `DS02_Military_Deployment`, `DS03_Insomnia_CrossCohort`, `DS07_Insomnia_China`, `DS09_NASA_Spaceflight_Animal`, `DS11_Insomnia_OlderAdults`, `DS12_Sleep_Quality`, `DS13_Sleep_Deprivation_FMT`), plus PyTorch DL tensors and Bray-Curtis PCoA outputs. See [`extracted_data/MASTER_DATASET_CATALOG.md`](extracted_data/MASTER_DATASET_CATALOG.md).
+
+#### Running Dataset Harmonization
+
+```bash
+python harmonize_mouse_datasets.py
+```

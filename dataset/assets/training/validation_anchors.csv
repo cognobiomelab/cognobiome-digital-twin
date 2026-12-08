@@ -1,0 +1,53 @@
+source,category,indicator,comparison,published_ratio,model_ratio,pct_error,direction_ok
+cognobiome_ai,aggregate,MAPE_pct,all_anchors,,20.167586906230547,,True
+jiang2025,Behavior,Sucrose Preference (SPT),CUMS vs Ctrl,0.65,0.7155922036223026,10.091108249585009,True
+jiang2025,Behavior,Sucrose Preference (SPT),Exch vs CUMS,1.36,1.0859060591171132,-20.153966241388737,True
+jiang2025,Behavior,FST Immobility Time,CUMS vs Ctrl,1.5,1.4135278907719544,-5.764807281869707,True
+jiang2025,Behavior,FST Immobility Time,Exch vs CUMS,0.8,0.9399298597876121,17.491232473451507,True
+jiang2025,Physiology,Body Weight (BW),CUMS vs Ctrl,0.85,0.8204377290537914,-3.477914228965713,True
+jiang2025,Physiology,Body Weight (BW),Exch vs Ctrl,0.85,0.8758646790186623,3.04290341396027,True
+jiang2025,Microbiome,Muribaculaceae/Lacto,CUMS vs Ctrl,0.65,0.9490769132601735,46.01183280925746,True
+jiang2025,Microbiome,Muribaculaceae/Lacto,Exch vs CUMS,1.7,1.086189871120824,-36.10647816936329,True
+jiang2025,Microbiome,Alistipes/Bacteroides,CUMS vs Ctrl,2.2,1.4433755310915553,-34.39202131402022,True
+jiang2025,Microbiome,Alistipes/Bacteroides,Exch vs CUMS,0.5,0.417117075284358,-16.576584943128402,True
+jiang2025,Microbiome,SCFA (Butyrate),CUMS vs Ctrl,0.65,0.7909212587839727,21.680193659072714,True
+jiang2025,Microbiome,SCFA (Butyrate),Exch vs CUMS,1.15,1.0861711727190229,-5.5503328070414835,True
+jiang2025,Inflammation,Systemic IL-6,CUMS vs Ctrl,1.9,2.131033764503923,12.159671815995942,True
+jiang2025,Inflammation,Systemic IL-6,Exch vs CUMS,0.8,0.8074817013542644,0.9352126692830504,True
+jiang2025,Neurobiology,Microglial Activation,CUMS vs Ctrl,2.3,2.79794735118241,21.649884834017836,True
+jiang2025,Neurobiology,Microglial Activation,Exch vs CUMS,0.78,0.8680541747911874,11.288996768100946,True
+jiang2025,Neurobiology,Excitatory Synapses,CUMS vs Ctrl,0.73,0.9062519070696379,24.144096858854507,True
+jiang2025,Neurobiology,Excitatory Synapses,Exch vs CUMS,1.13,1.027621569800355,-9.060038070765033,True
+siopi2023,Behavior,Sucrose Preference (SPT),UCMS-tr vs CT,0.65,0.9339308972846103,43.68167650532466,True
+siopi2023,Behavior,Sucrose Preference (SPT),Vx vs UCMS-tr,1.36,1.0174710534406801,-25.185951952891173,True
+siopi2023,Behavior,FST Immobility Time,UCMS-tr vs CT,1.41,1.114456354718694,-20.960542218532332,True
+siopi2023,Behavior,FST Immobility Time,Vx vs UCMS-tr,0.7,0.8774798525882345,25.354264655462075,True
+siopi2023,Physiology,Body Weight (BW),UCMS-tr vs CT,1.0,1.0,0.0,True
+siopi2023,Microbiome,SCFA (Butyrate),UCMS-tr vs CT,0.52,0.7173489616259868,37.951723389612845,True
+siopi2023,Inflammation,Systemic IL-6,UCMS-tr vs CT,1.5,1.7542110526294097,16.947403508627314,True
+siopi2023,Inflammation,Systemic IL-6,Vx vs UCMS-tr,1.5,1.4904600811731668,-0.6359945884555499,True
+siopi2023,Neurobiology,Microglial Activation,UCMS-tr vs CT,2.0,1.4976363248638878,-25.118183756805614,True
+siopi2023,Neurobiology,Microglial Activation,Vx vs UCMS-tr,0.5,0.6035975095433392,20.719501908667848,True
+siopi2023,Neurobiology,Excitatory Synapses,UCMS-tr vs CT,0.6,0.9572710479905082,59.5451746650847,True
+siopi2023,Neurobiology,Excitatory Synapses,Vx vs UCMS-tr,1.5,1.0611039527848551,-29.259736481009657,True
+arslanova2021,Microbiome,Commensal Abundance (C),AB vs Control,0.45,0.5408045183866754,20.178781863705645,True
+arslanova2021,Microbiome,Commensal Abundance (C),AB+LB vs AB,1.7,1.5028213310879122,-11.59874523012281,True
+arslanova2021,Microbiome,Butyrate (B),AB vs Control,0.62,0.44183636425922723,-28.7360702807698,True
+arslanova2021,Microbiome,Butyrate (B),AB+LB vs AB,1.5,1.5288970179271155,1.9264678618077014,True
+arslanova2021,Inflammation,Systemic IL-6,AB vs Control,1.8,1.4966647215705582,-16.851959912746768,True
+arslanova2021,Inflammation,Systemic IL-6,AB+LB vs AB,0.65,0.5582316703448255,-14.118204562334546,True
+arslanova2021,Behavior,Memory Performance,AB vs Control,0.7,0.8886564806118635,26.950925801694794,True
+arslanova2021,Behavior,Memory Performance,AB+LB vs AB,1.3,1.1047119153080605,-15.022160360918429,True
+cognobiome_ai_validate,model_state,C,Arslanova2021 (abx/ctrl),0.45,0.5408060114106843,20.179113646818728,True
+cognobiome_ai_validate,model_state,B,Arslanova2021 (abx/ctrl),0.62,0.44198659823439235,-28.711838994452844,True
+cognobiome_ai_validate,model_state,I6,Arslanova2021 (abx/ctrl),1.8,1.4966084573864475,-16.855085700752916,True
+cognobiome_ai_validate,model_state,Memory,Arslanova2021 (abx/ctrl),0.7,0.8828263195778,26.118045653971436,True
+cognobiome_ai_validate,model_state,C,Arslanova2021 (pro/abx),1.7,1.5028213310879122,-11.59874523012281,True
+cognobiome_ai_validate,model_state,B,Arslanova2021 (pro/abx),1.5,1.5288970179271155,1.9264678618077014,True
+cognobiome_ai_validate,model_state,I6,Arslanova2021 (pro/abx),0.65,0.5582316703448255,-14.118204562334546,True
+cognobiome_ai_validate,model_state,Memory,Arslanova2021 (pro/abx),1.3,1.1047119153080605,-15.022160360918429,True
+cognobiome_ai_validate,model_state,B,Tian2024 (SD/ctrl),0.65,0.8981896312101286,38.18302018617363,True
+cognobiome_ai_validate,model_state,I6,Tian2024 (SD/ctrl),1.9,2.2857763898780568,20.30402051989773,True
+cognobiome_ai_validate,model_state,Tn,Tian2024 (SD/ctrl),1.7,2.223980034988357,30.82235499931513,True
+cognobiome_ai_validate,model_state,Mg,Tian2024 (SD/ctrl),2.2,2.758937746125813,25.406261187536952,True
+cognobiome_ai_validate,model_state,Memory,Tian2024 (SD/ctrl),0.68,0.7679465139628809,12.933310876894247,True

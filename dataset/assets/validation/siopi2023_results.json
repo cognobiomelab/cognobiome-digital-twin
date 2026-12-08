@@ -1,0 +1,178 @@
+{
+  "metrics": {
+    "n_anchors": 12,
+    "MAPE_pct": 25.44667946920615,
+    "median_abs_pct_err": 25.152067854848394,
+    "direction_accuracy_pct": 100.0,
+    "R2": 0.637931478083425
+  },
+  "comparisons": [
+    {
+      "category": "Behavior",
+      "indicator": "Sucrose Preference (SPT)",
+      "comparison": "UCMS-tr vs CT",
+      "published_ratio": 0.65,
+      "model_ratio": 0.9339308972846103,
+      "pct_error": 43.68167650532466,
+      "direction_ok": true
+    },
+    {
+      "category": "Behavior",
+      "indicator": "Sucrose Preference (SPT)",
+      "comparison": "Vx vs UCMS-tr",
+      "published_ratio": 1.36,
+      "model_ratio": 1.0174710534406801,
+      "pct_error": -25.185951952891173,
+      "direction_ok": true
+    },
+    {
+      "category": "Behavior",
+      "indicator": "FST Immobility Time",
+      "comparison": "UCMS-tr vs CT",
+      "published_ratio": 1.41,
+      "model_ratio": 1.114456354718694,
+      "pct_error": -20.960542218532332,
+      "direction_ok": true
+    },
+    {
+      "category": "Behavior",
+      "indicator": "FST Immobility Time",
+      "comparison": "Vx vs UCMS-tr",
+      "published_ratio": 0.7,
+      "model_ratio": 0.8774798525882345,
+      "pct_error": 25.354264655462075,
+      "direction_ok": true
+    },
+    {
+      "category": "Physiology",
+      "indicator": "Body Weight (BW)",
+      "comparison": "UCMS-tr vs CT",
+      "published_ratio": 1.0,
+      "model_ratio": 1.0,
+      "pct_error": 0.0,
+      "direction_ok": true
+    },
+    {
+      "category": "Microbiome",
+      "indicator": "SCFA (Butyrate)",
+      "comparison": "UCMS-tr vs CT",
+      "published_ratio": 0.52,
+      "model_ratio": 0.7173489616259868,
+      "pct_error": 37.951723389612845,
+      "direction_ok": true
+    },
+    {
+      "category": "Inflammation",
+      "indicator": "Systemic IL-6",
+      "comparison": "UCMS-tr vs CT",
+      "published_ratio": 1.5,
+      "model_ratio": 1.7542110526294097,
+      "pct_error": 16.947403508627314,
+      "direction_ok": true
+    },
+    {
+      "category": "Inflammation",
+      "indicator": "Systemic IL-6",
+      "comparison": "Vx vs UCMS-tr",
+      "published_ratio": 1.5,
+      "model_ratio": 1.4904600811731668,
+      "pct_error": -0.6359945884555499,
+      "direction_ok": true
+    },
+    {
+      "category": "Neurobiology",
+      "indicator": "Microglial Activation",
+      "comparison": "UCMS-tr vs CT",
+      "published_ratio": 2.0,
+      "model_ratio": 1.4976363248638878,
+      "pct_error": -25.118183756805614,
+      "direction_ok": true
+    },
+    {
+      "category": "Neurobiology",
+      "indicator": "Microglial Activation",
+      "comparison": "Vx vs UCMS-tr",
+      "published_ratio": 0.5,
+      "model_ratio": 0.6035975095433392,
+      "pct_error": 20.719501908667848,
+      "direction_ok": true
+    },
+    {
+      "category": "Neurobiology",
+      "indicator": "Excitatory Synapses",
+      "comparison": "UCMS-tr vs CT",
+      "published_ratio": 0.6,
+      "model_ratio": 0.9572710479905082,
+      "pct_error": 59.5451746650847,
+      "direction_ok": true
+    },
+    {
+      "category": "Neurobiology",
+      "indicator": "Excitatory Synapses",
+      "comparison": "Vx vs UCMS-tr",
+      "published_ratio": 1.5,
+      "model_ratio": 1.0611039527848551,
+      "pct_error": -29.259736481009657,
+      "direction_ok": true
+    }
+  ],
+  "simulations": {
+    "CT-tr": {
+      "C": 4.197762477662231,
+      "P": 0.05766564072175947,
+      "B": 20.6670757400448,
+      "Pr": 7.811480375262856,
+      "Kp": 2.0342504022943504,
+      "Z": 0.9983889066556182,
+      "L": 3.6583655036151844e-05,
+      "I6": 0.6376155256161884,
+      "Tn": 0.48229925287583203,
+      "Va": 0.9793213887630114,
+      "Co": 27.850312337354016,
+      "Kc": 0.5754342117389585,
+      "Qc": 0.021715948073943857,
+      "Mg": 0.03324124335102938,
+      "Bd": 15.476759515860277,
+      "Sh": 0.9616374344185797,
+      "Sp": 0.9535548982125543
+    },
+    "UCMS-tr": {
+      "C": 3.6451372456805102,
+      "P": 0.6676196254414746,
+      "B": 14.82550532196676,
+      "Pr": 5.619450061683945,
+      "Kp": 2.1592335596205325,
+      "Z": 0.9745557290089819,
+      "L": 0.006714105890663749,
+      "I6": 1.1185122023640282,
+      "Tn": 0.8992510741331615,
+      "Va": 0.859409927382948,
+      "Co": 32.401338380101876,
+      "Kc": 0.6099539699007258,
+      "Qc": 0.03544498927146263,
+      "Mg": 0.04978329352614179,
+      "Bd": 12.727557045349425,
+      "Sh": 0.9205476746327774,
+      "Sp": 0.9070437761296966
+    },
+    "UCMS-tr-Vx": {
+      "C": 3.6451372456805102,
+      "P": 0.6676196254414746,
+      "B": 14.82550532196676,
+      "Pr": 5.619450061683945,
+      "Kp": 2.4511657006989784,
+      "Z": 0.9549760290341036,
+      "L": 0.011873282558441497,
+      "I6": 1.6670977879286668,
+      "Tn": 1.3379391091900341,
+      "Va": 3.845803921107001e-16,
+      "Co": 45.83333333333302,
+      "Kc": 0.7004823994925522,
+      "Qc": 1.1513239750409527e-07,
+      "Mg": 0.030049071989244225,
+      "Bd": 20.14474697253739,
+      "Sh": 0.9767967762797468,
+      "Sp": 0.8676713825966798
+    }
+  }
+}

@@ -1,0 +1,1362 @@
+﻿Total pages: 14
+=== PAGE 1 ===
+ARTICLE
+OPEN
+Chronic stress in mice: how gut bacteria in∩¼éuence gene activity
+in key brain neurons
+Wenxia Jiang1,2,3, Yifan Li1,2,3, Jie Yang1,2,3, Xunmin Tan1,2,3, Ruimin Tian1,2,3, Guojing Ma1,2,3, Jing Wu1,2,3, Jianping Zhang
+1,2,3,
+Yu Huang
+1,2,3, Ping Liu1,2,3, Minghao Yuan1,2,3, Xiaodong Song1,2,3, Leyao Luo1,2,3, Xingyu Zhou
+1,2,3, Hongzhou Zuo1,2,3,
+Ma-Li Wong4, Julio Licino5 and Peng Zheng
+1,2,3Γ£ë
+┬⌐ The Author(s) 2025
+Major depressive disorder (MDD) is a serious mental disorder. Increasing evidence suggests that changes of gut microbiota are
+involved in pathogenesis of depression, yet the underlying mechanisms remains unknown. Here, chronic unpredictable mild stress
+(CUMS) mice model was constructed to mimic depression. We characterized the microbial composition and function of control,
+bedding exchange, and CUMS mice through 16S rRNA gene and metagenomic sequencing. Additionally, single-nucleus RNA
+sequencing (snRNA-seq) was used to compare the transcriptomic changes in the hypothalamus of these three groups. We found
+that replacing the bedding of CUMS mice with that of control mice could reverse the depressive-like behaviors. The microbial
+signatures of bedding exchange group trended towards the control group at the genus level. The abundance of
+g_norank_f_Muribaculaceae signi∩¼ücantly increased in the bedding exchange group compared to CUMS group. Meanwhile, we
+found that the CUMS mice were characterized by cell-speci∩¼üc transcriptomic changes in hypothalamus. Notably, the transcriptomes
+of excitatory neurons in the hypothalamus were mainly affected, and these changes could be effectively reversed by bedding
+exchange treatment. The gene modules analysis revealed that the gut microbiota mainly modulated glyoxylate and dicarboxylate
+metabolism as well as arginine biosynthesis in hypothalamic excitatory neurons. Our ∩¼ündings provide new insights into the
+pathogenesis of depression.
+Translational Psychiatry  (2025) 15:262 ; https://doi.org/10.1038/s41398-025-03479-0
+INTRODUCTION
+Major depressive disorder (MDD) is a serious mental disorder,
+leading to high economic and social costs [1]. Currently, the
+incidence rate of depression is obviously increased, especially
+under the prevalence of COVID-19 [2]. Many hypotheses, such as
+abnormalities in neural circuits and synaptic plasticity, had been
+suggested to explain the pathogenesis of depression, but the
+underlying mechanisms remains obscure. Meanwhile, antidepres-
+sant therapies based on existing theories only alleviate symptoms
+in about 50% of patients with depression [3]. Thus, it is crucial to
+explore novel mechanisms for depression.
+The gut microbiome is a signi∩¼ücant factor that affects the hostΓÇÖs
+health [4]. Accumulating evidence suggests that gut microbiota
+could regulate brain functions and behaviors via the microbiota-
+gut-brain (MGB) axis [5ΓÇô7]. Previous studies have shown that
+changes of gut microbiota were involved in the onset of
+depression [8ΓÇô11]. Gut microbiota dysbiosis serves as a double-
+edged sword in depression, offering a potential therapeutic
+avenue for depression. A prior review revealed that approximately
+178 probiotics have the potential to alleviate depression, yet most
+therapeutic regimens for depression utilizing probiotics are
+centered around Lactobacillus spp. and Bi∩¼üdobacterium spp [12].
+Meanwhile, some RCTs also showed the effectiveness of various
+probiotic species in treating depression [13ΓÇô15]. Hence, it is
+required to clarify the roles of MGB axis in depression.
+It is well known that the hypothalamus is one of the key brain
+regions involved in the pathogenesis of depression [16]. The
+hypothalamo-pituitary-adrenal (HPA) system functions as the
+ultimate regulatory pathway in stress responses, whereas stress
+is a pivotal factor in triggering depression [17, 18]. A previous
+study revealed that gut microbial dysbiosis in depressed mice may
+modulate hypothalamic neurotransmitters via short-chain fatty
+acids (SCFAs) [19]. Another study suggested that gut microbiota
+from MDD patients may participate in the pathogenesis of
+depression by inhibiting hypothalamic energy metabolism [20].
+However, to date, how the hypothalamus participates in the
+development of depression has not been fully elucidated. Due to
+the heterogeneity of neural cell types and their roles, bulk-tissue
+studies may obscure cellular change complexity and fail to explore
+cell interactions [21]. Previous studies have emphasized that
+certain subpopulations of neural cells are preferentially associated
+with the development of neuropsychiatric diseases [22ΓÇô25].
+Single-nucleus RNA sequencing (snRNA-seq) enables us to delve
+into the cellular heterogeneity of the central nervous system
+Received: 15 February 2025 Revised: 14 May 2025 Accepted: 11 July 2025
+1Department of Neurology, The First Af∩¼üliated Hospital of Chongqing Medical University, Chongqing, China. 2Key Laboratory of Major Brain Disease and Aging Research (Ministry
+of Education), Chongqing Medical University, Chongqing, China. 3Institute for Brain Science and Disease, Chongqing Medical University, Chongqing, China. 4Department of
+Psychiatry, College of Medicine, SUNY Upstate Medical University, Syracuse, NY, USA. 5Department of Psychiatry, Cornell University, Ithaca, NY, USA.
+Γ£ëemail: pengzheng_cqmu@yeah.net
+www.nature.com/tp
+Translational Psychiatry
+1234567890();,:
+
+=== PAGE 2 ===
+(CNS), distinguishing gene expression patterns among major cell
+types and pinpointing speci∩¼üc subtypes linked to disease [26].
+Using this method, we have successfully identi∩¼üed an in∩¼éamma-
+tory subtype of microglia in the prefrontal cortex in non-human
+primate depressed monkeys [25]. Thus, snRNA-seq opens up new
+investigative avenues into how the gut microbiome in∩¼éuences the
+transcriptomic signature of hypothalamus via the MGB axis in
+depressive model.
+Previously, by transplanting feces from patients with depression
+into germ-free mice, we found that the recipient mice exhibited a
+depressive phenotype relative to controls [27]. Recent group
+reported that, the healthy mice cohabiting with the depressed
+mice displayed depression-like behaviors, which may be involved
+in transmission of gut microbiota [28]. Chronic unpredictable mild
+stress (CUMS) is a reliable and effective rodent model, which can
+simulate the stressors suffered by depression patients [29]. In this
+study, CUMS mice model was constructed to mimic depression.
+Animals were divided into three groups: control, bedding
+exchange, and CUMS. The mice in the bedding exchange and
+CUMS groups will undergo 4 weeks of chronic stress. 16S rRNA
+gene and metagenomic sequencing were conducted to examine
+microbial composition and function. snRNA-seq was used to
+pro∩¼üle the cell-type-speci∩¼üc expression of hypothalamus, and to
+identify cell types highly associated with depressive-like behaviors.
+Finally, weighted gene co-expression network analysis (WGCNA)
+was applied to identify key modules and explore the correlation of
+hypothalamic genes, gut microbiome and microbial functions with
+depressive-like behaviors.
+MATERIALS AND METHODS
+Animals
+A total of 50 male adult C57BL/6 mice (6ΓÇô8 weeks) were purchased from
+the Chongqing Ensiweier Biotechnology Co. Ltd. (Chongqing, China). The
+sample size was determined based on the similar results from our previous
+study [30]. Ethics approval was obtained from the Ethics Committee of
+Chongqing Medical University (IACUC-CQMU-2023-0145). All methods
+were
+performed
+in
+accordance
+with
+the
+relevant
+guidelines
+and
+regulations. The work∩¼éow is displayed in Fig. 1A, B. Care and treatment
+of animals were complied with the requirements of Animal Use and Care of
+the National Institutes of Health. Mice were housed in groups of 5 under
+standard laboratory conditions (12-h light/dark cycle, 55 ┬▒ 5% humidity,
+21 ┬░C ┬▒ 2 ┬░C temperature and ad libitum access to food and water). After a
+1-week acclimation period, the control mice were housed in groups of 2,
+while the CUMS and bedding exchange mice were housed individually.
+Baseline Sucrose preference test (SPT) and Open ∩¼üeld test (OFT) were
+performed, then 48 similar baseline performance mice were included. The
+48 mice were randomly allocated into 3 groups (n = 16, each group).
+CUMS
+Mice in CUMS and bedding exchange group were subjected to the mild
+stress protocol in an unpredictable manner for 4 weeks Fig. 1B. The
+bedding exchange group mice received dirty bedding material from the
+control group weekly, over a span of 4 weeks during CUMS. Dirty
+bedding material containing feces and used bedding from control mice
+[31]. The CUMS regimen used in this study was adapted from Duan et al.
+[30], with slight modi∩¼ücations. The protocol consisted of nine stressors:
+(1) food deprivation for 24 h; (2) tail pinch for 1 min; (3) water
+deprivation for 24 h; (4) 45┬░ cage tilt for 24 h; (5) a soiled cage
+environment (200 mL water in 100 g padding) for 24 h; (6) strobe light
+stimulation (180 times/min) for 3 h; (7) restraint stress for 6 h (a well-
+ventilated 50 ml polypropylene conical tube, mice were not able to
+move forward or backward in tubes); (8) stand in hot water at 45 ┬░C for
+5 min (the water just covered the mouseΓÇÖs legs); (9) stand on ice for 5 min
+(avoid the impact of swimming on behavioral test). Brie∩¼éy, 2 stressors
+were executed daily and same stressor was not used for 3 consecutive
+days. During the experiment, all mice were housed in a quiet room.
+Environmental factors such as temperature, humidity and light exposure
+remained unchanged. The CUMS and bedding exchange mice received
+stress stimulation in a dedicated experimental chamber, followed by
+relocation to their home cages to minimize perturbation of the gut
+microbiota. Home cages of all mice were maintained in the same
+environment, except for weekly bedding replacement.
+Behavioral tests
+The behavioral tests were conducted by individuals who were blind to the
+grouping of the animals. Body weight measurement and fecal sample
+collection were conducted upon completion of CUMS.
+SPT.
+SPT was used to assess anhedonia of mice [32]. Mice were single
+housed and habituated with two bottles of puri∩¼üed water for 2 days,
+followed by two bottles of 1% sucrose for 2 days [33]. Animals were then
+deprived of water for 24 h. Then, one bottle of puri∩¼üed water and the other
+containing 1% sucrose solution were provided to each mouse for 12 h in
+the dark phase. The position of the two bottles will be switched after 6 h.
+Sucrose preference ratio was calculated by sucrose solution intake (g)/
+[sucrose solution intake (g) + water intake (g)].
+OFT.
+OFT was used to assess the overall exploratory and locomotor
+activity of the mice [34]. Animals were placed in the center of a box
+(45 ├ù 45 ├ù 45 cm) in a room with dim light for 5 min. A video-computerized
+tracking system above the box was used to videotaped and quanti∩¼üed the
+total movement distance and percentage of duration time spent in the
+center square of each mouse (SMART 3.0, Panlab, Spain). The box was
+cleaned by 75% alcohol before each animal was tested.
+Forced swim test (FST).
+FST was used to assess behavioral despair of mice
+[35]. The mice were individually placed in a plastic cylinder (30 cm
+high ├ù 15 cm internal diameter) with water (23ΓÇô25 ┬░C, 20 cm height) for
+6 min. A video-computerized tracking system was used to recorded and
+quanti∩¼üed the immobility of each mouse in the ∩¼ünal 4 min.
+16S rRNA gene sequence analysis
+Mice fecal samples were collected into a sterile tube and quickly stored in a
+refrigerator at ΓêÆ80 ┬░C. Total bacterial DNA extracted from fecal samples
+was performed using the E.Z.N.A ┬« DNA kit (Omega Bio-Tek, USA). The
+V3ΓÇôV4 region of the bacteria 16S rRNA gene was ampli∩¼üed with primers
+338 F
+(5ΓÇ▓-ACTCCTACGGGAGGCAGCAG-3ΓÇ▓)
+and
+806 R
+(5ΓÇ▓-GGAC-
+TACHVGGGTWTCTAAT-3ΓÇ▓) by the thermo cycler PCR system (GeneAmp
+9700, ABI, USA). The PCR reaction: 95 ┬░C for 3 min, followed by 27 cycles
+(95 ┬░C for 30 s, 55 ┬░C for 30 s, 72 ┬░C for 45 s), and a ∩¼ünal extension at 72 ┬░C
+for 10 min. Then the PCR reactions were performed in triplicate in a 20 ╬╝L
+mixture. Amplicons were extracted from a 2% agarose gel and then
+puri∩¼üed by the AxyPrep DNA Gel Extraction Kit (Axygen Biosciences, USA).
+QuantiFluorΓäó-ST (Promega, USA) was used to quantify the PCR products.
+Puri∩¼üed amplicons were paired-end sequenced (2 ├ù 300) on an Illumina
+MiSeq platform (Illumina, San Diego, USA). Amplicon sequence variants
+(ASVs) were obtained by DADA2 plugin in the Qiime2 (version 2020.2)
+pipeline with recommended parameters. DADA2 denoised sequences error
+rate was learned separately by run to infer the real biological sequence
+variants. To minimize the impact of sequencing depth on alpha and beta
+diversity measurements, the sequences were rare∩¼üed to 20,000 per
+sample, which still yielded an average GoodΓÇÖs coverage of 97.90%. The
+Naive bayes consensus taxonomy classi∩¼üer implemented in Qiime2 and
+the SILVA 16S rRNA database (v138) were utilized for the classi∩¼ücation
+of ASVs.
+Metagenomic analysis of fecal samples
+The metagenomic libraries sequenced by Illumina HiSeq2500 as we
+described previously [27]. Threshold exclusion in sequence quality control
+and genome assembly was performed according to our previous protocols
+[36]. The low-quality reads (length < 50 bp or with average quality
+value < 20) of raw sequencing reads were removed by fastp (version
+0.20.0). Reads were aligned to the Mus musculus reference genome by
+BWA (version 0.7.17) and any hit associated with the reads and their mated
+reads were removed. The unit of gene abundance was uni∩¼üed by reads per
+kilobase million. The function of nonredundant genes was annotated by
+Kyoto Encyclopedia of Genes and Genomes (KEGG). We aligned the
+metagenomic sequences to KEGG GENES according to BLAST (BLASTP
+V2.2.29+), and annotated the sequences with KEGG Orthology (KO)
+employing the Annotation System (V2.0), with an E-value cutoff of 1eΓÇô5.
+Then, the blast hits were ∩¼ültered by bitscore (greater than or equal to 60)
+and minimum alignment length (greater than or equal to 15 aa). The
+differences in the KEGG pathways and KEGG enzyme commission numbers
+W. Jiang et al.
+2
+Translational Psychiatry  (2025) 15:262 
+
+=== PAGE 3 ===
+(E.C.s) between CUMS and control mice were identi∩¼üed by linear
+discriminant analysis. The metagenomic sequencing data associated with
+this project have been deposited in the NCBI Short Read Archive database
+(Accession Number: PRJNA1233948).
+Extraction of single-cell nuclei
+The hypothalamus was dissected, snap frozen in liquid nitrogen (Fig. 1a).
+Then, the tissue was homogenized in 250 mM Sucrose, 10 mM Tris-HCl,
+3 mM MgAc2, 0.1%Triton X-100 (Sigma-Aldrich, USA), 0.1 mM EDTA,
+0.2 U/╬╝l RNase Inhibitor (Takara, Japan), according to previous study [37].
+Nuclei were puri∩¼üed by different concentrations of sucrose, and adjusted
+to ensure a nuclei concentration about 1000 nuclei/╬╝l for snRNA-Seq.
+10x library construction
+The sequencing libraries were generated by the 10x Genomics Chromium
+Controller Instrument and Chromium Single Cell 3ΓÇ▓V3.1 Reagent Kits (10X
+A
+C
+B
+0
+W0
+W1
+W2
+W3
+W4
+Adaptation
+CUMS modelling
+BW
+SPT
+sacrifice
+BW
+SPT
+BW
+SPT
+BW
+SPT
+BW
+SPT
+OFT
+FST
+Bedding from control mice
+Bedding exchange mouse
+Weekly
+Control 
+CUMS
+Exchange
+500
+1000
+1500
+2000
+2500
+Total distance(cm)
+OFT
+Control 
+CUMS
+Exchange
+0
+20
+40
+60
+Center time (s)
+OFT
+Control 
+CUMS
+Exchange
+0
+50
+100
+150
+200
+Immmobility time (s)
+Control 
+CUMS
+Exchange
+0
+20
+40
+60
+80
+100
+Sucrose perference (%)
+SPT
+Control 
+CUMS
+Exchange
+0
+10
+20
+30
+Body weight (g)
+Microbiota-Gut-Brain Axis
+Hypothalamus
+Metagenomics 
+& 16s rRNA
+Feces
+Ex
+Fib
+End
+Ast
+Int
+Mic
+OPC
+Oli
+Fig. 1
+Schematic of the experimental design and CUMS mice model. A Schematic of the experimental design. B The time schedule of
+experimental procedures. C Behavioral characteristics of Control, bedding exchange (Exchange) and CUMS mice (n = 16 per group). The
+statistical signi∩¼ücance was denoted on the rectangle (*p < 0.05; **p < 0.01; ***P < 0.001) CUMS Chronic Unpredictable Mild Stress, Open Field
+Test (OFT), Sucrose Preference Test (SPT), Forced swim test (FST), Body Weight (BW).
+W. Jiang et al.
+3
+Translational Psychiatry  (2025) 15:262 
+
+=== PAGE 4 ===
+Genomics, Pleasanton, USA). Single-cell gel-bead emulsions (GEMs) were
+generated by adding 1000 nuclei/╬╝l of nuclear suspension to each channel.
+Then, the GEMs was reverse-transcribed to cDNA, followed by index PCR
+ampli∩¼ücation. The ∩¼ünal library was quanti∩¼üed by High Sensitivity DNA chip
+on a Bioanalyzer 2200 (Agilent, USA) and sequenced on an Illumina
+NovaSeq 6000 sequencer in a 150 bp paired-end run.
+snRNA-seq and analysis
+The low-quality bases and adapter sequences were removed by Fastp
+(v0.18.0) with default ∩¼ültering parameters. The feature-barcode matrices
+were
+obtained
+through
+matching
+reads
+to
+the
+mouse
+genome
+(mm10_Ensembl_Ensembl92) using CellRanger v3.1.0. We performed
+down-sample analysis of mapped barcoded reads per cell in each sample
+to generate an aggregated matrix. We further excluded cells expressing
+fewer than 200 genes and cells with a mitochondrial Unique molecular
+identi∩¼üer (UMI) rate higher than 10%. The scaled data after cell
+normalization and regression were obtained using Seurat package
+(version: 3.1.4), based on the above expression matrix. Based on the
+scaled data, the top 10 principal components from a principal component
+analysis (PCA) were applied in uniform manifold approximation and
+projection (UMAP) dimension reduction. Signi∩¼ücant principal components
+were selected by the JackStraw procedure and ElbowPlot. Based on the
+above PCA analysis and graph-based cluster method, the unsupervised cell
+cluster was generated. Consistent with single-cell methods, the marker
+genes were calculated by FindAllMarkers (Wilcoxon) with default criteria.
+Simultaneously, new cell subtypes were identi∩¼üed by re-UMAP analysis,
+graph-based clustering, and marker analysis in the same cell type. The
+single-nucleus RNA sequencing data associated with this project have
+been deposited in the NCBI Short Read Archive database (Accession
+Number: PRJNA1235634).
+Differential gene expression analysis
+We identi∩¼üed differentially expressed genes (DEGs) among the
+samples with the FindMarkers function under the following criteria:
+(1) log FC > 0.25 or log FC < ΓêÆ0.25; (2) p_val_adj < 0.05. Next, we
+applied a weighting algorithm to balance the difference in the number
+of DEGs caused by unequal cell counts, allowing us to explore the cell
+types that were preferentially in∩¼éuenced in CUMS mice. Then, we
+calculated the number of DEGs through randomly sampling ten times
+(Mann-Whitney U test, two-sided). Pathway or gene ontology analysis
+was performed by retrieving and mapping gene sets according
+to KEGG.
+WGCNA
+WGCNA was performed to identify cell-speci∩¼üc gene modules related
+to depressive-like behaviors [25]. Pearson correlation was used to
+construct the network, and a signed Topological Overlap Matrix (TOM)
+was implemented. The cut height of module merging was 0.25. Gene
+modules exceeding the minimum size (30 genes) were detected. The
+resulting modules were correlated with the quanti∩¼üed depressive-like
+behaviors, and the correlations with |coef∩¼ücient| > 0.45 and P < 0.05
+were de∩¼üned as signi∩¼ücant behavior-associated modules. FisherΓÇÖs exact
+test was used to evaluate the spatial enrichment of gene modules, with
+a signi∩¼ücance threshold set at OR > 2 and FDR < 0.05.
+Statistical analysis
+The Student t-test, Mann-Whitney U test, Kruskal-Wallis Test or one-way
+analysis of variance (one-way ANOVA) was used when appropriate.
+Statistical result was presented as mean ┬▒ SEM. Beta-diversity was
+analyzed by ANOSIM analysis, and generated on the basis of Principal
+Co-ordinates Analysis (PCoA). The F value from permutational multi-
+variate analysis of variance (PERMANOVA) was utilized to detect
+differences between groups. Here, Spearman correlation analysis was
+used to determine the correlation between microbial taxa with
+depressive-like behaviors, as well as the correlation among the Genera,
+KO and Ex_genes (genes expressed in excitatory neurons). To ∩¼ünd out
+the potential correlation between gut and brain, the weighted
+correlation network analysis was used to identify the potential links
+in gut microbiota, KO and Ex_genes. SPSS, R package and GraphPad
+Prism version 9.5 were used to do the statistical analyses. Plots were
+generated from R package, Cytoscape 3.10 and GraphPad Prism version
+9.5. Statistical signi∩¼ücance level was set at p < 0.05.
+RESULTS
+Bedding exchange treatment ameliorates chronic stress
+induced depressive-like behaviors in mice
+Depression models were established by four weekΓÇÖs CUMS.
+There was no signi∩¼ücant difference in total distance and center
+time of the OFT among the three groups. Compared with
+control group, CUMS mice were characterized by increased of
+immobility time, decreased sucrose preference and body
+weight (BW). Compared with the CUMS group, the bedding
+exchange group exhibited a signi∩¼ücant trend towards the
+control group in terms of immobility time and sucrose
+preference. These results showed that the CUMS successfully
+induced depressive-like behaviors in mice, and the bedding
+exchange treatment could reverse the depressive-like beha-
+viors (Fig. 1C, n = 16). In addition, 4 weeks of chronic stress
+exposure induced signi∩¼ücant weight loss in both the CUMS
+and bedding exchange mice, but which did not impair their
+locomotor
+activity.
+These
+∩¼ündings
+indicate
+that
+the
+depression-like
+behaviors
+observed
+in
+our
+research
+are
+independent of locomotor ability.
+Bedding exchange treatment reverses some genera
+abundance in CUMS mice
+The
+PCoA
+model
+constructed
+using
+genera
+demonstrated
+signi∩¼ücant separation among the three groups (Fig. 2A, n = 8
+per group), and the bedding exchange group trended towards the
+control group in Component 1 (Fig. 2B). On the whole, the
+similarity between bedding exchange and control group was
+higher than that between CUMS and control group (Fig. 2C). The
+relative abundance of gut microbes at the genus level was shown
+in Fig. 2D. There were 4 genera signi∩¼ücantly reversed in bedding
+exchange group compared to CUMS group: g_norank_f_Muriba-
+culaceae, g_Lactobacillus, g_Lachnospiraceae_UCG-006, g_Negativi-
+bacillus (Fig. 2E). Meanwhile, the spearman correlation analysis
+was performed between these 4 reversed genera and depressive-
+like behaviors. The results of correlation showed that both
+immobility
+time
+and
+sucrose
+preference
+were
+signi∩¼ücantly
+correlated
+with
+g_Lachnospiraceae_UCG-006,
+immobility
+time
+was
+differentially
+correlated
+with
+g_Negativibacillus,
+sucrose
+preference was differentially correlated with g_norank_f_Muriba-
+culaceae and g_Lactobacillus (Fig. 2F). Furthermore, the in∩¼éuence
+of bedding exchange treatment on genera commonly found in
+depression was also explored. Compared with control group,
+CUMS group showed a signi∩¼ücant decrease in Akkermansia and
+Bi∩¼üdobacterium, while showing an increase in Blautia, Alistipes and
+Bacteroides. (Supplementary Fig. 1A). In addition, the spearman
+correlation
+analysis
+of
+these
+5
+genera
+and
+depressive-like
+behaviors was performed. The immobility time and sucrose
+preference were signi∩¼ücantly correlated with Akkermansia and
+Bi∩¼üdobacterium (Supplementary Fig. 1B).
+snRNA-seq pro∩¼üling of hypothalamus
+A total of 15 hypothalamus samples from the three groups were
+isolated for nuclear extraction and snRNA-seq (n = 5, each group).
+After raw data quality control, alignment and UMI ∩¼ültering, we
+captured 202,980 nuclei from the hypothalamus. Next, we
+removed nuclei with low gene expression and high mitochondrial
+DNA (mtDNA) gene ratio, and 167,062 nuclei remained. Then,
+doublet nuclei were identi∩¼üed and removed, 166,867 nuclei
+remained for subsequent analyses (Supplementary Table S1).
+Among all 25,251 genes mapped to the Mus musculus genome.
+We identi∩¼üed 33 distinct clusters in the hypothalamus, which are
+annotated into eight major cell types based on the expression of
+well-established marker genes (Supplementary Fig. 1C, Fig. 3A).
+Here, excitatory neurons (Ex; marked by Slc17a6, Cacna2d1 and
+Ntng1), interneurons (Int; marked by Gad1, Gad2 and Nrxn3),
+microglia (Mic; marked by Hexb, Ctss and P2ry12), astrocytes (Ast;
+W. Jiang et al.
+4
+Translational Psychiatry  (2025) 15:262 
+
+=== PAGE 5 ===
+marked by Slc1a3, Apoe and Slc1a2), oligodendrocytes (Oli;
+marked by Mag, Mbp and Mog), oligodendrocyte progenitor cells
+(OPC; marked by Vcan, Pdgfra and Neu4), ∩¼übroblast (Fib; marked
+by Ptgds, Col1a2, Mgp and Fn1) and endotheliocyte (End; marked
+by Rgs5, Vtn and Ly6c1) were showed in a dot plot (Fig. 3B).
+Cell-type-speci∩¼üc transcriptomic changes in CUMS mice
+We compared cell-type gene expression differences between the
+CUMS and controls, identifying 195 DEGs across six major cell
+types in hypothalamus, including 114 upregulated genes and 81
+downregulated genes (Fig. 3C and Supplementary Table S2). Gene
+W. Jiang et al.
+5
+Translational Psychiatry  (2025) 15:262 
+
+=== PAGE 6 ===
+changes were cell-type speci∩¼üc, only 24 DEGs were shared by at
+least two cell types (Fig. 3D and Supplementary Table S2). The
+bedding exchange treatment reversed most of the DEGs ranging
+from
+90.24ΓÇô96.77%
+in
+the
+major
+cell
+types
+(Fig.
+3E
+and
+Supplementary Table S3). To eliminate the inherent confounding
+effects of unequal captured cell ratios, we conducted a DEGs
+burden analysis by down-sampling the data and comparing the
+same number of nuclei across all six major cell types, repeating
+the process ten times. We found that excitatory neurons had the
+largest number of DEGs in hypothalamus, which suggests that
+excitatory neurons were preferentially impacted among the six
+major cell types in hypothalamus (Fig. 3F).
+These cell-speci∩¼üc genes also exhibited signi∩¼ücant differences in
+functional enrichment of KEGG pathways. The DEGs in excitatory
+neurons were mainly enriched in synaptic function (Glutamatergic
+synapse, Synaptic vesicle cycle, GABAergic synapse) and metabolic
+pathways (Arginine biosynthesis; Glyoxylate and dicarboxylate
+metabolism; Alanine, aspartate and glutamate metabolism) (Fig.
+4A). The DEGs in interneurons were mainly concentrated in
+metabolism pathways (Phosphonate and phosphinate metabo-
+lism; Glycerophospholipid metabolism). However, the DEGs in glial
+cells were mainly concentrated in pathways related to immunity
+and in∩¼éammation (Sphingolipid metabolism, HIF-1 signaling
+pathway, AMPK signaling pathway, FoxO signaling pathway,
+Notch signaling pathway, mTOR signaling pathway). Similarly,
+majority of changed functional pathways were reversed by
+bedding exchange (Fig. 4A).
+In addition, co-expression network analysis of DEGs was
+performed to explore potential cell-type interactions. Here, a total
+of 73 DEGs were included in the network analyses, and assembled
+into one gene cluster for their high gene expression correlations
+(Fig. 4B). The two cores of the gene cluster were constituted by
+signi∩¼ücantly up-regulated genes (Avp, Slc17a6) and signi∩¼ücantly
+down-regulated genes (Plp1, Mbp, and Hspa8) in excitatory
+neurons (Fig. 4B, C). To further understand the importance,
+centrality, and stability of each DEG of excitatory neurons in the
+network, the network connection parameters BetweennessCen-
+trality, ClosenessCentrality and Stress were visualized by the
+bubble diagram (Fig. 4D and Supplementary Table S4). We found
+that signi∩¼ücantly up-regulated genes (Avp, Slc17a6) and signi∩¼ü-
+cantly down-regulated genes (Plp1, Mbp, and Hspa8) in excitatory
+neurons play a crucial role in the centrality and stability aspects of
+the co-expression network (Fig. 4C, D). These results suggested
+that the DEGs in excitatory neurons may play a core role in
+modulation of the differences between CUMS and control mice.
+Cell-type gene modules and excitatory neurons
+subpopulations associated with depression
+WGCNA was used to identify depressive-associated gene modules
+and dissect the contribution of six main cell types. A total of 106
+modules were identi∩¼üed in six cell types (Ex, 21; Int, 18; Ast, 18;
+Mic, 16; Oli, 17; OPC, 16). Compared with other cell types,
+excitatory neurons had the most gene modules that were
+signi∩¼ücantly correlated with depressive-like behavioral indices
+and CUMS (Fig. 4E and Supplementary Fig. 2). Two gene modules
+(black M1 and midnightblue M2) were speci∩¼ücally associated with
+immobility time and remained unaffected by BW. Next, in order to
+verify whether these two speci∩¼üc gene modules were linked with
+major neuropsychiatric disorders. We examined the iPSYCH [38]
+and FinnGen [39] catalog of published genome-wide association
+studies (GWAS), and found that 182 genes were implicated in
+mental disorders (Fig. 5A and Supplementary Table S5). The black
+module, predominantly enriched with genes related to depres-
+sion, was mainly associated with signal transduction, immune, and
+metabolism pathways (Fig. 5B). Given excitatory neurons were
+mainly affected, we further clari∩¼üed how excitatory neurons
+subpopulations changed. A re-clustering analysis of excitatory
+neurons was performed, yielding 7 subpopulations in hypothala-
+mus (Ex1 to Ex7; Fig. 5C). Here, Ex1 (marked by Fgf14), Ex2
+(marked by Zdbf2), Ex3 (marked by Gda and Esyt3), Ex4 (marked
+by Cpne9 and Col19a1), Ex5 (marked by Htr2c), Ex6 (marked by
+Nr4a2 and Satb1) and Ex7 (marked by Zic1, Ptpn3 and Nr2f1) were
+showed in a dot plot (Fig. 5D). The cell proportion of Ex1, Ex2 and
+Ex6 was signi∩¼ücantly different between the CUMS and control-
+mice. Compared with the CUMS group, the bedding exchange
+group converged towards the control group in cell proportion of
+Ex1, Ex2, and Ex6 (Fig. 5E). Furthermore, we investigated the
+function of 7 subpopulations within excitatory neurons. Compared
+with Ex2 and Ex6, Ex1 showed signi∩¼ücant functional enrichment
+(Fig. 5F). Among the pathways enriched in Ex1, PI3K-Akt signaling
+pathway was the most signi∩¼ücantly enriched pathway. Previous
+studies showed the PI3K/AKT pathway was an essential signaling
+pathways in neurons, which involved in the pathogenesis of
+depression and may be a potential pathway in the treatment of
+depression [40, 41]. These results indicate that excitatory neurons,
+especially Ex1, may be the main cell type involved in the
+pathogenesis of depression.
+The potential communication bridge between gut and brain
+As bedding exchange treatment could reverse the composition of
+the
+gut
+microbiome
+as
+well
+as
+the
+major
+DEGs
+in
+the
+hypothalamus. However, how the reversed gut microbiome
+interacts with the reversed DEGs in the hypothalamus remains
+unknown. Next, we used metagenomic analysis to explore the
+function of gut microbiome. We aligned the metagenomic
+sequences to KEGG GENES according to BLAST, and annotated
+the sequences with KO employing the Annotation System. Linear
+discriminant analysis was used to compare the KEGG pathways of
+the fecal microbiomes between the CUMS and control mice,
+which yielded 41 KEGG pathways that were responsible for
+discriminating the fecal microbiomes of the two groups (Fig. 6A).
+Interestingly, we found that 17 of the 41 KEGG pathways
+overlapped with the pathways associated with DEGs in six major
+cell types of the hypothalamus (Figs. 4A, 6A; marked with red).
+This result suggested the potential communication between gut
+microbes and hypothalamus.
+Next, WGCNA was utilized to identify correlations among genes
+expressed in excitatory neurons,
+the gut microbiome and
+microbial functions. This analysis clustered the 168 genera, 9950
+KO and 16,383 Ex_gene into 29 different modules (Fig. 6B). Three
+modules (blue M, darkred M, and lightcyan M) were signi∩¼ücantly
+correlated with immobility time. However, only blue M exhibited
+negative correlation with immobility time, which indicated that it
+may be a MGB axis module with reversal function. The blue M
+Fig. 2
+Gut microbial characteristics of control, bedding exchange and CUMS mice. A At the genus level, PCoA showed, compared to CUMS
+mice, gut microbial composition of bedding exchange mice exhibits a reversal trend towards the Control mice (n = 8 per group). B At
+component1 of PCoA, compared to CUMS mice, bedding exchange mice exhibit a reversal trend towards the Control mice. C On the whole,
+the similarity between bedding exchange and Control mice was higher than that between CUMS and Control mice, as a larger F-value
+indicates a more signi∩¼ücant difference between groups. D Relative abundance of gut microbes at the genus level. E After bedding exchange
+treatment, the genus that were reversed in the bedding exchange group compared to the CUMS group. F Spearman correlation between the
+reversed bacterial and depressive-like behaviors. Red rectangle indicates positive associations between these microbial species and behavior
+indices, gray rectangle indicates negative associations (n = 8 per group). The statistical signi∩¼ücance was denoted on the rectangle (*p < 0.05;
+**p < 0.01). PCoA principal co-ordinates analysis, CUMS Chronic Unpredictable Mild Stress, Exchange bedding exchange.
+W. Jiang et al.
+6
+Translational Psychiatry  (2025) 15:262 
+
+=== PAGE 7 ===
+Fig. 3
+Cell types and DEGs speci∩¼ücity in hypothalamus of CUMS mice. A UMAP visualization shows clustering of 166,867 nuclei after
+removing doublets, colored by annotated cell types. Ex excitatory neuron, Int interneuron, Mic microglia, Ast astrocyte, Oli oligodendrocyte,
+OPC oligodendrocyte progenitor cells, Fib ∩¼übroblast, End endotheliocyte (n = 5 per group). B The bubble plot showed the expression levels
+and distribution of representative cell-type marker genes in hypothalamus. C Numbers of up and down regulated DEGs in each cell type.
+D Upset diagram describe 195 cell-speci∩¼üc DEGs of six major cell types in hypothalamus. E After bedding exchange treatment, reversed DEGs
+of six major cell types in hypothalamus. F DEGs (CUMS vs Control) down-sampling analysis showed greater excitatory neuron gene
+dysregulations in the hypothalamus (10 times repetition, MannΓÇôWhitney test, two-sided; **P < 0.01, ***P < 0.001, ****P < 0.0001). DEGs
+differentially expressed genes. CUMS Chronic Unpredictable Mild Stress.
+W. Jiang et al.
+7
+Translational Psychiatry  (2025) 15:262 
+
+=== PAGE 8 ===
+Fig. 4
+Functions and characteristics of DEGs in six major cell types. A DEGs involved KEGG pathways in six major cell types. *Labeled
+pathways involving reversed DEGs. B Co-expression network of DEGs in six major cell types. C Volcano plots of DEGs within excitatory
+neurons. D Importance of DEGs within excitatory neurons in co-expression network. E WGCNA modules of excitatory neuron and depressive-
+like behavioral. The color (blue to red) indicates the coef∩¼ücient between the expression of gene modules and depressive-like behaviors
+(*p < 0.05, **p < 0.01, ***P < 0.001, Pearson correlation, two-sided). Ex excitatory neuron, DEGs differentially expressed genes, WGCNA
+weighted gene co-expression network analysis.
+W. Jiang et al.
+8
+Translational Psychiatry  (2025) 15:262 
+
+=== PAGE 9 ===
+Fig. 5
+Role of speci∩¼üc gene modules within excitatory neurons as well as excitatory neuron subpopulation associated with depression.
+A Circos plot showed the gene modules of excitatory neurons speci∩¼ücally associated with immobility time, Ex M1 (black) and Ex M2
+(midnightblue), enrichment in mental disorders. B KEGG pathway of speci∩¼üc-module genes (Ex M1 and Ex M2). C UMAP of seven
+subpopulations in Ex. D Bubble plot showed the expression levels and distribution of marker genes in seven Ex subpopulations. E Cell
+proportion of seven Ex subpopulations in Control, CUMS and bedding exchange group (n = 5 per group). The statistical signi∩¼ücance was
+denoted on the rectangle (*p < 0.05; **p < 0.01). F KEGG pathway of seven Ex subpopulations. Ex excitatory neuron, M module, KEGG Kyoto
+Encyclopedia of Genes and Genomes, CUMS Chronic Unpredictable Mild Stress, Exchange bedding exchange.
+W. Jiang et al.
+9
+Translational Psychiatry  (2025) 15:262 
+
+=== PAGE 10 ===
+Fig. 6
+The potential communication bridge between gut and brain. A Fecal metagenomics analysis showed that most of the functional
+pathways of microbial genomes overlapped with DEGs involved pathways in hypothalamus. B Genera, KO, Ex_genes and depressive-like behavioral
+WGCNA module. The color (gray to red) indicates the coef∩¼ücient between the expression of gene modules and depressive-like behaviors (*p < 0.05,
+**p < 0.01, ***P < 0.001, Pearson correlation, two-sided). C Spearman correlation between the reversed genus, 4 special KOs and 6 key Ex_genes. Red
+rectangle indicates positive associations, gray rectangle indicates negative associations, all the associations were based on statistical signi∩¼ücance
+(p < 0.05). D Co-expression network of reversed genus, 4 special KOs and 6 key Ex_genes. E After bedding exchange treatment, the expression of 6
+key Ex_genes. Ex excitatory neuron, Ex_genes genes expressed in excitatory neurons, WGCNA weighted gene co-expression network analysis, KEGG
+Kyoto Encyclopedia of Genes and Genomes, KO KEGG Orthology.
+W. Jiang et al.
+10
+Translational Psychiatry  (2025) 15:262 
+
+=== PAGE 11 ===
+contained 5 genera (1 reversed), 995 KOs (322 reversed), and 930
+Ex_genes (307 reversed) (Supplementary Table S6). We further
+conducted a spearman correlation analysis on the reversed genus,
+KO, and Ex_gene in the blue M. The reversed genus (g_nor-
+ank_f_Muribaculaceae) in blue M was signi∩¼ücantly correlated with
+288 KOs and 167 Ex_genes (p < 0.05). We aligned each of the 288
+KOs to the KEGG database and found that K00024 (EC:1.1.1.37,
+malate dehydrogenase), K00382 (EC:1.8.1.4, dihydrolipoyl dehy-
+drogenase), K01577 (EC:4.1.1.8, oxalyl-CoA decarboxylase), and
+K01438 (EC:3.5.1.16, acetylornithine deacetylase) were involved in
+the glyoxylate and dicarboxylate metabolism as well as arginine
+biosynthesis. Additionally, both pathways overlapped between
+the functions of gut microbiota and DEGs in hypothalamus,
+speci∩¼ücally enriched by DEGs of excitatory neurons (Figs. 4A, 6A;
+marked with red). To further explore the relationship between 4
+special KOs with reversed Ex_gene, Spearman correlation analysis
+was performed. Six reversed genes (Slc17a6, Drd2, Htr5a, Nxph4,
+Grp, and F2r) were signi∩¼ücantly negatively correlated with the
+4 special KOs (Fig. 6CΓÇôE and Supplementary Fig. 3; p < 0.05). These
+6 genes, due to their high gene expression correlations, were
+assembled into one unsupervised gene cluster (Fig. 6D). Together,
+our ∩¼ündings suggest that alteration of gut microbiota (especially
+the genus from Muribaculaceae) may modulate depressive-like
+behaviors through glyoxylate and dicarboxylate metabolism as
+well as arginine biosynthesis in hypothalamic excitatory neurons.
+DISCUSSION
+Accumulating evidence suggest that gut microbiota may attribute
+to the onset of depression. Here, we found that the microbial
+composition and depressive behaviors were reversed by replacing
+the bedding. Using the snRNA-seq sequencing, we found that the
+depressive mice was characterized by the most signi∩¼ücant
+transcriptome changes of excitatory neurons in hypothalamus,
+and these changes could be effectively reversed by bedding
+exchange treatment. Functionally, the gut microbiota mainly
+attributed to the depressive behaviors by modulating the gut-
+brain glyoxylate and dicarboxylate metabolism as well as arginine
+biosynthesis. A prior study demonstrated that antidepressants
+could alleviate symptoms of MDD patients by modulating the
+glyoxylate and dicarboxylate metabolism [42]. The pathway of
+arginine biosynthesis is involved in the therapeutic response to
+escitalopram in patients with MDD [43]. These indicate that the
+identi∩¼üed metabolic pathways in our study play essential roles in
+antidepressant mechanisms.
+In this study, we replaced the bedding of CUMS mice with that of
+control mice, and this resulted in the abundance of four genera
+(g_norank_f_Muribaculaceae, g_Lactobacillus, g_Lachnospiraceae_UCG-
+006, and g_Negativibacillus) being signi∩¼ücantly reversed in the
+bedding exchange group compared to the CUMS group. The
+g_norank_f_Muribaculaceae was the most abundant genus, which
+signi∩¼ücantly decreased in the CUMS group. The g_norank_f_Muriba-
+culaceae was also positively correlated with sucrose preference results
+and negatively correlated with immobility time, suggesting that it
+may serve as a probiotic in our study. Muribaculaceae is a family of
+bacteria within the order Bacteroidales. Previous studies showed that
+Muribaculaceae, as a potential probiotic bacterial family capable of
+producing SCFAs, may alleviate in∩¼éammatory bowel disease, obesity,
+lung infections, and type 2 diabetes [44, 45]. Our ∩¼ünding aligns with
+previous conclusions that Muribaculaceae is a potential probiotic,
+which suggest that Muribaculaceae may be a promising candidate
+among probiotics for alleviating depression. Furthermore, our study
+also found that the CUMS mice exhibited a signi∩¼ücant decrease in
+Akkermansia and Bi∩¼üdobacterium, accompanied by an enrichment of
+Lachnospiraceae, Alistipes and Bacteroides. A previous study showed
+that in the social defeat stress model, the abundance of Bacteroides
+and Lachnospiraceae was signi∩¼ücantly increased, while the abundance
+of Akkermansia was signi∩¼ücantly decreased [46]. A clinical study
+showed that Bi∩¼üdobacterium counts in the gut microbiota of MDD
+patients was signi∩¼ücantly decreased [47]. Another study suggested
+that Alistipes depletion could alleviate depression-like behaviors in
+mice [48]. This suggests that changes in gut microbiota are largely
+consistent across different depression models and human.
+In recent years, signi∩¼ücant advancements have been achieved
+in understanding the impact of the gut microbiome on the brain,
+yet the transcriptional changes at the single-cell level remain
+unelucidated [6, 7, 49]. Here, we found that the alteration of gut
+microbiome could lead to systematic changes in the transcription
+of hypothalamic neuronal and glial cells. Among them, excitatory
+neurons were most vulnerable to be in∩¼éuenced by the altered gut
+microbiome. Most DEGs derived from excitatory neurons could be
+reversed by bedding exchange treatment. In excitatory neurons,
+signi∩¼ücantly up-regulated genes (Avp, Slc17a6) played a crucial
+role in the interactions among six major cell types in the
+hypothalamus. As a key regulator of stress response, over-
+activation of the Avp gene may result in hyperfunction of the
+HPA axis, ultimately leading to depressive symptoms. Thus,
+regulating the expression of Avp gene may be a potential
+treatment for depression [50ΓÇô52]. Slc17a6, which encoding
+vesicular glutamate transporter 2 (VGLUT2), plays a pivotal role
+in both the transport of neurotransmitter glutamate and synaptic
+remodeling processes [53, 54]. Notably, disruptions in glutama-
+tergic neurotransmission and synaptic remodeling are involved in
+the pathogenesis of depression [55ΓÇô59]. Consequently, regulating
+the expression of Slc17a6 may emerge as a promising new target
+for the treatment of depression. Furthermore, we identi∩¼üed a
+unique subtype of hypothalamic excitatory neurons (Ex1), which
+was reversed by the bedding exchange treatment and involved in
+PI3K-Akt signaling pathway. As is known, the PI3K-Akt signaling
+pathway is involved in the pathogenesis of depression and may
+be a potential treatment target [40, 60]. Interestingly, the up-
+regulated gene Avp in excitatory neurons may be involved in the
+regulation of the PI3K-Akt signaling pathway [61, 62]. Our results
+indicate that excitatory neurons in hypothalamus may be the
+primary cell type to be affected by depression, and this effect
+could be ameliorated by bene∩¼ücial gut microbiota.
+Previous studies con∩¼ürmed that gut microbiome participate in
+the regulation of the MGB axis through metabolic pathways, yet
+the altered metabolic pathways were diverse [9, 63ΓÇô65]. In our
+study, we found that Muribaculaceae (potential probiotic) may
+ameliorate disruptions of excitatory neurons in hypothalamus
+through two metabolic pathways (glyoxylate and dicarboxylate
+metabolism, arginine biosynthesis). In the two metabolic path-
+ways, we identi∩¼üed four special KOs (K00024, K00382, K01577, and
+K01438), which may serve as the key enzymes regulating
+hypothalamic
+depression-related
+genes.
+K00024
+(EC:1.1.1.37,
+malate dehydrogenase), K00382 (EC:1.8.1.4, dihydrolipoyl dehy-
+drogenase) and K01577 (EC:4.1.1.8, oxalyl-CoA decarboxylase) are
+associated
+with
+carbohydrate
+metabolism,
+while
+K01438
+(EC:3.5.1.16, acetylornithine deacetylase) is primarily associated
+with amino acid metabolism. Although most studies have shown
+that carbohydrate metabolism and amino acid metabolism are
+involved in depression, the key regulatory molecules of these
+metabolic pathways have rarely been explored, particularly
+regarding
+how
+probiotics
+improve
+depressive
+symptoms
+[27, 66, 67]. The main role of K00024 (EC:1.1.1.37, malate
+dehydrogenase) in cellular metabolism is catalyzing the reversible
+conversion of malate to oxaloacetate. Dysregulation of K00024
+activity is linked to various metabolic disorders and neurological
+diseases, making it a potential therapeutic target for drug
+development in treating these conditions [68ΓÇô71]. K00382 (EC:
+1.8.1.4, dihydrolipoyl dehydrogenase) is involved in the tricar-
+boxylic acid (TCA) cycle, promotes browning of white adipose
+tissue in mice, thereby offering a potential treatment prospect for
+obesity and obesity-related diseases in the future [72]. These
+results suggest that K00024 and K00382 may be two potential
+W. Jiang et al.
+11
+Translational Psychiatry  (2025) 15:262 
+
+=== PAGE 12 ===
+drug targets for depression. In future studies, we can investigate
+behavioral
+changes
+in
+depressed
+mice
+via
+Muribaculaceae
+supplementation and subsequent exploration of hypothalamic
+excitatory neuron (Ex1) alterations, aiming to develop novel
+therapeutic strategies for depression. Additionally, developing
+drugs that activate metabolic enzymes (e.g., K00024, K00382,
+K01577, and K01438) to clarify their potential role in alleviating
+depressive symptoms.
+Our previous study demonstrated that gut microbiome
+disturbance may play a causal role in the development of
+depression [27], indicating that microbial-targeted therapy may
+hold promise for alleviating depression symptoms. Increasing
+evidence indicates that probiotics may alleviate mental dis-
+orders
+[73ΓÇô75],
+but
+how
+probiotics
+modulate
+depressive
+phenotypes via genes in the brain remains unknown. In this
+study, we demonstrated that bedding from control mice could
+reverse both the gut microbiome composition and hypothala-
+mic
+gene
+expression
+in
+CUMS
+mice.
+More
+notably,
+the
+g_norank_f_Muribaculaceae (reversed genus) interacts with the
+6 key reversed genes (Slc17a6, Drd2, Htr5a, Nxph4, Grp, and F2r)
+in the hypothalamus through 4 special reversed KOs (K00024,
+K00382, K01577, and K01438). snRNA-seq analysis revealed that
+excitatory neurons (marked by Slc17a6) was the main cell type
+involved in the pathogenesis of depression. Previous studies
+showed that Htr5a, Drd2, and Grp were clearly associated with
+depression [76ΓÇô78]. These ∩¼ündings suggest that the g_nor-
+ank_f_Muribaculaceae interacts with genes associated with
+depression in the hypothalamus, potentially modulated by four
+key enzymes. Our ∩¼ündings provide new evidence for how the
+gut microbiome in∩¼éuences brain function through the MGB at
+single-cell molecular resolution. Furthermore, these ∩¼ündings
+have the potential to enhance our understanding of the
+pathophysiological mechanisms underlying depression as well
+as therapies for depression via the MGB axis.
+There are some limitations of our research: i) Although we have
+provided evidence that the reversed gut microbiota may interact
+with genes linked to depression in the hypothalamus, fecal
+transplantation experiments or single bacterium transplantation
+experiment should be conducted to further con∩¼ürm our ∩¼ündings;
+ii) The ∩¼éuctuation of hormone physiological cycles in female mice
+may affect behavioral results. Therefore, male mice were carried
+out in our research. Future experiments involving female mice
+could be explored; iii) Our study exclusively targeted the
+hypothalamus, necessitating additional research into the impacts
+of gut microbiome on transcriptome changes in other brain areas
+to gain a more comprehensive understanding of the MGB axis; iv)
+Although our research provides new insights into the gut-brain
+axisΓÇÖs role in depression pathogenesis, but insuf∩¼ücient to establish
+causality between gut microbiota alterations and transcriptomic
+changes, nor do elucidate the speci∩¼üc mechanisms underlying
+gut-brain communication. v) We evaluated alternation of gut
+microbiota after CUMS. Whether the observed microbiota shifts
+and associated behavioral effects persist over time requires further
+investigation.
+CONCLUSIONS
+In this study, we demonstrated that replacing the bedding of
+CUMS mice with that of control mice could reverse the depressive-
+like behavior. The altered gut microbiota led to changes in the
+transcriptomes of excitatory neurons in the hypothalamus. The
+gut microbiota interacts with genes associated with depression in
+the hypothalamus, potentially modulated by enzymes involved in
+glyoxylate and dicarboxylate metabolism as well as arginine
+biosynthesis. Our ∩¼ündings provide a new perspective to uncover
+the pathogenesis of depression as well as therapies for depression
+via the MGB axis.
+DATA AVAILABILITY
+The datasets used during the current study are available from the corresponding
+author on reasonable request.
+REFERENCES
+1. Yan G, Zhang Y, Wang S, Yan Y, Liu M, Tian M, et al. Global, regional, and national
+temporal trend in burden of major depressive disorder from 1990 to 2019: an
+analysis of the global burden of disease study. Psychiatry Res. 2024;337:115958.
+2. COVID-19 Mental Disorders Collaborators. Global prevalence and burden of
+depressive and anxiety disorders in 204 countries and territories in 2020 due to
+the COVID-19 pandemic. Lancet. 2021;398:1700ΓÇô12.
+3. Akil H, Gordon J, Hen R, Javitch J, Mayberg H, McEwen B, et al. Treatment
+resistant depression: a multi-scale, systems biology approach. Neurosci Biobehav
+Rev. 2018;84:272ΓÇô88.
+4. Armet AM, Deehan EC, OΓÇÖSullivan AF, Mota JF, Field CJ, Prado CM, et al.
+Rethinking healthy eating in light of the gut microbiome. Cell Host Microbe.
+2022;30:764ΓÇô85.
+5. Loh JS, Mak WQ, Tan LKS, Ng CX, Chan HH, Yeow SH, et al. Microbiota-gut-brain
+axis and its therapeutic applications in neurodegenerative diseases. Signal
+Transduct Target Ther. 2024;9:37.
+6. Fan S, Guo W, Xiao D, Guan M, Liao T, Peng S, et al. Microbiota-gut-brain axis
+drives overeating disorders. Cell Metab. 2023;35:2011ΓÇô27.
+7. Wang Q, Yang Q, Liu X. The microbiota-gut-brain axis and neurodevelopmental
+disorders. Protein Cell. 2023;14:762ΓÇô75.
+8. Deng Y, Zhou M, Wang J, Yao J, Yu J, Liu W, et al. Involvement of the microbiota-
+gut-brain axis in chronic restraint stress: disturbances of the kynurenine meta-
+bolic pathway in both the gut and brain. Gut Microbes. 2021;13:1ΓÇô16.
+9. Amin N, Liu J, Bonnechere B, Dehkordi M, Arnold M, Batra R, et al. Interplay of
+metabolome and gut microbiome in individuals with major depressive disorder
+vs control individuals. JAMA Psychiatry. 2023;80:597ΓÇô609.
+10. Simpson CA, Diaz-Arteche C, Eliby D, Schwartz OS, Simmons JG, Cowan CS, et al.
+The gut microbiota in anxiety and depression - a systematic review. Clin Psychol
+Rev. 2021;83:101943.
+11. Liu L, Wang H, Chen X, Zhang Y, Zhang H, Xie P, et al. Gut microbiota and its
+metabolites in depression: from pathogenesis to treatment. EBioMedicine.
+2023;90:104527.
+12. Liu L, Wang H, Zhang H, Chen X, Zhang Y, Wu J, et al. Toward a deeper under-
+standing of gut microbiome in depression: the promise of clinical applicability.
+Adv Sci. 2022;9:e2203707.
+13. Schaub AC, Schneider E, Vazquez-Castellanos JF, Schweinfurth N, Kettelhack C,
+Doll JP, et al. Clinical, gut microbial and neural effects of a probiotic add-on
+therapy in depressed patients: a randomized controlled trial. Transl Psychiatry.
+2022;12:227.
+14. Tian P, Chen Y, Zhu H, Wang L, Qian X, Zou R, et al. Bi∩¼üdobacterium breve
+CCFM1025 attenuates major depression disorder via regulating gut microbiome
+and tryptophan metabolism: a randomized clinical trial. Brain Behav Immun.
+2022;100:233ΓÇô41.
+15. Zhang X, Chen S, Zhang M, Ren F, Ren Y, Li Y, et al. Effects of fermented milk
+containing lacticaseibacillus paracasei strain shirota on constipation in patients
+with depression: a randomized, double-blind, placebo-controlled trial. Nutrients.
+2021;13:2238.
+16. Cui L, Li S, Wang S, Wu X, Liu Y, Yu W, et al. Major depressive disorder: hypothesis,
+mechanism, prevention and treatment. Signal Transduct Target Ther. 2024;9:30.
+17. Bao AM, Meynen G, Swaab DF. The stress system in depression and neurode-
+generation: focus on the human hypothalamus. Brain Res Rev. 2008;57:531ΓÇô53.
+18. Yang L, Zhao Y, Wang Y, Liu L, Zhang X, Li B, et al. The effects of psychological
+stress on depression. Curr Neuropharmacol. 2015;13:494ΓÇô504.
+19. Wu M, Tian T, Mao Q, Zou T, Zhou CJ, Xie J, et al. Associations between disordered
+gut microbiota and changes of neurotransmitters and short-chain fatty acids in
+depressed mice. Transl Psychiatry. 2020;10:350.
+20. Qi X, Zhong X, Xu S, Zeng B, Chen J, Zang G, et al. Extracellular matrix and
+oxidative phosphorylation: important role in the regulation of hypothalamic
+function by gut microbiota. Front Genet. 2020;11:520.
+21. Ofengeim D, Giagtzoglou N, Huh D, Zou C, Yuan J. Single-cell RNA sequencing:
+unraveling the brain one cell at a time. Trends Mol Med. 2017;23:563ΓÇô76.
+22. Keren-Shaul H, Spinrad A, Weiner A, Matcovitch-Natan O, Dvir-Szternfeld R,
+Ulland TK, et al. A unique microglia type associated with restricting development
+of AlzheimerΓÇÖs disease. Cell. 2017;169:1276ΓÇô90.e17.
+23. Olah M, Menon V, Habib N, Taga MF, Ma Y, Yung CJ, et al. Single cell RNA
+sequencing of human microglia uncovers a subset associated with AlzheimerΓÇÖs
+disease. Nat Commun. 2020;11:6129.
+24. Nagy C, Maitra M, Tanti A, Suderman M, Th├⌐roux J, Davoli MA, et al. Single-
+nucleus transcriptomics of the prefrontal cortex in major depressive disorder
+W. Jiang et al.
+12
+Translational Psychiatry  (2025) 15:262 
+
+=== PAGE 13 ===
+implicates oligodendrocyte precursor cells and excitatory neurons. Nat Neurosci.
+2020;23:771ΓÇô81.
+25. Wu J, Li Y, Huang Y, Liu L, Zhang H, Nagy C, et al. Integrating spatial and single-
+nucleus transcriptomic data elucidates microglial-speci∩¼üc responses in female
+cynomolgus
+macaques
+with
+depressive-like
+behaviors.
+Nat
+Neurosci.
+2023;26:1352ΓÇô64.
+26. Tran MN, Maynard KR, Spangler A, Huuki LA, Montgomery KD, Sadashivaiah V,
+et al. Single-nucleus transcriptome analysis reveals cell-type-speci∩¼üc molecular
+signatures
+across
+reward
+circuitry
+in
+the
+human
+brain.
+Neuron.
+2021;109:3088ΓÇô103.
+27. Zheng P, Zeng B, Zhou C, Liu M, Fang Z, Xu X, et al. Gut microbiome remodeling
+induces depressive-like behaviors through a pathway mediated by the hostΓÇÖs
+metabolism. Mol Psychiatry. 2016;21:786ΓÇô96.
+28. Huang C, Hu T, Zheng H, Wu Y, Li J, Wang Y, et al. Contagion of depression: a
+double-edged sword. Transl Psychiatry. 2024;14:396.
+29. Antoniuk S, Bijata M, Ponimaskin E, Wlodarczyk J. Chronic unpredictable mild
+stress for modeling depression in rodents: meta-analysis of model reliability.
+Neurosci Biobehav Rev. 2019;99:101ΓÇô16.
+30. Duan J, Huang Y, Tan X, Chai T, Wu J, Zhang H, et al. Characterization of gut
+microbiome in mice model of depression with divergent response to escitalo-
+pram treatment. Transl Psychiatry. 2021;11:303.
+31. Guo H, Chou W, Lai Y, Liang K, Tam JW, Brickey WJ, et al. Multi-omics analyses of
+radiation survivors identify radioprotective microbes and metabolites. Science.
+2020;370:eaay9097.
+32. Liu M, Yin C, Zhu L, Zhu X, Xu C, Luo C, et al. Sucrose preference test for
+measurement of stress-induced anhedonia in mice. Nat Protoc. 2018;13:1686ΓÇô98.
+33. Yang Y, Cui Y, Sang K, Dong Y, Ni Z, Ma S, et al. Ketamine blocks bursting in the
+lateral habenula to rapidly relieve depression. Nature. 2018;554:317ΓÇô22.
+34. Bao X, Qi C, Liu T, Zheng X. Information transmission in mPFC-BLA network
+during exploratory behavior in the open ∩¼üeld. Behav Brain Res. 2021;414:113483.
+35. Fan Z, Chang J, Liang Y, Zhu H, Zhang C, Zheng D, et al. Neural mechanism
+underlying
+depressive-like
+state
+associated
+with
+social
+status
+loss.
+Cell.
+2023;186:560ΓÇô76.
+36. Zheng P, Zeng B, Liu M, Chen J, Pan J, Han Y, et al. The gut microbiome from
+patients with schizophrenia modulates the glutamate-glutamine-GABA cycle and
+schizophrenia-relevant behaviors in mice. Sci Adv. 2019;5:eaau8317.
+37. Krishnaswami SR, Grindberg RV, Novotny M, Venepally P, Lacar B, Bhutani K, et al.
+Using single nuclei for RNA-seq to capture the transcriptome of postmortem
+neurons. Nat Protoc. 2016;11:499ΓÇô524.
+38. Pedersen CB, Bybjerg-Grauholm J, Pedersen MG, Grove J, Agerbo E, B├ªkvad-
+Hansen M, et al. The iPSYCH2012 case-cohort sample: new directions for unra-
+velling genetic and environmental architectures of severe mental disorders. Mol
+Psychiatry. 2018;23:6ΓÇô14.
+39. Kurki M, Karjalainen J, Palta P, Sipil├ñ TP, Kristiansson K, Donner KM, et al. FinnGen
+provides genetic insights from a well-phenotyped isolated population. Nature.
+2023;613:508ΓÇô18.
+40. Guo N, Wang X, Xu M, Bai J, Yu H, Le Zhang. PI3K/AKT signaling pathway:
+molecular mechanisms and therapeutic potential in depression. Pharmacol Res.
+2024;206:107300.
+41. Arenas YM, Felipo V. Sustained hyperammonemia activates NF-╬║B in purkinje
+neurons through activation of the TrkB-PI3K-AKT pathway by microglia-derived
+BDNF in a rat model of minimal hepatic encephalopathy. Mol Neurobiol.
+2023;60:3071ΓÇô85.
+42. Liu X, Liu C, Tian J, Gao X, Li K, Du G, et al. Plasma metabolomics of depressed
+patients and treatment with Xiaoyaosan based on mass spectrometry technique.
+J Ethnopharmacol. 2020;246:112219.
+43. Guo Z, Zhang Z, Huang W, Xia H, Huang S, Lan X, et al. Interpretation of the
+pathogenesis and therapeutic mechanisms of ∩¼ürst-episode major depressive
+disorder based on multiple amino acid metabolic pathways: a metabolomics
+study. Metab Brain Dis. 2024;40:37.
+44. Le Guern R, Grandjean T, Stabler S, Bauduin M, Gosset P, Kipnis ├ë, et al. Gut
+colonisation with multidrug-resistant Klebsiella pneumoniae worsens Pseudomo-
+nas aeruginosa lung infection. Nat Commun. 2023;14:78.
+45. Zhu Y, Chen B, Zhang X, Akbar MT, Wu T, Zhang Y, et al. Exploration of the
+muribaculaceae family in the gut microbiota: diversity, metabolism, and function.
+Nutrients. 2024;16:2660.
+46. McGaughey KD, Yilmaz-Swenson T, Elsayed NM, Cruz DA, Rodriguiz RM, Kritzer
+MD, et al. Relative abundance of Akkermansia spp. and other bacterial phylotypes
+correlates with anxiety- and depressive-like behavior following social defeat in
+mice. Sci Rep. 2019;9:3281.
+47. Aizawa E, Tsuji H, Asahara T, Takahashi T, Teraishi T, Yoshida S, et al. Possible
+association of Bi∩¼üdobacterium and Lactobacillus in the gut microbiota of patients
+with major depressive disorder. J Affect Disord. 2016;202:254ΓÇô7.
+48. Zheng KY, Gao B, Wang HJ, He JG, Chen HS, Hu ZL, et al. Melatonin ameliorates
+depressive-like behaviors in ovariectomized mice by improving tryptophan
+metabolism
+via
+inhibition
+of
+gut
+microbe
+alistipes
+inops.
+Adv
+Sci.
+2024;11:e2309473.
+49. Xiao W, Su J, Gao X, Yang H, Weng R, Ni W, et al. The microbiota-gut-brain axis
+participates in chronic cerebral hypoperfusion by disrupting the metabolism of
+short-chain fatty acids. Microbiome. 2022;10:62.
+50. Kim T, Lee J, Kim J, Park J, Choi J, Kim H, et al. G9a-mediated regulation of OXT
+and AVP expression in the basolateral amygdala mediates stress-induced lasting
+behavioral
+depression
+and
+its
+reversal
+by
+exercise.
+Mol
+Neurobiol.
+2016;53:2843ΓÇô56.
+51. Hu H, Zarate CA, Verbalis J. Arginine vasopressin in mood disorders: a potential
+biomarker of disease pathology and a target for pharmacologic intervention.
+Psychiatry Clin Neurosci. 2024;78:495ΓÇô506.
+52. Zhang HG, Wang B, Yang Y, Liu X, Wang J, Xin N, et al. Depression compromises
+antiviral innate immunity via the AVP-AHI1-Tyk2 axis. Cell Res. 2022;32:897ΓÇô913.
+53. Lu W, Chang T, Chang Y, Liu Y, Lin C, Suen C, et al. CPEB2-activated axonal
+translation of VGLUT2 mRNA promotes glutamatergic transmission and pre-
+synaptic plasticity. J Biomed Sci. 2024;31:69.
+54. Ma C, Zhong P, Liu D, Barger ZK, Zhou L, Chang W, et al. Sleep regulation by
+neurotensinergic
+neurons
+in
+a
+thalamo-amygdala
+circuit.
+Neuron.
+2019;103:323ΓÇô34.e7.
+55. Tabuteau H, Jones A, Anderson A, Jacobson M, Iosifescu DV. Effect of AXS-05
+(Dextromethorphan-Bupropion) in major depressive disorder: a randomized
+double-blind controlled trial. Am J Psychiatry. 2022;179:490ΓÇô9.
+56. Luscher B, Maguire JL, Rudolph U, Sibille E. GABA(A) receptors as targets for
+treating affective and cognitive symptoms of depression. Trends Pharmacol Sci.
+2023;44:586ΓÇô600.
+57. Fan J, Guo F, Mo R, Chen L, Mo J, Lu C, et al. O-GlcNAc transferase in astrocytes
+modulates
+depression-related
+stress
+susceptibility
+through
+glutamatergic
+synaptic transmission. J Clin Invest. 2023;133:e160016.
+58. Hao W, Ma Q, Wang L, Yuan N, Gan H, He L, et al. Gut dysbiosis induces the
+development of depression-like behavior through abnormal synapse pruning in
+microglia-mediated by complement C3. Microbiome. 2024;12:34.
+59. Parekh PK, Johnson SB, Liston C. Synaptic mechanisms regulating mood state
+transitions in depression. Annu Rev Neurosci. 2022;45:581ΓÇô601.
+60. Guo L, Wang S, Su J, Xu L, Ji Z, Zhang R, et al. Baicalin ameliorates
+neuroin∩¼éammation-induced depressive-like behavior through inhibition of toll-
+like receptor 4 expression via the PI3K/AKT/FoxO1 pathway. J Neuroin∩¼éamma-
+tion. 2019;16:95.
+61. Sorrentino S, Barbiera A, Proietti G, Sica G, Adamo S, Scicchitano BM. Inhibition of
+phosphoinositide 3-kinase/protein Kinase B signaling hampers the vasopressin-
+dependent stimulation of myogenic differentiation. Int J Mol Sci. 2019;20:4188.
+62. Zhou M, Feng Z, Ou Y, Peng J, Li K, Gong H, et al. Endoplasmic reticulum stress
+induces apoptosis of arginine vasopressin neurons in central diabetes insipidus
+via PI3K/Akt pathway. CNS Neurosci Ther. 2019;25:562ΓÇô74.
+63. Teng T, Clarke G, Wu J, Wu Q, Maes M, Wang J, et al. Disturbances of purine and
+lipid metabolism in the microbiota-gut-brain axis in male adolescent nonhuman
+primates with depressive-like behaviors. J Adv Res. 2023;15:S2090ΓÇô1232:00116ΓÇô9.
+64. Zheng P, Wu J, Zhang H, Perry SW, Yin B, Tan X, et al. The gut microbiome
+modulates gut-brain axis glycerophospholipid metabolism in a region-speci∩¼üc
+manner in
+a nonhuman
+primate
+model
+of
+depression.
+Mol
+Psychiatry.
+2021;26:2380ΓÇô92.
+65. Cheng L, Wu H, Cai X, Zhang Y, Yu S, Hou Y, et al. A Gpr35-tuned gut microbe-
+brain metabolic axis regulates depressive-like behavior. Cell Host Microbe.
+2024;32:227ΓÇô43.
+66. van der Spek A, Stewart ID, K├╝hnel B, Pietzner M, Alshehri T, Gau├ƒ F, et al. Cir-
+culating metabolites modulated by diet are associated with depression. Mol
+Psychiatry. 2023;28:3874ΓÇô87.
+67. WangY, Zhou J, Ye J, Sun Z, He Y, Zhao Y, et al. Multi-omics reveal microbial
+determinants impacting the treatment outcome of antidepressants in major
+depressive disorder. Microbiome. 2023;11:195.
+68. Paterson RW, Heywood WE, Heslegrave AJ, Magdalinou NK, Andreasson U, Sirka
+E, et al. A targeted proteomic multiplex CSF assay identi∩¼ües increased malate
+dehydrogenase and other neurodegenerative biomarkers in individuals with
+AlzheimerΓÇÖs disease pathology. Transl Psychiatry. 2016;6:e952.
+69. Jungtrakoon Thamtarana P, Marucci A, Pannone L, Bonnefond A, Pezzilli S, Biagini
+T, et al. Gain of function of malate dehydrogenase 2 and familial hyperglycemia. J
+Clin Endocrinol Metab. 2022;107:668ΓÇô84.
+70. Parente AD, Bolland DE, Huisinga KL, Provost JJ. Physiology of malate dehy-
+drogenase
+and
+how
+dysregulation
+leads
+to
+disease.
+Essays
+Biochem.
+2024;68:121ΓÇô34.
+71. Fermaintt CS, Wacker SA. Malate dehydrogenase as a multi-purpose target for
+drug discovery. Essays Biochem. 2024;68:147ΓÇô60.
+72. Liu Y, Liang J, Liu Z, Tian X, Sun C. Dihydrolipoyl dehydrogenase promotes white
+adipocytes browning by activating the RAS/ERK pathway and undergoing cro-
+tonylation modi∩¼ücation. Int J Biol Macromol. 2024;265:130816.
+W. Jiang et al.
+13
+Translational Psychiatry  (2025) 15:262 
+
+=== PAGE 14 ===
+73. Dandekar MP, Palepu MSK, Satti S, Jaiswal Y, Singh AA, Dash SP, et al. Multi-strain
+probiotic formulation reverses maternal separation and chronic unpredictable
+mild stress-generated anxiety- and depression-like phenotypes by modulating
+gut microbiome-brain activity in rats. ACS Chem Neurosci. 2022;13:1948ΓÇô65.
+74. Pinto-Sanchez MI, Hall GB, Ghajar K, Nardelli A, Bolino C, Lau JT, et al. Probiotic
+bi∩¼üdobacterium longum NCC3001 reduces depression scores and alters brain
+activity: a pilot study in patients with irritable bowel syndrome. Gastroenterology.
+2017;153:448ΓÇô59.
+75. Zhu R, Fang Y, Li H, Liu Y, Wei J, Zhang S, et al. Psychobiotic Lactobacillus
+plantarum JYLP-326 relieves anxiety, depression, and insomnia symptoms in test
+anxious college via modulating the gut microbiota and its metabolism. Front
+Immunol. 2023;14:1158137.
+76. Brezo J, Bureau A, M├⌐rette C, Jomphe V, Barker ED, Vitaro F, et al. Differences and
+similarities in the serotonergic diathesis for suicide attempts and mood disorders:
+a 22-year longitudinal gene-environment study. Mol Psychiatry. 2010;15:831ΓÇô43.
+77. Cheng Z, Zhao F, Piao J, Yang W, Cui R, Li B. Rasd2 regulates depression-like
+behaviors via DRD2 neurons in the prelimbic cortex afferent to nucleus accum-
+bens core circuit. Mol Psychiatry. 2024;30:435ΓÇô49.
+78. Xiang D, Wang H, Sun S, Yao L, Li R, Zong X, et al. GRP receptor regulates depression
+behavior via interaction with 5-HT2a receptor. Front Psychiatry. 2020;10:1020.
+ACKNOWLEDGEMENTS
+This work was supported by the National Key R&D Program of China (STI2030-Major
+Projects 2021ZD0202400); The Natural Science Foundation Project of China
+(82171523, 82471545, 82401784, 32400850, 82401523, 82201688); National Reserve
+Talent Project in the Health and Wellness Sector of Chongqing (HBRC202417); China
+Postdoctoral Science Foundation (2024MD754023); The Program for Youth Innova-
+tion in Future Medicine of Chongqing Medical University; Science and Technology
+Research Program of Chongqing Municipal Education Commission (Grant No. KJZD-
+K202400404).
+AUTHOR CONTRIBUTIONS
+PZ designed experiments. WJ, YL, JY, XZ and HZ performed analysis and
+computation. WJ, XT, GM and RT performed all experiments. WJ, YL and LL
+constructed the animal model. WJ and YL created ∩¼ügures and drafted the manuscript.
+PZ, JW, JZ, YH and XS provided the fundings. YL, PL and MY performed data quality
+control. PZ, MLW and JL revised the manuscript for intellectual content. All authors
+reviewed and revised the ∩¼ünal manuscript before submitting the manuscript.
+COMPETING INTERESTS
+The authors declare no competing interests.
+CONSENT FOR PUBLICATION
+This manuscript is approved by all authors for publication.
+ADDITIONAL INFORMATION
+Supplementary information The online version contains supplementary material
+available at https://doi.org/10.1038/s41398-025-03479-0.
+Correspondence and requests for materials should be addressed to Peng Zheng.
+Reprints and permission information is available at http://www.nature.com/
+reprints
+PublisherΓÇÖs note Springer Nature remains neutral with regard to jurisdictional claims
+in published maps and institutional af∩¼üliations.
+Open Access This article is licensed under a Creative Commons
+Attribution-NonCommercial-NoDerivatives 4.0 International License,
+which permits any non-commercial use, sharing, distribution and reproduction in any
+medium or format, as long as you give appropriate credit to the original author(s) and
+the source, provide a link to the Creative Commons licence, and indicate if you modi∩¼üed
+the licensed material. You do not have permission under this licence to share adapted
+material derived from this article or parts of it. The images or other third party material in
+this article are included in the articleΓÇÖs Creative Commons licence, unless indicated
+otherwise in a credit line to the material. If material is not included in the articleΓÇÖs
+Creative Commons licence and your intended use is not permitted by statutory
+regulation or exceeds the permitted use, you will need to obtain permission directly
+from
+the
+copyright
+holder.
+To
+view
+a
+copy
+of
+this
+licence,
+visit
+http://
+creativecommons.org/licenses/by-nc-nd/4.0/.
+┬⌐ The Author(s) 2025
+W. Jiang et al.
+14
+Translational Psychiatry  (2025) 15:262 
+

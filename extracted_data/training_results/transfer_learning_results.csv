@@ -1,0 +1,17 @@
+Source,Target,Model,Task,Test_Accuracy,Balanced_Accuracy,F1_Score,AUC_ROC,N_Source,N_Target,N_Shared_Features
+DS03_Insomnia_CrossCohort,DS07_Insomnia_China,Logistic Regression,Transfer,0.4123,0.4156,0.407,0.3649,101,114,335
+DS03_Insomnia_CrossCohort,DS07_Insomnia_China,Random Forest,Transfer,0.4474,0.4501,0.4441,0.4507,101,114,335
+DS03_Insomnia_CrossCohort,DS07_Insomnia_China,Gradient Boosting,Transfer,0.3509,0.3569,0.3306,0.376,101,114,335
+DS03_Insomnia_CrossCohort,DS07_Insomnia_China,XGBoost,Transfer,0.4211,0.416,0.4095,0.3507,101,114,335
+DS07_Insomnia_China,DS03_Insomnia_CrossCohort,Logistic Regression,Transfer,0.2178,0.2173,0.2218,0.1711,114,101,335
+DS07_Insomnia_China,DS03_Insomnia_CrossCohort,Random Forest,Transfer,0.4752,0.4479,0.4661,0.3602,114,101,335
+DS07_Insomnia_China,DS03_Insomnia_CrossCohort,Gradient Boosting,Transfer,0.2376,0.248,0.2348,0.1788,114,101,335
+DS07_Insomnia_China,DS03_Insomnia_CrossCohort,XGBoost,Transfer,0.2871,0.2835,0.292,0.2425,114,101,335
+DS03_Insomnia_CrossCohort,DS11_Insomnia_OlderAdults,Logistic Regression,Transfer,0.4138,0.5,0.2422,0.6569,101,29,341
+DS03_Insomnia_CrossCohort,DS11_Insomnia_OlderAdults,Random Forest,Transfer,0.3793,0.4583,0.2276,0.598,101,29,341
+DS03_Insomnia_CrossCohort,DS11_Insomnia_OlderAdults,Gradient Boosting,Transfer,0.6207,0.5662,0.575,0.5735,101,29,341
+DS03_Insomnia_CrossCohort,DS11_Insomnia_OlderAdults,XGBoost,Transfer,0.3793,0.4583,0.2276,0.3775,101,29,341
+DS03_Insomnia_CrossCohort,DS12_Sleep_Quality,Logistic Regression,Transfer,0.5,0.5,0.3333,0.5433,101,34,331
+DS03_Insomnia_CrossCohort,DS12_Sleep_Quality,Random Forest,Transfer,0.5,0.5,0.3333,0.4602,101,34,331
+DS03_Insomnia_CrossCohort,DS12_Sleep_Quality,Gradient Boosting,Transfer,0.5,0.5,0.3792,0.5398,101,34,331
+DS03_Insomnia_CrossCohort,DS12_Sleep_Quality,XGBoost,Transfer,0.5588,0.5588,0.5072,0.4671,101,34,331

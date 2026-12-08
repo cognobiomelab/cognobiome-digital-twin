@@ -1,0 +1,69 @@
+{
+  "data": {
+    "type": "studies",
+    "id": "MGYS00002182",
+    "attributes": {
+      "bioproject": "PRJEB24580",
+      "accession": "MGYS00002182",
+      "samples-count": 33,
+      "is-private": false,
+      "last-update": "2018-01-26T09:03:44",
+      "secondary-accession": "ERP106411",
+      "centre-name": "KYUNG HEE UNIVERSITY",
+      "public-release-date": null,
+      "study-abstract": "Cerebral amyloidosis and severe tauopathy in the brain are key pathological features of Alzheimer's disease (AD), resulting in reactive gliosis and behavioral abnormalities of learning and memory. Despite a strong influence of the intestinal microbiota on neurodevelopment and neurological disorders, a functional link between the gut microbiota and AD remains unknown. Using a newly developed ADLPAPT transgenic mouse model that overexpresses human mutant APP/PS1 and mutant tau, we examined the impact of the gut microbiota on AD pathogenesis. The composition of the gut microbiota in ADLPAPT mice differed from that of healthy wild type (WT) mice; these differences appeared in early life of ADLPAPT mice before AD pathogenesis. Also, ADLPAPT mice showed low-grade inflammation, high gut permeability and metabolic endotoxemia. RNA-Seq analysis of colonic tissue revealed that aging-related tissue degeneration and macrophage dysfunction occurred earlier in ADLPAPT mice, compared to WT mice. Interestingly, frequent transfer of fecal microbiota from the WT mice into ADLPAPT mice ameliorated A\u03b2 plaque, neurofibrillary tangle formation and glial reactivity, thereby improving learning behavior in recipient mice. In addition, abnormalities in colonic gene expressions were recovered by fecal microbiota transfer. These findings suggest that gut microbial dysbiosis and gut microbiota-derived factors contribute to the development of AD.",
+      "study-name": "Microbial modulations using fecal microbiota transplantation improves cerebral amyloidosis, taupathy and gliosis in ADLPAPT transgenic mice.",
+      "data-origination": "SUBMITTED"
+    },
+    "relationships": {
+      "samples": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182/samples"
+        }
+      },
+      "biomes": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182/biomes"
+        },
+        "data": [
+          {
+            "type": "biomes",
+            "id": "root:Host-associated:Mammals:Digestive system:Fecal",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Fecal"
+            }
+          }
+        ]
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182/studies"
+        },
+        "data": []
+      },
+      "downloads": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182/downloads"
+        }
+      },
+      "analyses": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182/analyses"
+        }
+      },
+      "publications": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182/publications"
+        }
+      },
+      "geocoordinates": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182/geocoordinates"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182"
+    }
+  }
+}

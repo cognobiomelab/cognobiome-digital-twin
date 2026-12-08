@@ -1,0 +1,30 @@
+{
+  "accession": "GSE302528",
+  "folder": "GSE302528_sleep_deprivation_HPA_microbiome",
+  "title": "Sleep deprivation: HPA axis, corticosterone, SCFA, microbiome",
+  "relevance": [
+    "B",
+    "Co",
+    "I6",
+    "u_sleep",
+    "SCFA",
+    "HPA"
+  ],
+  "pubmed": "41651994",
+  "download_log": [
+    {
+      "file": "series_matrix.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE302nnn/GSE302528/matrix/GSE302528_series_matrix.txt.gz",
+      "status": "ok",
+      "bytes": 2618,
+      "path": "dataset\\assets\\geo\\GSE302528_sleep_deprivation_HPA_microbiome\\series_matrix.txt.gz"
+    },
+    {
+      "file": "family.soft.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE302nnn/GSE302528/soft/GSE302528_family.soft.gz",
+      "status": "ok",
+      "bytes": 2734,
+      "path": "dataset\\assets\\geo\\GSE302528_sleep_deprivation_HPA_microbiome\\family.soft.gz"
+    }
+  ]
+}

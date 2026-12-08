@@ -1,0 +1,28 @@
+{
+  "accession": "GSE292240",
+  "folder": "GSE292240_stress_hippocampus_corticosterone",
+  "title": "Stress habituation in hippocampus (corticosterone-dependent)",
+  "relevance": [
+    "Co",
+    "Bd",
+    "Sh",
+    "Mg",
+    "psych_stress"
+  ],
+  "pubmed": "41430076",
+  "download_log": [
+    {
+      "file": "series_matrix.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE292nnn/GSE292240/matrix/GSE292240_series_matrix.txt.gz",
+      "status": "http_error",
+      "code": 404
+    },
+    {
+      "file": "family.soft.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE292nnn/GSE292240/soft/GSE292240_family.soft.gz",
+      "status": "ok",
+      "bytes": 20988,
+      "path": "dataset\\assets\\geo\\GSE292240_stress_hippocampus_corticosterone\\family.soft.gz"
+    }
+  ]
+}

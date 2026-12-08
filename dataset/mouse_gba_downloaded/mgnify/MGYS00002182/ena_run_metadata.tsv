@@ -1,0 +1,101 @@
+run_accession	sample_accession	secondary_sample_accession	sample_alias	sample_title	scientific_name	experiment_title
+ERR2263515	SAMEA104500423	ERS2111707	2-mo ADLP4	2-mo ADLP4	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2263518	SAMEA104500426	ERS2111710	4-mo WT1	4-mo WT1	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2263519	SAMEA104500427	ERS2111711	4-mo WT2	4-mo WT2	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2263530	SAMEA104500438	ERS2111722	6-mo WT2	6-mo WT2	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2263547	SAMEA104500519	ERS2111803	WT6	WT6 colonic transcriptome	Mus musculus	Illumina HiSeq 2500 paired end sequencing
+ERR2263553	SAMEA104500525	ERS2111809	FMT1	FMT1 colonic transcriptome	Mus musculus	Illumina HiSeq 2500 paired end sequencing
+ERR3230100	SAMEA5522519	ERS3324604	2AA14	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230104	SAMEA5522523	ERS3324608	2AA24	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230112	SAMEA5522531	ERS3324616	2AD23	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230114	SAMEA5522533	ERS3324618	2AW11	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230115	SAMEA5522534	ERS3324619	2AW12	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230121	SAMEA5522540	ERS3324625	2AW24	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230127	SAMEA5522547	ERS3324632	2WD22	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230128	SAMEA5522548	ERS3324633	2WD23	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230133	SAMEA5522553	ERS3324638	4AA13	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230138	SAMEA5522558	ERS3324643	4AA24	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230139	SAMEA5522559	ERS3324644	4AW11	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230143	SAMEA5522563	ERS3324648	4AW21	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2262736	SAMEA104500404	ERS2111688	multiplexed data	8-mo 16S amplicon pyrodata	Mus musculus	454 GS FLX Titanium sequencing
+ERR2263509	SAMEA104500417	ERS2111701	2-mo WT3	2-mo WT3	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2263510	SAMEA104500418	ERS2111702	2-mo WT4	2-mo WT4	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2263511	SAMEA104500419	ERS2111703	2-mo WT5	2-mo WT5	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2263512	SAMEA104500420	ERS2111704	2-mo WT6	2-mo WT6	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2263517	SAMEA104500425	ERS2111709	2-mo ADLP6	2-mo ADLP6	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2263520	SAMEA104500428	ERS2111712	4-mo WT3	4-mo WT3	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2263522	SAMEA104500430	ERS2111714	4-mo WT5	4-mo WT5	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2263527	SAMEA104500435	ERS2111719	4-mo ADLP5	4-mo ADLP5	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2263529	SAMEA104500437	ERS2111721	6-mo WT1	6-mo WT1	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2263536	SAMEA104500444	ERS2111728	6-mo ADLP3	6-mo ADLP3	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2263537	SAMEA104500445	ERS2111729	6-mo ADLP4	6-mo ADLP4	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2263550	SAMEA104500522	ERS2111806	ADLP4	ADLP4 colonic transcriptome	Mus musculus	Illumina HiSeq 2500 paired end sequencing
+ERR2263557	SAMEA104500529	ERS2111813	FMT5	FMT5 colonic transcriptome	Mus musculus	Illumina HiSeq 2500 paired end sequencing
+ERR2263558	SAMEA104500530	ERS2111814	FMT6	FMT6 colonic transcriptome	Mus musculus	Illumina HiSeq 2500 paired end sequencing
+ERR3230097	SAMEA5522516	ERS3324601	2AA11	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230098	SAMEA5522517	ERS3324602	2AA12	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230105	SAMEA5522524	ERS3324609	2AD11	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230110	SAMEA5522529	ERS3324614	2AD21	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230120	SAMEA5522539	ERS3324624	2AW23	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230134	SAMEA5522554	ERS3324639	4AA14	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230136	SAMEA5522556	ERS3324641	4AA22	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230140	SAMEA5522560	ERS3324645	4AW12	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230144	SAMEA5522564	ERS3324649	4AW22	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2263508	SAMEA104500416	ERS2111700	2-mo WT1	2-mo WT1	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2263516	SAMEA104500424	ERS2111708	2-mo ADLP5	2-mo ADLP5	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2263521	SAMEA104500429	ERS2111713	4-mo WT4	4-mo WT4	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2263525	SAMEA104500433	ERS2111717	4-mo ADLP3	4-mo ADLP3	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2263526	SAMEA104500434	ERS2111718	4-mo ADLP4	4-mo ADLP4	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2263528	SAMEA104500436	ERS2111720	4-mo ADLP6	4-mo ADLP6	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2263532	SAMEA104500440	ERS2111724	6-mo WT4	6-mo WT4	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2263542	SAMEA104500514	ERS2111798	WT1	WT1 colonic transcriptome	Mus musculus	Illumina HiSeq 2500 paired end sequencing
+ERR2263546	SAMEA104500518	ERS2111802	WT5	WT5 colonic transcriptome	Mus musculus	Illumina HiSeq 2500 paired end sequencing
+ERR2263551	SAMEA104500523	ERS2111807	ADLP5	ADLP5 colonic transcriptome	Mus musculus	Illumina HiSeq 2500 paired end sequencing
+ERR2263556	SAMEA104500528	ERS2111812	FMT4	FMT4 colonic transcriptome	Mus musculus	Illumina HiSeq 2500 paired end sequencing
+ERR3230107	SAMEA5522526	ERS3324611	2AD13	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230109	SAMEA5522528	ERS3324613	2AD15	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230113	SAMEA5522532	ERS3324617	2AD24	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230116	SAMEA5522535	ERS3324620	2AW13	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230118	SAMEA5522537	ERS3324622	2AW21	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230122	SAMEA5522541	ERS3324626	2WD11	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230123	SAMEA5522542	ERS3324627	2WD12	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230130	SAMEA5522550	ERS3324635	2WD25	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230137	SAMEA5522557	ERS3324642	4AA23	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2263514	SAMEA104500422	ERS2111706	2-mo ADLP3	2-mo ADLP3	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2263531	SAMEA104500439	ERS2111723	6-mo WT3	6-mo WT3	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2263533	SAMEA104500441	ERS2111725	6-mo WT5	6-mo WT5	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2263534	SAMEA104500442	ERS2111726	6-mo WT6	6-mo WT6	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2263535	SAMEA104500443	ERS2111727	6-mo ADLP2	6-mo ADLP2	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2263545	SAMEA104500517	ERS2111801	WT4	WT4 colonic transcriptome	Mus musculus	Illumina HiSeq 2500 paired end sequencing
+ERR2263549	SAMEA104500521	ERS2111805	ADLP3	ADLP3 colonic transcriptome	Mus musculus	Illumina HiSeq 2500 paired end sequencing
+ERR2263552	SAMEA104500524	ERS2111808	ADLP6	ADLP6 colonic transcriptome	Mus musculus	Illumina HiSeq 2500 paired end sequencing
+ERR3230099	SAMEA5522518	ERS3324603	2AA13	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230106	SAMEA5522525	ERS3324610	2AD12	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230108	SAMEA5522527	ERS3324612	2AD14	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230111	SAMEA5522530	ERS3324615	2AD22	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230117	SAMEA5522536	ERS3324621	2AW14	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230124	SAMEA5522543	ERS3324628	2WD13	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230125	SAMEA5522545	ERS3324630	2WD15	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230126	SAMEA5522546	ERS3324631	2WD21	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230131	SAMEA5522551	ERS3324636	4AA11	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230132	SAMEA5522552	ERS3324637	4AA12	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230135	SAMEA5522555	ERS3324640	4AA21	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2263513	SAMEA104500421	ERS2111705	2-mo ADLP2	2-mo ADLP2	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2263523	SAMEA104500431	ERS2111715	4-mo WT6	4-mo WT6	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2263524	SAMEA104500432	ERS2111716	4-mo ADLP2	4-mo ADLP2	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2263538	SAMEA104500446	ERS2111730	6-mo ADLP5	6-mo ADLP5	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2263539	SAMEA104500447	ERS2111731	6-mo ADLP6	6-mo ADLP6	Mus musculus	Illumina MiSeq paired end sequencing
+ERR2263543	SAMEA104500515	ERS2111799	WT2	WT2 colonic transcriptome	Mus musculus	Illumina HiSeq 2500 paired end sequencing
+ERR2263544	SAMEA104500516	ERS2111800	WT3	WT3 colonic transcriptome	Mus musculus	Illumina HiSeq 2500 paired end sequencing
+ERR2263548	SAMEA104500520	ERS2111804	ADLP2	ADLP2 colonic transcriptome	Mus musculus	Illumina HiSeq 2500 paired end sequencing
+ERR2263554	SAMEA104500526	ERS2111810	FMT2	FMT2 colonic transcriptome	Mus musculus	Illumina HiSeq 2500 paired end sequencing
+ERR2263555	SAMEA104500527	ERS2111811	FMT3	FMT3 colonic transcriptome	Mus musculus	Illumina HiSeq 2500 paired end sequencing
+ERR3230101	SAMEA5522520	ERS3324605	2AA21	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230102	SAMEA5522521	ERS3324606	2AA22	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230103	SAMEA5522522	ERS3324607	2AA23	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230119	SAMEA5522538	ERS3324623	2AW22	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230129	SAMEA5522549	ERS3324634	2WD24	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230141	SAMEA5522561	ERS3324646	4AW13	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230142	SAMEA5522562	ERS3324647	4AW14	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230145	SAMEA5522565	ERS3324650	4AW23	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing
+ERR3230146	SAMEA5522566	ERS3324651	4AW24	Fecal microbiota transplantation to ADLPAPT mice pretreated with antibiotics	Mus musculus	Illumina MiSeq paired end sequencing

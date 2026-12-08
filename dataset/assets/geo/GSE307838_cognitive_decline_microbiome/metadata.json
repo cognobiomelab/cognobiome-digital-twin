@@ -1,0 +1,36 @@
+{
+  "accession": "GSE307838",
+  "folder": "GSE307838_cognitive_decline_microbiome",
+  "title": "Age-associated cognitive decline & gut-brain vagal signalling",
+  "relevance": [
+    "C",
+    "P",
+    "Va",
+    "Memory",
+    "microbiome",
+    "FMT"
+  ],
+  "download_log": [
+    {
+      "file": "feature-table.tsv.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE307nnn/GSE307838/suppl/GSE307838_feature-table.tsv.gz",
+      "status": "ok",
+      "bytes": 575340,
+      "path": "dataset\\assets\\geo\\GSE307838_cognitive_decline_microbiome\\feature-table.tsv.gz"
+    },
+    {
+      "file": "taxonomy.tsv.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE307nnn/GSE307838/suppl/GSE307838_taxonomy.tsv.gz",
+      "status": "ok",
+      "bytes": 64557,
+      "path": "dataset\\assets\\geo\\GSE307838_cognitive_decline_microbiome\\taxonomy.tsv.gz"
+    },
+    {
+      "file": "series_matrix.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE307nnn/GSE307838/matrix/GSE307838_series_matrix.txt.gz",
+      "status": "ok",
+      "bytes": 3424,
+      "path": "dataset\\assets\\geo\\GSE307838_cognitive_decline_microbiome\\series_matrix.txt.gz"
+    }
+  ]
+}

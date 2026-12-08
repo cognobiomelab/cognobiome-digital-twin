@@ -1,0 +1,69 @@
+{
+  "data": {
+    "type": "studies",
+    "id": "MGYS00001750",
+    "attributes": {
+      "bioproject": "PRJEB7745",
+      "accession": "MGYS00001750",
+      "samples-count": 117,
+      "is-private": false,
+      "last-update": "2017-05-17T09:47:17",
+      "secondary-accession": "ERP008695",
+      "centre-name": "WASHINGTON UNIVERSITY  SCHOOL OF MEDICINE",
+      "public-release-date": null,
+      "study-abstract": "Wild-type (B6) mice or mice mutant for Stat1, Irf3, or Ifnlr1 were left untreated or treated for 14 days with an antibiotic cocktail of vancomycin, neomycin, ampicillin, and metronidazole in their drinking water. Stool was collected after the treatment and DNA was extracted and purified. Amplification of the V4 region of 16S rDNA was performed with individual barcodes for each sample, followed by pooling and sequencing on an Illumina MiSeq.",
+      "study-name": "16S rDNA analysis of antibiotic-treated mice mutant for interferon-lambda pathway genes",
+      "data-origination": "SUBMITTED"
+    },
+    "relationships": {
+      "samples": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00001750/samples"
+        }
+      },
+      "biomes": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00001750/biomes"
+        },
+        "data": [
+          {
+            "type": "biomes",
+            "id": "root:Host-associated:Mammals:Digestive system:Large intestine:Fecal",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Large%20intestine:Fecal"
+            }
+          }
+        ]
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00001750/studies"
+        },
+        "data": []
+      },
+      "downloads": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00001750/downloads"
+        }
+      },
+      "analyses": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00001750/analyses"
+        }
+      },
+      "publications": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00001750/publications"
+        }
+      },
+      "geocoordinates": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00001750/geocoordinates"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00001750"
+    }
+  }
+}

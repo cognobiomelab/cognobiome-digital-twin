@@ -1,0 +1,64 @@
+Cohort,Model,Test_Accuracy,CV_Accuracy_Mean,CV_Accuracy_Std,F1_Score
+DS01_IBS_Stress,Random Forest,0.4167,0.5786,0.1868,0.4126
+DS01_IBS_Stress,Gradient Boosting,0.75,0.5821,0.0929,0.7483
+DS01_IBS_Stress,Extra Trees,0.5,0.4964,0.0848,0.5
+DS01_IBS_Stress,Logistic Regression,0.6667,0.525,0.0811,0.6667
+DS01_IBS_Stress,Support Vector Machine,0.3333,0.5536,0.1118,0.3143
+DS01_IBS_Stress,K-Nearest Neighbors,0.25,0.5786,0.1363,0.2448
+DS01_IBS_Stress,MLP Neural Net,0.4167,0.5821,0.0929,0.4126
+DS02_Military_Deployment,Random Forest,0.3333,0.7917,0.2165,0.5
+DS02_Military_Deployment,Gradient Boosting,0.6667,0.6667,0.2041,0.8
+DS02_Military_Deployment,Extra Trees,0.3333,0.7917,0.2165,0.5
+DS02_Military_Deployment,Logistic Regression,0.6667,0.7917,0.2165,0.8
+DS02_Military_Deployment,Support Vector Machine,0.3333,0.5417,0.0722,0.5
+DS02_Military_Deployment,K-Nearest Neighbors,0.3333,0.7083,0.2976,0.5
+DS02_Military_Deployment,MLP Neural Net,0.6667,0.7917,0.2165,0.8
+DS03_Insomnia_CrossCohort,Random Forest,0.9048,0.8,0.1551,0.9048
+DS03_Insomnia_CrossCohort,Gradient Boosting,0.7619,0.7,0.1146,0.7619
+DS03_Insomnia_CrossCohort,Extra Trees,0.9048,0.825,0.1649,0.9052
+DS03_Insomnia_CrossCohort,Logistic Regression,0.9524,0.8125,0.1186,0.9526
+DS03_Insomnia_CrossCohort,Support Vector Machine,0.9048,0.7625,0.1392,0.9048
+DS03_Insomnia_CrossCohort,K-Nearest Neighbors,0.9048,0.775,0.1016,0.9048
+DS03_Insomnia_CrossCohort,MLP Neural Net,0.9524,0.8125,0.1311,0.9526
+DS07_Insomnia_China,Random Forest,0.2609,0.5825,0.1139,0.2609
+DS07_Insomnia_China,Gradient Boosting,0.5217,0.5924,0.0999,0.5217
+DS07_Insomnia_China,Extra Trees,0.3478,0.5924,0.1494,0.3326
+DS07_Insomnia_China,Logistic Regression,0.5652,0.638,0.0365,0.5652
+DS07_Insomnia_China,Support Vector Machine,0.3043,0.5596,0.1287,0.2767
+DS07_Insomnia_China,K-Nearest Neighbors,0.4783,0.5702,0.0703,0.4722
+DS07_Insomnia_China,MLP Neural Net,0.3478,0.6023,0.1575,0.3478
+DS09_NASA_Spaceflight_Animal,Random Forest,1.0,0.83,0.0872,1.0
+DS09_NASA_Spaceflight_Animal,Gradient Boosting,0.625,0.96,0.08,0.5769
+DS09_NASA_Spaceflight_Animal,Extra Trees,1.0,0.87,0.1077,1.0
+DS09_NASA_Spaceflight_Animal,Logistic Regression,1.0,0.96,0.08,1.0
+DS09_NASA_Spaceflight_Animal,Support Vector Machine,0.75,0.83,0.0872,0.6429
+DS09_NASA_Spaceflight_Animal,K-Nearest Neighbors,0.75,0.79,0.02,0.6429
+DS09_NASA_Spaceflight_Animal,MLP Neural Net,0.875,0.96,0.08,0.859
+DS11_Insomnia_OlderAdults,Random Forest,0.3333,0.44,0.1356,0.3333
+DS11_Insomnia_OlderAdults,Gradient Boosting,0.3333,0.49,0.1855,0.3333
+DS11_Insomnia_OlderAdults,Extra Trees,0.5,0.45,0.1789,0.5143
+DS11_Insomnia_OlderAdults,Logistic Regression,0.6667,0.44,0.2083,0.6667
+DS11_Insomnia_OlderAdults,Support Vector Machine,0.6667,0.52,0.0748,0.5333
+DS11_Insomnia_OlderAdults,K-Nearest Neighbors,0.6667,0.44,0.2083,0.6667
+DS11_Insomnia_OlderAdults,MLP Neural Net,0.6667,0.48,0.1749,0.6667
+DS12_Sleep_Quality,Random Forest,0.5714,0.4733,0.1041,0.5143
+DS12_Sleep_Quality,Gradient Boosting,0.4286,0.52,0.0748,0.4286
+DS12_Sleep_Quality,Extra Trees,0.4286,0.5467,0.205,0.4048
+DS12_Sleep_Quality,Logistic Regression,0.7143,0.36,0.1718,0.7024
+DS12_Sleep_Quality,Support Vector Machine,0.4286,0.5533,0.2018,0.2571
+DS12_Sleep_Quality,K-Nearest Neighbors,0.2857,0.48,0.1939,0.1905
+DS12_Sleep_Quality,MLP Neural Net,0.5714,0.5067,0.3309,0.5143
+DS13_Sleep_Deprivation_FMT,Random Forest,0.8,0.6333,0.0667,0.781
+DS13_Sleep_Deprivation_FMT,Gradient Boosting,1.0,0.8667,0.1633,1.0
+DS13_Sleep_Deprivation_FMT,Extra Trees,0.8,0.65,0.318,0.781
+DS13_Sleep_Deprivation_FMT,Logistic Regression,0.6,0.7167,0.2769,0.6
+DS13_Sleep_Deprivation_FMT,Support Vector Machine,0.6,0.6833,0.0333,0.45
+DS13_Sleep_Deprivation_FMT,K-Nearest Neighbors,0.8,0.75,0.1291,0.781
+DS13_Sleep_Deprivation_FMT,MLP Neural Net,0.2,0.6333,0.2211,0.1333
+GSE125441_Neuro_Transcriptomics,Random Forest,0.75,0.2667,0.2261,0.7333
+GSE125441_Neuro_Transcriptomics,Gradient Boosting,0.5,0.3333,0.2789,0.3333
+GSE125441_Neuro_Transcriptomics,Extra Trees,0.5,0.1667,0.2108,0.3333
+GSE125441_Neuro_Transcriptomics,Logistic Regression,0.75,0.2667,0.2261,0.7333
+GSE125441_Neuro_Transcriptomics,Support Vector Machine,0.5,0.4333,0.0816,0.5
+GSE125441_Neuro_Transcriptomics,K-Nearest Neighbors,0.25,0.2667,0.2261,0.2
+GSE125441_Neuro_Transcriptomics,MLP Neural Net,0.5,0.1667,0.2108,0.5

@@ -1,0 +1,1304 @@
+[
+  {
+    "type": "samples",
+    "id": "ERS6183175",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA8498355",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS6183175",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "Metagenomic sequencing reads from mouse cecal content",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "Marcel_05",
+      "sample-alias": "Marcel_05",
+      "host-tax-id": 9606,
+      "species": "Homo sapiens",
+      "last-update": "2023-03-04T05:57:20"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Human:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Human:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183175/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006102",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006102"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183175/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183175"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS6183178",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA8498358",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS6183178",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "Metagenomic sequencing reads from mouse cecal content",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "Marcel_08",
+      "sample-alias": "Marcel_08",
+      "host-tax-id": 9606,
+      "species": "Homo sapiens",
+      "last-update": "2023-03-04T05:50:39"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Human:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Human:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183178/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006102",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006102"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183178/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183178"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS6183192",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA8498372",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS6183192",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "Metagenomic sequencing reads from mock community",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "PosCtrl",
+      "sample-alias": "PosCtrl",
+      "host-tax-id": 9606,
+      "species": "Homo sapiens",
+      "last-update": "2023-03-04T05:43:22"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Human:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Human:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183192/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006102",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006102"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183192/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183192"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS6183184",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA8498364",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS6183184",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "Metagenomic sequencing reads from mouse cecal content",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "Marcel_14",
+      "sample-alias": "Marcel_14",
+      "host-tax-id": 9606,
+      "species": "Homo sapiens",
+      "last-update": "2023-03-04T05:34:38"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Human:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Human:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183184/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006102",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006102"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183184/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183184"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS6183172",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA8498352",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS6183172",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "Metagenomic sequencing reads from mouse cecal content",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "Marcel_02",
+      "sample-alias": "Marcel_02",
+      "host-tax-id": 9606,
+      "species": "Homo sapiens",
+      "last-update": "2023-03-04T05:24:35"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Human:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Human:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183172/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006102",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006102"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183172/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183172"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS6183189",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA8498369",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS6183189",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "Metagenomic sequencing reads from mouse cecal content",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "Marcel_19",
+      "sample-alias": "Marcel_19",
+      "host-tax-id": 9606,
+      "species": "Homo sapiens",
+      "last-update": "2023-03-04T05:16:14"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Human:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Human:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183189/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006102",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006102"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183189/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183189"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS6183179",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA8498359",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS6183179",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "Metagenomic sequencing reads from mouse cecal content",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "Marcel_09",
+      "sample-alias": "Marcel_09",
+      "host-tax-id": 9606,
+      "species": "Homo sapiens",
+      "last-update": "2023-03-04T05:07:21"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Human:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Human:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183179/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006102",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006102"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183179/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183179"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS6183180",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA8498360",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS6183180",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "Metagenomic sequencing reads from mouse cecal content",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "Marcel_10",
+      "sample-alias": "Marcel_10",
+      "host-tax-id": 9606,
+      "species": "Homo sapiens",
+      "last-update": "2023-03-04T05:01:01"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Human:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Human:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183180/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006102",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006102"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183180/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183180"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS6183181",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA8498361",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS6183181",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "Metagenomic sequencing reads from mouse cecal content",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "Marcel_11",
+      "sample-alias": "Marcel_11",
+      "host-tax-id": 9606,
+      "species": "Homo sapiens",
+      "last-update": "2023-03-04T04:52:38"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Human:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Human:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183181/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006102",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006102"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183181/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183181"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS6183171",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA8498351",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS6183171",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "Metagenomic sequencing reads from mouse cecal content",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "Marcel_01",
+      "sample-alias": "Marcel_01",
+      "host-tax-id": 9606,
+      "species": "Homo sapiens",
+      "last-update": "2023-03-04T04:42:48"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Human:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Human:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183171/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006102",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006102"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183171/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183171"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS6183185",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA8498365",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS6183185",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "Metagenomic sequencing reads from mouse cecal content",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "Marcel_15",
+      "sample-alias": "Marcel_15",
+      "host-tax-id": 9606,
+      "species": "Homo sapiens",
+      "last-update": "2023-03-04T04:32:07"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Human:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Human:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183185/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006102",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006102"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183185/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183185"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS6183174",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA8498354",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS6183174",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "Metagenomic sequencing reads from mouse cecal content",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "Marcel_04",
+      "sample-alias": "Marcel_04",
+      "host-tax-id": 9606,
+      "species": "Homo sapiens",
+      "last-update": "2023-03-04T04:23:29"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Human:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Human:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183174/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006102",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006102"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183174/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183174"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS6183188",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA8498368",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS6183188",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "Metagenomic sequencing reads from mouse cecal content",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "Marcel_18",
+      "sample-alias": "Marcel_18",
+      "host-tax-id": 9606,
+      "species": "Homo sapiens",
+      "last-update": "2023-03-04T04:14:10"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Human:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Human:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183188/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006102",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006102"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183188/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183188"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS6183182",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA8498362",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS6183182",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "Metagenomic sequencing reads from mouse cecal content",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "Marcel_12",
+      "sample-alias": "Marcel_12",
+      "host-tax-id": 9606,
+      "species": "Homo sapiens",
+      "last-update": "2023-03-04T04:05:58"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Human:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Human:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183182/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006102",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006102"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183182/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183182"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS6183187",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA8498367",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS6183187",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "Metagenomic sequencing reads from mouse cecal content",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "Marcel_17",
+      "sample-alias": "Marcel_17",
+      "host-tax-id": 9606,
+      "species": "Homo sapiens",
+      "last-update": "2023-03-04T03:55:51"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Human:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Human:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183187/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006102",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006102"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183187/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183187"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS6183173",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA8498353",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS6183173",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "Metagenomic sequencing reads from mouse cecal content",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "Marcel_03",
+      "sample-alias": "Marcel_03",
+      "host-tax-id": 9606,
+      "species": "Homo sapiens",
+      "last-update": "2023-03-04T03:42:13"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Human:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Human:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183173/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006102",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006102"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183173/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183173"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS6183183",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA8498363",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS6183183",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "Metagenomic sequencing reads from mouse cecal content",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "Marcel_13",
+      "sample-alias": "Marcel_13",
+      "host-tax-id": 9606,
+      "species": "Homo sapiens",
+      "last-update": "2023-03-04T03:33:58"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Human:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Human:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183183/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006102",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006102"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183183/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183183"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS6183186",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA8498366",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS6183186",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "Metagenomic sequencing reads from mouse cecal content",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "Marcel_16",
+      "sample-alias": "Marcel_16",
+      "host-tax-id": 9606,
+      "species": "Homo sapiens",
+      "last-update": "2023-03-04T03:22:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Human:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Human:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183186/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006102",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006102"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183186/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183186"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS6183190",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA8498370",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS6183190",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "Metagenomic sequencing reads from mouse cecal content",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "Marcel_20",
+      "sample-alias": "Marcel_20",
+      "host-tax-id": 9606,
+      "species": "Homo sapiens",
+      "last-update": "2023-03-04T03:11:39"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Human:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Human:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183190/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006102",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006102"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183190/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183190"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS6183177",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA8498357",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS6183177",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "Metagenomic sequencing reads from mouse cecal content",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "Marcel_07",
+      "sample-alias": "Marcel_07",
+      "host-tax-id": 9606,
+      "species": "Homo sapiens",
+      "last-update": "2023-03-04T03:02:52"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Human:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Human:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183177/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006102",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006102"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183177/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183177"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS6183176",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA8498356",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS6183176",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "Metagenomic sequencing reads from mouse cecal content",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "Marcel_06",
+      "sample-alias": "Marcel_06",
+      "host-tax-id": 9606,
+      "species": "Homo sapiens",
+      "last-update": "2023-03-04T02:40:02"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Human:Digestive system:Large intestine:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Human:Digestive%20system:Large%20intestine:Fecal"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183176/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006102",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006102"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183176/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS6183176"
+    }
+  }
+]

@@ -1,0 +1,142 @@
+{
+  "metrics": {
+    "n_anchors": 8,
+    "MAPE_pct": 16.922914484262563,
+    "median_abs_pct_err": 15.9370601368326,
+    "direction_accuracy_pct": 100.0,
+    "R2": 0.8770393161164884
+  },
+  "comparisons": [
+    {
+      "category": "Microbiome",
+      "indicator": "Commensal Abundance (C)",
+      "comparison": "AB vs Control",
+      "published_ratio": 0.45,
+      "model_ratio": 0.5408045183866754,
+      "pct_error": 20.178781863705645,
+      "direction_ok": true
+    },
+    {
+      "category": "Microbiome",
+      "indicator": "Commensal Abundance (C)",
+      "comparison": "AB+LB vs AB",
+      "published_ratio": 1.7,
+      "model_ratio": 1.5028213310879122,
+      "pct_error": -11.59874523012281,
+      "direction_ok": true
+    },
+    {
+      "category": "Microbiome",
+      "indicator": "Butyrate (B)",
+      "comparison": "AB vs Control",
+      "published_ratio": 0.62,
+      "model_ratio": 0.44183636425922723,
+      "pct_error": -28.7360702807698,
+      "direction_ok": true
+    },
+    {
+      "category": "Microbiome",
+      "indicator": "Butyrate (B)",
+      "comparison": "AB+LB vs AB",
+      "published_ratio": 1.5,
+      "model_ratio": 1.5288970179271155,
+      "pct_error": 1.9264678618077014,
+      "direction_ok": true
+    },
+    {
+      "category": "Inflammation",
+      "indicator": "Systemic IL-6",
+      "comparison": "AB vs Control",
+      "published_ratio": 1.8,
+      "model_ratio": 1.4966647215705582,
+      "pct_error": -16.851959912746768,
+      "direction_ok": true
+    },
+    {
+      "category": "Inflammation",
+      "indicator": "Systemic IL-6",
+      "comparison": "AB+LB vs AB",
+      "published_ratio": 0.65,
+      "model_ratio": 0.5582316703448255,
+      "pct_error": -14.118204562334546,
+      "direction_ok": true
+    },
+    {
+      "category": "Behavior",
+      "indicator": "Memory Performance",
+      "comparison": "AB vs Control",
+      "published_ratio": 0.7,
+      "model_ratio": 0.8886564806118635,
+      "pct_error": 26.950925801694794,
+      "direction_ok": true
+    },
+    {
+      "category": "Behavior",
+      "indicator": "Memory Performance",
+      "comparison": "AB+LB vs AB",
+      "published_ratio": 1.3,
+      "model_ratio": 1.1047119153080605,
+      "pct_error": -15.022160360918429,
+      "direction_ok": true
+    }
+  ],
+  "simulations": {
+    "Control": {
+      "C": 3.814790647150488,
+      "P": 0.10455831517601367,
+      "B": 15.753985834737136,
+      "Pr": 5.936319550693725,
+      "Kp": 2.1103438964775623,
+      "Z": 0.9961803508997282,
+      "L": 0.00015686560610087832,
+      "I6": 0.7457639994223463,
+      "Tn": 0.5684404562007673,
+      "Va": 0.8727013822989997,
+      "Co": 31.509307320708224,
+      "Kc": 0.5953940930498361,
+      "Qc": 0.027120153678403584,
+      "Mg": 0.04044012945881354,
+      "Bd": 13.552752699009329,
+      "Sh": 0.9503443280225087,
+      "Sp": 0.9415908650236402
+    },
+    "AB": {
+      "C": 2.0630560186782136,
+      "P": 0.3369842134974691,
+      "B": 6.960683823811624,
+      "Pr": 2.583750878395092,
+      "Kp": 2.1711314646624387,
+      "Z": 0.9496347084554645,
+      "L": 0.007106499404249203,
+      "I6": 1.1161586685527918,
+      "Tn": 0.8937372487776715,
+      "Va": 0.7974574416495535,
+      "Co": 33.191560333334635,
+      "Kc": 0.607612199402206,
+      "Qc": 0.04012742232917614,
+      "Mg": 0.061956045116894905,
+      "Bd": 10.860896726004544,
+      "Sh": 0.9364076239983143,
+      "Sp": 0.9262992712825356
+    },
+    "AB+LB": {
+      "C": 3.1004045920989216,
+      "P": 0.07749589388649146,
+      "B": 10.642168740959104,
+      "Pr": 3.8988480859646133,
+      "Kp": 2.0219595278600906,
+      "Z": 0.9825582897306586,
+      "L": 0.000769639137718066,
+      "I6": 0.6230751179160814,
+      "Tn": 0.4745053860890127,
+      "Va": 0.9581683450529159,
+      "Co": 27.237524860489383,
+      "Kc": 0.5684302116454935,
+      "Qc": 0.02696053841514885,
+      "Mg": 0.042589586403542455,
+      "Bd": 12.775002743360012,
+      "Sh": 0.9525088374207296,
+      "Sp": 0.944100858942028
+    }
+  }
+}

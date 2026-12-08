@@ -1,0 +1,5520 @@
+[
+  {
+    "type": "samples",
+    "id": "ERS1559826",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91283668",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559826",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "180",
+      "sample-alias": "180",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:54:10"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559826/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559826/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559826"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559828",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91285168",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559828",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "182",
+      "sample-alias": "182",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:53:50"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559828/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559828/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559828"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559829",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91285918",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559829",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "183",
+      "sample-alias": "183",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:53:28"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559829/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559829/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559829"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559830",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91286668",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559830",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "184",
+      "sample-alias": "184",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:53:09"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559830/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559830/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559830"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559831",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91287418",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559831",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "185",
+      "sample-alias": "185",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:52:49"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559831/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559831/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559831"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559832",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91288168",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559832",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "186",
+      "sample-alias": "186",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:52:28"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559832/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559832/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559832"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559833",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91288918",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559833",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "187",
+      "sample-alias": "187",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:52:06"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559833/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559833/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559833"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559836",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91291168",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559836",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "190",
+      "sample-alias": "190",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:51:47"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559836/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559836/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559836"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559837",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91291918",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559837",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "191",
+      "sample-alias": "191",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:51:28"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559837/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559837/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559837"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559838",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91292668",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559838",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "192",
+      "sample-alias": "192",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:51:07"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559838/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559838/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559838"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559839",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91293418",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559839",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "193",
+      "sample-alias": "193",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:50:47"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559839/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559839/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559839"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559840",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91294168",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559840",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "194",
+      "sample-alias": "194",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:50:27"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559840/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559840/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559840"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559841",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91294918",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559841",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "195",
+      "sample-alias": "195",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:50:06"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559841/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559841/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559841"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559842",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91295668",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559842",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "196",
+      "sample-alias": "196",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:49:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559842/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559842/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559842"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559843",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91296418",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559843",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "197",
+      "sample-alias": "197",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:49:24"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559843/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559843/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559843"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559844",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91297168",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559844",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "198",
+      "sample-alias": "198",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:49:04"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559844/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559844/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559844"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559845",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91297918",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559845",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "199",
+      "sample-alias": "199",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:48:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559845/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559845/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559845"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559846",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91298668",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559846",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "200",
+      "sample-alias": "200",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:48:24"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559846/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559846/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559846"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559847",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91299418",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559847",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "201",
+      "sample-alias": "201",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:48:04"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559847/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559847/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559847"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559848",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91300168",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559848",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "202",
+      "sample-alias": "202",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:47:43"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559848/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559848/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559848"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559849",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91300918",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559849",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "203",
+      "sample-alias": "203",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:47:23"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559849/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559849/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559849"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559850",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91301668",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559850",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "204",
+      "sample-alias": "204",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:47:04"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559850/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559850/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559850"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559851",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91302418",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559851",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "205",
+      "sample-alias": "205",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:46:44"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559851/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559851/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559851"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559852",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91303168",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559852",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "206",
+      "sample-alias": "206",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:46:24"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559852/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559852/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559852"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559853",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91303918",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559853",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "207",
+      "sample-alias": "207",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:46:02"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559853/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559853/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559853"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559854",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91304668",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559854",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "208",
+      "sample-alias": "208",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:45:41"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559854/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559854/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559854"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559855",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91305418",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559855",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "209",
+      "sample-alias": "209",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:45:21"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559855/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559855/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559855"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559856",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91306168",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559856",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "210",
+      "sample-alias": "210",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:45:01"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559856/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559856/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559856"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559857",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91306918",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559857",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "211",
+      "sample-alias": "211",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:44:41"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559857/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559857/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559857"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559858",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91307668",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559858",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "212",
+      "sample-alias": "212",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:44:21"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559858/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559858/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559858"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559859",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91308418",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559859",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "213",
+      "sample-alias": "213",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:44:02"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559859/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559859/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559859"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559860",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91309168",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559860",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "214",
+      "sample-alias": "214",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:43:43"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559860/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559860/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559860"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559861",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91309918",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559861",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "215",
+      "sample-alias": "215",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:43:23"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559861/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559861/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559861"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559862",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91310668",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559862",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "216",
+      "sample-alias": "216",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:43:03"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559862/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559862/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559862"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559863",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91311418",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559863",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "217",
+      "sample-alias": "217",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:42:42"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559863/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559863/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559863"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559864",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91312168",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559864",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "218",
+      "sample-alias": "218",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:42:20"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559864/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559864/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559864"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559865",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91312918",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559865",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "219",
+      "sample-alias": "219",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:41:59"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559865/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559865/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559865"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559866",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91313668",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559866",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "220",
+      "sample-alias": "220",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:41:39"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559866/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559866/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559866"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559873",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91318918",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559873",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "227",
+      "sample-alias": "227",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:41:17"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559873/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559873/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559873"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559874",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91319668",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559874",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "228",
+      "sample-alias": "228",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:40:57"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559874/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559874/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559874"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559876",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91321168",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559876",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "230",
+      "sample-alias": "230",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:40:37"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559876/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559876/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559876"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559877",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91321918",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559877",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "231",
+      "sample-alias": "231",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:40:14"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559877/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559877/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559877"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559878",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91322668",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559878",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "232",
+      "sample-alias": "232",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:39:51"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559878/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559878/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559878"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559879",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91323418",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559879",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "233",
+      "sample-alias": "233",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:39:30"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559879/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559879/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559879"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559880",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91324168",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559880",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "234",
+      "sample-alias": "234",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:39:10"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559880/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559880/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559880"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559881",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91324918",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559881",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "235",
+      "sample-alias": "235",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:38:49"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559881/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559881/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559881"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559882",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91325668",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559882",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "236",
+      "sample-alias": "236",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:38:29"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559882/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559882/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559882"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559883",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91326418",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559883",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "237",
+      "sample-alias": "237",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:38:09"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559883/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559883/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559883"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559884",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91327168",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559884",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "238",
+      "sample-alias": "238",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:37:49"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559884/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559884/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559884"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559885",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91327918",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559885",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "239",
+      "sample-alias": "239",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:37:28"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559885/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559885/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559885"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559886",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91328668",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559886",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "240",
+      "sample-alias": "240",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:37:07"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559886/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559886/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559886"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559887",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91329418",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559887",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "241",
+      "sample-alias": "241",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:36:46"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559887/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559887/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559887"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559888",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91330168",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559888",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "242",
+      "sample-alias": "242",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:36:25"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559888/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559888/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559888"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559889",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91330918",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559889",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "243",
+      "sample-alias": "243",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:36:05"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559889/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559889/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559889"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559890",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91331668",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559890",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "244",
+      "sample-alias": "244",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:35:45"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559890/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559890/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559890"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559891",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91332418",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559891",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "245",
+      "sample-alias": "245",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:35:23"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559891/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559891/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559891"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559892",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91333168",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559892",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "246",
+      "sample-alias": "246",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:35:03"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559892/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559892/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559892"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559893",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91333918",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559893",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "247",
+      "sample-alias": "247",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:34:42"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559893/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559893/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559893"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559894",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91334668",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559894",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "248",
+      "sample-alias": "248",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:34:21"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559894/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559894/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559894"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559895",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91335418",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559895",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "249",
+      "sample-alias": "249",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:34:00"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559895/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559895/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559895"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559906",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91343668",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559906",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "260",
+      "sample-alias": "260",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:33:38"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559906/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559906/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559906"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559908",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91345168",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559908",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "262",
+      "sample-alias": "262",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:33:18"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559908/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559908/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559908"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559909",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91345918",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559909",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "263",
+      "sample-alias": "263",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:32:57"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559909/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559909/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559909"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559910",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91346668",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559910",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "264",
+      "sample-alias": "264",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:32:35"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559910/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559910/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559910"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559911",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91347418",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559911",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "265",
+      "sample-alias": "265",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:32:14"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559911/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559911/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559911"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559912",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91348168",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559912",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "266",
+      "sample-alias": "266",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:31:53"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559912/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559912/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559912"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559914",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91349668",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559914",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "268",
+      "sample-alias": "268",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:31:32"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559914/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559914/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559914"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559827",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91284418",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559827",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "181",
+      "sample-alias": "181",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:31:11"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559827/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559827/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559827"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559834",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91289668",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559834",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "188",
+      "sample-alias": "188",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:30:51"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559834/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559834/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559834"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559835",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91290418",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559835",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "189",
+      "sample-alias": "189",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:30:29"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559835/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559835/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559835"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559896",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91336168",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559896",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "250",
+      "sample-alias": "250",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:30:09"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559896/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559896/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559896"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559868",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91315168",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559868",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "222",
+      "sample-alias": "222",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:29:48"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559868/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559868/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559868"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559897",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91336918",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559897",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "251",
+      "sample-alias": "251",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:29:27"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559897/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559897/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559897"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559898",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91337668",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559898",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "252",
+      "sample-alias": "252",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:29:06"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559898/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559898/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559898"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559913",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91348918",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559913",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "267",
+      "sample-alias": "267",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:28:46"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559913/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559913/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559913"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559870",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91316668",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559870",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "224",
+      "sample-alias": "224",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:28:24"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559870/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559870/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559870"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559871",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91317418",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559871",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "225",
+      "sample-alias": "225",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:28:02"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559871/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559871/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559871"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559899",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91338418",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559899",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "253",
+      "sample-alias": "253",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:27:42"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559899/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559899/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559899"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559901",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91339918",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559901",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "255",
+      "sample-alias": "255",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:27:21"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559901/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559901/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559901"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559903",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91341418",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559903",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "257",
+      "sample-alias": "257",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:27:00"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559903/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559903/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559903"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559904",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91342168",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559904",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "258",
+      "sample-alias": "258",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:26:40"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559904/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559904/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559904"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559905",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91342918",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559905",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "259",
+      "sample-alias": "259",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:26:20"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559905/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559905/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559905"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559867",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91314418",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559867",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "221",
+      "sample-alias": "221",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:26:00"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559867/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559867/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559867"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559869",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91315918",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559869",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "223",
+      "sample-alias": "223",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:25:38"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559869/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559869/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559869"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559872",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91318168",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559872",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "226",
+      "sample-alias": "226",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:25:18"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559872/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559872/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559872"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559875",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91320418",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559875",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "229",
+      "sample-alias": "229",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:24:58"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559875/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559875/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559875"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559907",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91344418",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559907",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "261",
+      "sample-alias": "261",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:24:35"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559907/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559907/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559907"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559900",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91339168",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559900",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "254",
+      "sample-alias": "254",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:24:14"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559900/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559900/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559900"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS1559902",
+    "attributes": {
+      "latitude": null,
+      "longitude": null,
+      "biosample": "SAMEA91340668",
+      "sample-metadata": [
+        {
+          "key": "ENA checklist",
+          "value": "ERC000011",
+          "unit": null
+        }
+      ],
+      "accession": "ERS1559902",
+      "analysis-completed": null,
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "454 raw data",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "256",
+      "sample-alias": "256",
+      "host-tax-id": null,
+      "species": null,
+      "last-update": "2022-08-22T07:23:49"
+    },
+    "relationships": {
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+        }
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559902/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00006053",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559902/runs"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS1559902"
+    }
+  }
+]

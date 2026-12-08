@@ -1,0 +1,2048 @@
+[
+  {
+    "type": "samples",
+    "id": "ERS2111688",
+    "attributes": {
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "454 GS FLX Titanium",
+          "unit": null
+        }
+      ],
+      "latitude": null,
+      "biosample": "SAMEA104500404",
+      "longitude": null,
+      "accession": "ERS2111688",
+      "analysis-completed": "2018-01-26",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "8-mo 16S amplicon pyrodata",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "8-mo 16S amplicon pyrodata",
+      "sample-alias": "multiplexed data",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-01-26T09:03:50"
+    },
+    "relationships": {
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111688/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002182",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111688/runs"
+        }
+      },
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Fecal"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111688"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2111700",
+    "attributes": {
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "latitude": null,
+      "biosample": "SAMEA104500416",
+      "longitude": null,
+      "accession": "ERS2111700",
+      "analysis-completed": "2018-01-26",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "fecal 16S amplicon",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "2-mo WT1",
+      "sample-alias": "2-mo WT1",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-01-26T09:03:50"
+    },
+    "relationships": {
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111700/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002182",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111700/runs"
+        }
+      },
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Fecal"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111700"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2111701",
+    "attributes": {
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "latitude": null,
+      "biosample": "SAMEA104500417",
+      "longitude": null,
+      "accession": "ERS2111701",
+      "analysis-completed": "2018-01-26",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "fecal 16S amplicon",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "2-mo WT3",
+      "sample-alias": "2-mo WT3",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-01-26T09:03:50"
+    },
+    "relationships": {
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111701/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002182",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111701/runs"
+        }
+      },
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Fecal"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111701"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2111702",
+    "attributes": {
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "latitude": null,
+      "biosample": "SAMEA104500418",
+      "longitude": null,
+      "accession": "ERS2111702",
+      "analysis-completed": "2018-01-26",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "fecal 16S amplicon",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "2-mo WT4",
+      "sample-alias": "2-mo WT4",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-01-26T09:03:50"
+    },
+    "relationships": {
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111702/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002182",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111702/runs"
+        }
+      },
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Fecal"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111702"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2111703",
+    "attributes": {
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "latitude": null,
+      "biosample": "SAMEA104500419",
+      "longitude": null,
+      "accession": "ERS2111703",
+      "analysis-completed": "2018-01-26",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "fecal 16S amplicon",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "2-mo WT5",
+      "sample-alias": "2-mo WT5",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-01-26T09:03:50"
+    },
+    "relationships": {
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111703/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002182",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111703/runs"
+        }
+      },
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Fecal"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111703"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2111704",
+    "attributes": {
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "latitude": null,
+      "biosample": "SAMEA104500420",
+      "longitude": null,
+      "accession": "ERS2111704",
+      "analysis-completed": "2018-01-26",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "fecal 16S amplicon",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "2-mo WT6",
+      "sample-alias": "2-mo WT6",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-01-26T09:03:50"
+    },
+    "relationships": {
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111704/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002182",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111704/runs"
+        }
+      },
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Fecal"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111704"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2111705",
+    "attributes": {
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "latitude": null,
+      "biosample": "SAMEA104500421",
+      "longitude": null,
+      "accession": "ERS2111705",
+      "analysis-completed": "2018-01-26",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "fecal 16S amplicon",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "2-mo ADLP2",
+      "sample-alias": "2-mo ADLP2",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-01-26T09:03:50"
+    },
+    "relationships": {
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111705/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002182",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111705/runs"
+        }
+      },
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Fecal"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111705"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2111706",
+    "attributes": {
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "latitude": null,
+      "biosample": "SAMEA104500422",
+      "longitude": null,
+      "accession": "ERS2111706",
+      "analysis-completed": "2018-01-26",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "fecal 16S amplicon",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "2-mo ADLP3",
+      "sample-alias": "2-mo ADLP3",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-01-26T09:03:50"
+    },
+    "relationships": {
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111706/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002182",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111706/runs"
+        }
+      },
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Fecal"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111706"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2111707",
+    "attributes": {
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "latitude": null,
+      "biosample": "SAMEA104500423",
+      "longitude": null,
+      "accession": "ERS2111707",
+      "analysis-completed": "2018-01-26",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "fecal 16S amplicon",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "2-mo ADLP4",
+      "sample-alias": "2-mo ADLP4",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-01-26T09:03:50"
+    },
+    "relationships": {
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111707/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002182",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111707/runs"
+        }
+      },
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Fecal"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111707"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2111708",
+    "attributes": {
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "latitude": null,
+      "biosample": "SAMEA104500424",
+      "longitude": null,
+      "accession": "ERS2111708",
+      "analysis-completed": "2018-01-26",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "fecal 16S amplicon",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "2-mo ADLP5",
+      "sample-alias": "2-mo ADLP5",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-01-26T09:03:50"
+    },
+    "relationships": {
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111708/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002182",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111708/runs"
+        }
+      },
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Fecal"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111708"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2111709",
+    "attributes": {
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "latitude": null,
+      "biosample": "SAMEA104500425",
+      "longitude": null,
+      "accession": "ERS2111709",
+      "analysis-completed": "2018-01-26",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "fecal 16S amplicon",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "2-mo ADLP6",
+      "sample-alias": "2-mo ADLP6",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-01-26T09:03:50"
+    },
+    "relationships": {
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111709/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002182",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111709/runs"
+        }
+      },
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Fecal"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111709"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2111710",
+    "attributes": {
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "latitude": null,
+      "biosample": "SAMEA104500426",
+      "longitude": null,
+      "accession": "ERS2111710",
+      "analysis-completed": "2018-01-26",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "fecal 16S amplicon",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "4-mo WT1",
+      "sample-alias": "4-mo WT1",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-01-26T09:03:50"
+    },
+    "relationships": {
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111710/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002182",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111710/runs"
+        }
+      },
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Fecal"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111710"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2111711",
+    "attributes": {
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "latitude": null,
+      "biosample": "SAMEA104500427",
+      "longitude": null,
+      "accession": "ERS2111711",
+      "analysis-completed": "2018-01-26",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "fecal 16S amplicon",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "4-mo WT2",
+      "sample-alias": "4-mo WT2",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-01-26T09:03:50"
+    },
+    "relationships": {
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111711/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002182",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111711/runs"
+        }
+      },
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Fecal"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111711"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2111712",
+    "attributes": {
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "latitude": null,
+      "biosample": "SAMEA104500428",
+      "longitude": null,
+      "accession": "ERS2111712",
+      "analysis-completed": "2018-01-26",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "fecal 16S amplicon",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "4-mo WT3",
+      "sample-alias": "4-mo WT3",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-01-26T09:03:50"
+    },
+    "relationships": {
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111712/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002182",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111712/runs"
+        }
+      },
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Fecal"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111712"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2111713",
+    "attributes": {
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "latitude": null,
+      "biosample": "SAMEA104500429",
+      "longitude": null,
+      "accession": "ERS2111713",
+      "analysis-completed": "2018-01-26",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "fecal 16S amplicon",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "4-mo WT4",
+      "sample-alias": "4-mo WT4",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-01-26T09:03:50"
+    },
+    "relationships": {
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111713/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002182",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111713/runs"
+        }
+      },
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Fecal"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111713"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2111714",
+    "attributes": {
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "latitude": null,
+      "biosample": "SAMEA104500430",
+      "longitude": null,
+      "accession": "ERS2111714",
+      "analysis-completed": "2018-01-26",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "fecal 16S amplicon",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "4-mo WT5",
+      "sample-alias": "4-mo WT5",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-01-26T09:03:50"
+    },
+    "relationships": {
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111714/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002182",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111714/runs"
+        }
+      },
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Fecal"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111714"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2111715",
+    "attributes": {
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "latitude": null,
+      "biosample": "SAMEA104500431",
+      "longitude": null,
+      "accession": "ERS2111715",
+      "analysis-completed": "2018-01-26",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "fecal 16S amplicon",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "4-mo WT6",
+      "sample-alias": "4-mo WT6",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-01-26T09:03:50"
+    },
+    "relationships": {
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111715/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002182",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111715/runs"
+        }
+      },
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Fecal"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111715"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2111716",
+    "attributes": {
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "latitude": null,
+      "biosample": "SAMEA104500432",
+      "longitude": null,
+      "accession": "ERS2111716",
+      "analysis-completed": "2018-01-26",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "fecal 16S amplicon",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "4-mo ADLP2",
+      "sample-alias": "4-mo ADLP2",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-01-26T09:03:50"
+    },
+    "relationships": {
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111716/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002182",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111716/runs"
+        }
+      },
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Fecal"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111716"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2111717",
+    "attributes": {
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "latitude": null,
+      "biosample": "SAMEA104500433",
+      "longitude": null,
+      "accession": "ERS2111717",
+      "analysis-completed": "2018-01-26",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "fecal 16S amplicon",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "4-mo ADLP3",
+      "sample-alias": "4-mo ADLP3",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-01-26T09:03:50"
+    },
+    "relationships": {
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111717/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002182",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111717/runs"
+        }
+      },
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Fecal"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111717"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2111718",
+    "attributes": {
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "latitude": null,
+      "biosample": "SAMEA104500434",
+      "longitude": null,
+      "accession": "ERS2111718",
+      "analysis-completed": "2018-01-26",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "fecal 16S amplicon",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "4-mo ADLP4",
+      "sample-alias": "4-mo ADLP4",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-01-26T09:03:50"
+    },
+    "relationships": {
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111718/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002182",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111718/runs"
+        }
+      },
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Fecal"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111718"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2111719",
+    "attributes": {
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "latitude": null,
+      "biosample": "SAMEA104500435",
+      "longitude": null,
+      "accession": "ERS2111719",
+      "analysis-completed": "2018-01-26",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "fecal 16S amplicon",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "4-mo ADLP5",
+      "sample-alias": "4-mo ADLP5",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-01-26T09:03:50"
+    },
+    "relationships": {
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111719/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002182",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111719/runs"
+        }
+      },
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Fecal"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111719"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2111720",
+    "attributes": {
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "latitude": null,
+      "biosample": "SAMEA104500436",
+      "longitude": null,
+      "accession": "ERS2111720",
+      "analysis-completed": "2018-01-26",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "fecal 16S amplicon",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "4-mo ADLP6",
+      "sample-alias": "4-mo ADLP6",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-01-26T09:03:50"
+    },
+    "relationships": {
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111720/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002182",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111720/runs"
+        }
+      },
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Fecal"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111720"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2111721",
+    "attributes": {
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "latitude": null,
+      "biosample": "SAMEA104500437",
+      "longitude": null,
+      "accession": "ERS2111721",
+      "analysis-completed": "2018-01-26",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "fecal 16S amplicon",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "6-mo WT1",
+      "sample-alias": "6-mo WT1",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-01-26T09:03:50"
+    },
+    "relationships": {
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111721/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002182",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111721/runs"
+        }
+      },
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Fecal"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111721"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2111722",
+    "attributes": {
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "latitude": null,
+      "biosample": "SAMEA104500438",
+      "longitude": null,
+      "accession": "ERS2111722",
+      "analysis-completed": "2018-01-26",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "fecal 16S amplicon",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "6-mo WT2",
+      "sample-alias": "6-mo WT2",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-01-26T09:03:50"
+    },
+    "relationships": {
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111722/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002182",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111722/runs"
+        }
+      },
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Fecal"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111722"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2111723",
+    "attributes": {
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "latitude": null,
+      "biosample": "SAMEA104500439",
+      "longitude": null,
+      "accession": "ERS2111723",
+      "analysis-completed": "2018-01-26",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "fecal 16S amplicon",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "6-mo WT3",
+      "sample-alias": "6-mo WT3",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-01-26T09:03:50"
+    },
+    "relationships": {
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111723/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002182",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111723/runs"
+        }
+      },
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Fecal"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111723"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2111724",
+    "attributes": {
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "latitude": null,
+      "biosample": "SAMEA104500440",
+      "longitude": null,
+      "accession": "ERS2111724",
+      "analysis-completed": "2018-01-26",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "fecal 16S amplicon",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "6-mo WT4",
+      "sample-alias": "6-mo WT4",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-01-26T09:03:50"
+    },
+    "relationships": {
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111724/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002182",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111724/runs"
+        }
+      },
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Fecal"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111724"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2111725",
+    "attributes": {
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "latitude": null,
+      "biosample": "SAMEA104500441",
+      "longitude": null,
+      "accession": "ERS2111725",
+      "analysis-completed": "2018-01-26",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "fecal 16S amplicon",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "6-mo WT5",
+      "sample-alias": "6-mo WT5",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-01-26T09:03:50"
+    },
+    "relationships": {
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111725/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002182",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111725/runs"
+        }
+      },
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Fecal"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111725"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2111726",
+    "attributes": {
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "latitude": null,
+      "biosample": "SAMEA104500442",
+      "longitude": null,
+      "accession": "ERS2111726",
+      "analysis-completed": "2018-01-26",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "fecal 16S amplicon",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "6-mo WT6",
+      "sample-alias": "6-mo WT6",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-01-26T09:03:50"
+    },
+    "relationships": {
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111726/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002182",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111726/runs"
+        }
+      },
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Fecal"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111726"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2111727",
+    "attributes": {
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "latitude": null,
+      "biosample": "SAMEA104500443",
+      "longitude": null,
+      "accession": "ERS2111727",
+      "analysis-completed": "2018-01-26",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "fecal 16S amplicon",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "6-mo ADLP2",
+      "sample-alias": "6-mo ADLP2",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-01-26T09:03:50"
+    },
+    "relationships": {
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111727/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002182",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111727/runs"
+        }
+      },
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Fecal"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111727"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2111728",
+    "attributes": {
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "latitude": null,
+      "biosample": "SAMEA104500444",
+      "longitude": null,
+      "accession": "ERS2111728",
+      "analysis-completed": "2018-01-26",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "fecal 16S amplicon",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "6-mo ADLP3",
+      "sample-alias": "6-mo ADLP3",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-01-26T09:03:50"
+    },
+    "relationships": {
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111728/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002182",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111728/runs"
+        }
+      },
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Fecal"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111728"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2111729",
+    "attributes": {
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "latitude": null,
+      "biosample": "SAMEA104500445",
+      "longitude": null,
+      "accession": "ERS2111729",
+      "analysis-completed": "2018-01-26",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "fecal 16S amplicon",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "6-mo ADLP4",
+      "sample-alias": "6-mo ADLP4",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-01-26T09:03:50"
+    },
+    "relationships": {
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111729/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002182",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111729/runs"
+        }
+      },
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Fecal"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111729"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2111730",
+    "attributes": {
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "latitude": null,
+      "biosample": "SAMEA104500446",
+      "longitude": null,
+      "accession": "ERS2111730",
+      "analysis-completed": "2018-01-26",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "fecal 16S amplicon",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "6-mo ADLP5",
+      "sample-alias": "6-mo ADLP5",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-01-26T09:03:50"
+    },
+    "relationships": {
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111730/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002182",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111730/runs"
+        }
+      },
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Fecal"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111730"
+    }
+  },
+  {
+    "type": "samples",
+    "id": "ERS2111731",
+    "attributes": {
+      "sample-metadata": [
+        {
+          "key": "instrument model",
+          "value": "Illumina MiSeq",
+          "unit": null
+        }
+      ],
+      "latitude": null,
+      "biosample": "SAMEA104500447",
+      "longitude": null,
+      "accession": "ERS2111731",
+      "analysis-completed": "2018-01-26",
+      "collection-date": null,
+      "geo-loc-name": null,
+      "sample-desc": "fecal 16S amplicon",
+      "environment-biome": null,
+      "environment-feature": null,
+      "environment-material": null,
+      "sample-name": "6-mo ADLP6",
+      "sample-alias": "6-mo ADLP6",
+      "host-tax-id": 10090,
+      "species": "Mus musculus",
+      "last-update": "2018-01-26T09:03:50"
+    },
+    "relationships": {
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111731/studies"
+        },
+        "data": [
+          {
+            "type": "studies",
+            "id": "MGYS00002182",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00002182"
+            }
+          }
+        ]
+      },
+      "runs": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111731/runs"
+        }
+      },
+      "biome": {
+        "data": {
+          "type": "biomes",
+          "id": "root:Host-associated:Mammals:Digestive system:Fecal"
+        },
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system:Fecal"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/samples/ERS2111731"
+    }
+  }
+]

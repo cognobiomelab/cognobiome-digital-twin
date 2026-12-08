@@ -1,0 +1,69 @@
+{
+  "data": {
+    "type": "studies",
+    "id": "MGYS00006053",
+    "attributes": {
+      "bioproject": "PRJEB19465",
+      "accession": "MGYS00006053",
+      "samples-count": 89,
+      "is-private": false,
+      "last-update": "2022-08-22T07:54:08",
+      "secondary-accession": "ERP021505",
+      "centre-name": "INSERM UMR 1220 - IRSD",
+      "public-release-date": null,
+      "study-abstract": "We show that antibiotic-free conventional mice inoculated with dysbiotic gut microbiota from both genetic and nutritional obese mice show a beneficial impact on the liver and the adipose tissue. The transfer changes both the gut microbiota and the microbiome of recipient mice.",
+      "study-name": "Antibiotic-free conventional mice were inoculated with dysbiotic gut microbiota from both genetic and nutritional obese mice.",
+      "data-origination": "SUBMITTED"
+    },
+    "relationships": {
+      "samples": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053/samples"
+        }
+      },
+      "biomes": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053/biomes"
+        },
+        "data": [
+          {
+            "type": "biomes",
+            "id": "root:Host-associated:Mammals:Digestive system",
+            "links": {
+              "self": "https://www.ebi.ac.uk/metagenomics/api/v1/biomes/root:Host-associated:Mammals:Digestive%20system"
+            }
+          }
+        ]
+      },
+      "studies": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053/studies"
+        },
+        "data": []
+      },
+      "downloads": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053/downloads"
+        }
+      },
+      "analyses": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053/analyses"
+        }
+      },
+      "publications": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053/publications"
+        }
+      },
+      "geocoordinates": {
+        "links": {
+          "related": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053/geocoordinates"
+        }
+      }
+    },
+    "links": {
+      "self": "https://www.ebi.ac.uk/metagenomics/api/v1/studies/MGYS00006053"
+    }
+  }
+}

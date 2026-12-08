@@ -1,0 +1,28 @@
+{
+  "accession": "GSE305657",
+  "folder": "GSE305657_CUMS_kynurenine_pathway",
+  "title": "Chronic stress disrupts kynurenine pathway (CUMS model)",
+  "relevance": [
+    "Kp",
+    "Kc",
+    "Qc",
+    "psych_stress",
+    "kynurenine"
+  ],
+  "download_log": [
+    {
+      "file": "series_matrix.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE305nnn/GSE305657/matrix/GSE305657_series_matrix.txt.gz",
+      "status": "ok",
+      "bytes": 3116,
+      "path": "dataset\\assets\\geo\\GSE305657_CUMS_kynurenine_pathway\\series_matrix.txt.gz"
+    },
+    {
+      "file": "family.soft.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE305nnn/GSE305657/soft/GSE305657_family.soft.gz",
+      "status": "ok",
+      "bytes": 3260,
+      "path": "dataset\\assets\\geo\\GSE305657_CUMS_kynurenine_pathway\\family.soft.gz"
+    }
+  ]
+}

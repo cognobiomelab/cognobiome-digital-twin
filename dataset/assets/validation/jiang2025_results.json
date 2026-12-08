@@ -1,0 +1,232 @@
+{
+  "metrics": {
+    "n_anchors": 18,
+    "MAPE_pct": 16.643182033784544,
+    "median_abs_pct_err": 14.368128379562172,
+    "direction_accuracy_pct": 100.0,
+    "R2": 0.715183097372668
+  },
+  "comparisons": [
+    {
+      "category": "Behavior",
+      "indicator": "Sucrose Preference (SPT)",
+      "comparison": "CUMS vs Ctrl",
+      "published_ratio": 0.65,
+      "model_ratio": 0.7155922036223026,
+      "pct_error": 10.091108249585009,
+      "direction_ok": true
+    },
+    {
+      "category": "Behavior",
+      "indicator": "Sucrose Preference (SPT)",
+      "comparison": "Exch vs CUMS",
+      "published_ratio": 1.36,
+      "model_ratio": 1.0859060591171132,
+      "pct_error": -20.153966241388737,
+      "direction_ok": true
+    },
+    {
+      "category": "Behavior",
+      "indicator": "FST Immobility Time",
+      "comparison": "CUMS vs Ctrl",
+      "published_ratio": 1.5,
+      "model_ratio": 1.4135278907719544,
+      "pct_error": -5.764807281869707,
+      "direction_ok": true
+    },
+    {
+      "category": "Behavior",
+      "indicator": "FST Immobility Time",
+      "comparison": "Exch vs CUMS",
+      "published_ratio": 0.8,
+      "model_ratio": 0.9399298597876121,
+      "pct_error": 17.491232473451507,
+      "direction_ok": true
+    },
+    {
+      "category": "Physiology",
+      "indicator": "Body Weight (BW)",
+      "comparison": "CUMS vs Ctrl",
+      "published_ratio": 0.85,
+      "model_ratio": 0.8204377290537914,
+      "pct_error": -3.477914228965713,
+      "direction_ok": true
+    },
+    {
+      "category": "Physiology",
+      "indicator": "Body Weight (BW)",
+      "comparison": "Exch vs Ctrl",
+      "published_ratio": 0.85,
+      "model_ratio": 0.8758646790186623,
+      "pct_error": 3.04290341396027,
+      "direction_ok": true
+    },
+    {
+      "category": "Microbiome",
+      "indicator": "Muribaculaceae/Lacto",
+      "comparison": "CUMS vs Ctrl",
+      "published_ratio": 0.65,
+      "model_ratio": 0.9490769132601735,
+      "pct_error": 46.01183280925746,
+      "direction_ok": true
+    },
+    {
+      "category": "Microbiome",
+      "indicator": "Muribaculaceae/Lacto",
+      "comparison": "Exch vs CUMS",
+      "published_ratio": 1.7,
+      "model_ratio": 1.086189871120824,
+      "pct_error": -36.10647816936329,
+      "direction_ok": true
+    },
+    {
+      "category": "Microbiome",
+      "indicator": "Alistipes/Bacteroides",
+      "comparison": "CUMS vs Ctrl",
+      "published_ratio": 2.2,
+      "model_ratio": 1.4433755310915553,
+      "pct_error": -34.39202131402022,
+      "direction_ok": true
+    },
+    {
+      "category": "Microbiome",
+      "indicator": "Alistipes/Bacteroides",
+      "comparison": "Exch vs CUMS",
+      "published_ratio": 0.5,
+      "model_ratio": 0.417117075284358,
+      "pct_error": -16.576584943128402,
+      "direction_ok": true
+    },
+    {
+      "category": "Microbiome",
+      "indicator": "SCFA (Butyrate)",
+      "comparison": "CUMS vs Ctrl",
+      "published_ratio": 0.65,
+      "model_ratio": 0.7909212587839727,
+      "pct_error": 21.680193659072714,
+      "direction_ok": true
+    },
+    {
+      "category": "Microbiome",
+      "indicator": "SCFA (Butyrate)",
+      "comparison": "Exch vs CUMS",
+      "published_ratio": 1.15,
+      "model_ratio": 1.0861711727190229,
+      "pct_error": -5.5503328070414835,
+      "direction_ok": true
+    },
+    {
+      "category": "Inflammation",
+      "indicator": "Systemic IL-6",
+      "comparison": "CUMS vs Ctrl",
+      "published_ratio": 1.9,
+      "model_ratio": 2.131033764503923,
+      "pct_error": 12.159671815995942,
+      "direction_ok": true
+    },
+    {
+      "category": "Inflammation",
+      "indicator": "Systemic IL-6",
+      "comparison": "Exch vs CUMS",
+      "published_ratio": 0.8,
+      "model_ratio": 0.8074817013542644,
+      "pct_error": 0.9352126692830504,
+      "direction_ok": true
+    },
+    {
+      "category": "Neurobiology",
+      "indicator": "Microglial Activation",
+      "comparison": "CUMS vs Ctrl",
+      "published_ratio": 2.3,
+      "model_ratio": 2.79794735118241,
+      "pct_error": 21.649884834017836,
+      "direction_ok": true
+    },
+    {
+      "category": "Neurobiology",
+      "indicator": "Microglial Activation",
+      "comparison": "Exch vs CUMS",
+      "published_ratio": 0.78,
+      "model_ratio": 0.8680541747911874,
+      "pct_error": 11.288996768100946,
+      "direction_ok": true
+    },
+    {
+      "category": "Neurobiology",
+      "indicator": "Excitatory Synapses",
+      "comparison": "CUMS vs Ctrl",
+      "published_ratio": 0.73,
+      "model_ratio": 0.9062519070696379,
+      "pct_error": 24.144096858854507,
+      "direction_ok": true
+    },
+    {
+      "category": "Neurobiology",
+      "indicator": "Excitatory Synapses",
+      "comparison": "Exch vs CUMS",
+      "published_ratio": 1.13,
+      "model_ratio": 1.027621569800355,
+      "pct_error": -9.060038070765033,
+      "direction_ok": true
+    }
+  ],
+  "simulations": {
+    "Control": {
+      "C": 4.011465791736517,
+      "P": 0.08998592202724934,
+      "B": 19.87228913413425,
+      "Pr": 7.488149815997153,
+      "Kp": 2.1042994348966135,
+      "Z": 0.9973905300010408,
+      "L": 9.22487368826247e-05,
+      "I6": 0.729648343334101,
+      "Tn": 0.5546625652569214,
+      "Va": 0.8909259558862731,
+      "Co": 31.25430710206197,
+      "Kc": 0.5951040802927337,
+      "Qc": 0.02423149605513357,
+      "Mg": 0.036191785571054874,
+      "Bd": 14.876410353280184,
+      "Sh": 0.9643773896194829,
+      "Sp": 0.9569897402114284
+    },
+    "CUMS": {
+      "C": 3.8071895712700714,
+      "P": 0.1298834779968443,
+      "B": 15.717415936888523,
+      "Pr": 5.922429930126291,
+      "Kp": 2.8580747318386304,
+      "Z": 0.907397443385007,
+      "L": 0.00472502853432581,
+      "I6": 1.5549052558593202,
+      "Tn": 1.1572085642946313,
+      "Va": 0.6075951129428236,
+      "Co": 68.66826950270504,
+      "Kc": 0.7874811603732947,
+      "Qc": 0.08967525611347683,
+      "Mg": 0.10126271057309474,
+      "Bd": 9.338818505527145,
+      "Sh": 0.8739688484774956,
+      "Sp": 0.514938990912742
+    },
+    "Exchange": {
+      "C": 4.135330749750384,
+      "P": 0.054176616469803957,
+      "B": 17.071804100282865,
+      "Pr": 6.432835851402661,
+      "Kp": 2.621439494412862,
+      "Z": 0.9475840093354085,
+      "L": 0.0011155980194476204,
+      "I6": 1.2555575414459716,
+      "Tn": 0.9280374562873542,
+      "Va": 0.7086157001102692,
+      "Co": 57.119396729820416,
+      "Kc": 0.7244051501480757,
+      "Qc": 0.07161615238583037,
+      "Mg": 0.08790151866364661,
+      "Bd": 10.407083050856063,
+      "Sh": 0.8981092400290527,
+      "Sp": 0.6129208750801328
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "accession": "GSE153992",
+  "folder": "GSE153992_stress_kynurenine_microbiota",
+  "title": "Microbiota alteration & stress-induced despair (Lactobacillus/kynurenine/IDO1)",
+  "relevance": [
+    "C",
+    "P",
+    "Kp",
+    "Mg",
+    "Memory",
+    "stress",
+    "kynurenine"
+  ],
+  "pubmed": "28266612",
+  "download_log": [
+    {
+      "file": "series_matrix.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE153nnn/GSE153992/matrix/GSE153992_series_matrix.txt.gz",
+      "status": "ok",
+      "bytes": 8254,
+      "path": "dataset\\assets\\geo\\GSE153992_stress_kynurenine_microbiota\\series_matrix.txt.gz"
+    },
+    {
+      "file": "family.soft.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE153nnn/GSE153992/soft/GSE153992_family.soft.gz",
+      "status": "ok",
+      "bytes": 10240,
+      "path": "dataset\\assets\\geo\\GSE153992_stress_kynurenine_microbiota\\family.soft.gz"
+    }
+  ]
+}
